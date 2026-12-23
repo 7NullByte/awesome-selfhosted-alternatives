@@ -1,11 +1,426 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Search alternatives</title><style>:root{color-scheme:light dark}body{font:15px system-ui,sans-serif;max-width:900px;margin:auto;padding:16px}input,select,button{font:inherit;padding:8px}#q{width:100%;box-sizing:border-box;margin-bottom:8px}li{margin:10px 0}small{opacity:.7}</style>
-<h1>Search alternatives</h1><input id="q" placeholder="Notion, Spotify, photo…" autofocus><select id="c"><option value="">All categories</option></select> <span id="n"></span><ul id="l"></ul><button id="m">Show more</button>
-<script src="data.js"></script><script>
-const $=id=>document.getElementById(id);let max=100;
-DATA.cats.forEach((n,i)=>$('c').add(new Option(n,i)));
-function draw(){const w=$('q').value.toLowerCase().split(/\s+/),c=$('c').value;
-const r=DATA.rows.filter(x=>(c===''||x[4]==c)&&w.every(s=>(x[0]+' '+x[2]+' '+x[3]).toLowerCase().includes(s)));
-$('n').textContent=r.length+' results';$('m').hidden=r.length<=max;$('l').replaceChildren(...r.slice(0,max).map(x=>{const li=document.createElement('li'),a=document.createElement('a'),s=document.createElement('small');a.href=x[1];a.textContent=x[0];s.textContent=' · '+x[2];li.append(a,s,document.createElement('br'),x[3]);return li}))}
-$('q').oninput=$('c').onchange=()=>{max=100;draw()};$('m').onclick=()=>{max+=100;draw()};draw()
-</script></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Search alternatives</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+
+      --bg: #101010;
+      --bg2: #181818;
+      --fg: #eeeeee;
+      --muted: #929292;
+      --rule: #353535;
+      --accent: #ffffff;
+      --card: rgba(255,255,255,.045);
+      --card-hover: rgba(255,255,255,.085);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      color-scheme: dark;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0 auto;
+      min-height: 100vh;
+      max-width: 900px;
+      padding: 36px 22px 80px;
+
+      color: var(--fg);
+      font-family:
+        "Segoe UI",
+        "Helvetica Neue",
+        system-ui,
+        sans-serif;
+
+      font-size: 15px;
+      line-height: 1.7;
+
+      background:
+        radial-gradient(
+          900px 600px at 50% -15%,
+          rgba(255,255,255,.075),
+          transparent 70%
+        ),
+        linear-gradient(
+          145deg,
+          #191919,
+          #101010 55%,
+          #080808
+        );
+
+      background-attachment: fixed;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: clamp(26px, 5vw, 36px);
+      font-weight: 750;
+      letter-spacing: -.055em;
+      margin: 35px 0 30px;
+
+      color: #fff;
+
+      text-shadow:
+        0 0 25px rgba(255,255,255,.12);
+    }
+
+    #q {
+      width: 100%;
+      padding: 15px 19px;
+      margin-bottom: 13px;
+
+      color: var(--fg);
+      background: rgba(255,255,255,.055);
+
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+
+      outline: none;
+      font: inherit;
+      font-size: 15px;
+
+      transition: .2s ease;
+    }
+
+    #q::placeholder {
+      color: #777;
+    }
+
+    #q:focus {
+      border-color: #999;
+      background: rgba(255,255,255,.085);
+      box-shadow: 0 0 0 4px rgba(255,255,255,.045);
+    }
+
+    .filters {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    select {
+      padding: 11px 15px;
+
+      color: var(--fg);
+      background: #202020;
+
+      border: 1px solid var(--rule);
+      border-radius: 11px;
+
+      font: inherit;
+      outline: none;
+      cursor: pointer;
+
+      transition: .2s ease;
+    }
+
+    select:hover {
+      border-color: #777;
+    }
+
+    select option {
+      background: #181818;
+      color: white;
+    }
+
+    #n {
+      display: inline-block;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: .02em;
+    }
+
+    #l {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 26px;
+
+      display: grid;
+      gap: 10px;
+    }
+
+    #l li {
+      position: relative;
+      margin: 0;
+      padding: 16px 19px;
+
+      background: var(--card);
+      border: 1px solid #303030;
+      border-radius: 13px;
+
+      color: #aaa;
+      font-size: 13px;
+
+      transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+
+      animation: appear .3s ease both;
+    }
+
+    #l li:hover {
+      background: var(--card-hover);
+      border-color: #656565;
+      transform: translateY(-2px);
+
+      box-shadow:
+        0 8px 25px rgba(0,0,0,.25);
+    }
+
+    #l li a {
+      display: inline-block;
+
+      color: #fff;
+      font-size: 16px;
+      font-weight: 650;
+      letter-spacing: -.02em;
+
+      text-decoration: none;
+      border: none;
+
+      transition: opacity .2s ease;
+    }
+
+    #l li a:hover {
+      opacity: .65;
+    }
+
+    #l li small {
+      display: inline-block;
+      margin-left: 8px;
+
+      color: #999;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    button {
+      display: block;
+      margin: 25px auto 0;
+      padding: 12px 27px;
+
+      color: #111;
+      background: #eee;
+
+      border: 1px solid #fff;
+      border-radius: 999px;
+
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+
+      cursor: pointer;
+
+      transition:
+        background .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+    }
+
+    button:hover {
+      background: #fff;
+      transform: translateY(-2px);
+
+      box-shadow:
+        0 5px 25px rgba(255,255,255,.13);
+    }
+
+    button:active {
+      transform: scale(.97);
+    }
+
+    button[hidden] {
+      display: none;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #101010;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #444;
+      border-radius: 20px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #777;
+    }
+
+    ::selection {
+      color: #000;
+      background: #ddd;
+    }
+    
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(7px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 14px 60px;
+      }
+
+      h1 {
+        margin: 25px 0;
+      }
+
+      #l li {
+        padding: 14px;
+      }
+
+      #l li a {
+        font-size: 15px;
+      }
+
+      select {
+        max-width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Search alternatives</h1>
+
+  <input
+    id="q"
+    type="search"
+    placeholder="Notion, Spotify, photo…"
+    autocomplete="off"
+    autofocus
+  >
+
+  <div class="filters">
+    <select id="c">
+      <option value="">All categories</option>
+    </select>
+
+    <span id="n">Loading...</span>
+  </div>
+
+  <ul id="l"></ul>
+
+  <button id="m" type="button">
+    Show more
+  </button>
+
+  <script src="data.js"></script>
+
+  <script>
+    const $ = id => document.getElementById(id);
+
+    let max = 100;
+    DATA.cats.forEach((name, index) => {
+      $('c').add(new Option(name, index));
+    });
+
+    function draw() {
+      const words = $('q').value
+        .toLowerCase()
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean);
+
+      const category = $('c').value;
+
+      const results = DATA.rows.filter(x => {
+        const matchesCategory =
+          category === '' || String(x[4]) === category;
+
+        const searchable =
+          (x[0] + ' ' + x[2] + ' ' + x[3]).toLowerCase();
+
+        const matchesSearch =
+          words.every(word => searchable.includes(word));
+
+        return matchesCategory && matchesSearch;
+      });
+
+      $('n').textContent =
+        results.length + ' results';
+
+      $('m').hidden =
+        results.length <= max;
+
+      const fragment = document.createDocumentFragment();
+
+      results.slice(0, max).forEach(x => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        const small = document.createElement('small');
+
+        a.href = x[1];
+        a.textContent = x[0];
+
+        small.textContent = ' · ' + x[2];
+
+        li.append(
+          a,
+          small,
+          document.createElement('br'),
+          document.createTextNode(x[3])
+        );
+
+        fragment.appendChild(li);
+      });
+
+      $('l').replaceChildren(fragment);
+    }
+
+    $('q').addEventListener('input', () => {
+      max = 100;
+      draw();
+    });
+
+    $('c').addEventListener('change', () => {
+      max = 100;
+      draw();
+    });
+
+    $('m').addEventListener('click', () => {
+      max += 100;
+      draw();
+    });
+
+    draw();
+  </script>
+
+</body>
+</html>

@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b0b0b">
+<meta name="description" content="Discover open-source alternatives to popular software.">
 <title>Search alternatives</title>
 
 <style>
@@ -36,11 +37,9 @@ body {
   font-family: "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
   font-size: 15px;
   line-height: 1.7;
-
   background:
     radial-gradient(ellipse at 50% 0%, #292929 0%, transparent 55%),
     linear-gradient(145deg, #171717, #0b0b0b 65%, #050505);
-
   background-attachment: fixed;
 }
 
@@ -56,7 +55,6 @@ body {
   z-index: 0;
   pointer-events: none;
   filter: grayscale(1) contrast(.9);
-
   mask-image: linear-gradient(to top, transparent 0%, #000 25%);
   -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 25%);
 }
@@ -213,13 +211,11 @@ h1 {
   color: #aaa;
   font-size: 13px;
   backdrop-filter: blur(10px);
-
   transition:
     background .2s ease,
     border-color .2s ease,
     transform .2s ease,
     box-shadow .2s ease;
-
   animation: appear .35s ease both;
 }
 
@@ -230,7 +226,7 @@ h1 {
   box-shadow: 0 10px 30px rgba(0,0,0,.25);
 }
 
-#l li a {
+#l li .project-title {
   color: #fff;
   font-size: 16px;
   font-weight: 650;
@@ -239,7 +235,7 @@ h1 {
   transition: opacity .2s ease;
 }
 
-#l li a:hover {
+#l li .project-title:hover {
   opacity: .6;
 }
 
@@ -250,10 +246,44 @@ h1 {
   font-weight: 500;
 }
 
-#l li br {
-  display: block;
-  content: "";
-  margin-top: 5px;
+.description {
+  margin: 7px 0 0;
+  color: #999;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.tag {
+  padding: 2px 8px;
+  color: #aaa;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 20px;
+  font-size: 10px;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.project-links a {
+  color: #bbb;
+  font-size: 11px;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.project-links a:hover {
+  color: #fff;
 }
 
 #empty {
@@ -419,24 +449,25 @@ h1 {
   </header>
 
   <div class="search-box">
-    <span class="search-icon">⌕</span>
+    <span class="search-icon" aria-hidden="true">⌕</span>
     <input
       id="q"
       type="search"
       placeholder="Notion, Spotify, photo…"
       autocomplete="off"
       autofocus
+      aria-label="Search alternatives"
     >
   </div>
 
   <div class="filters">
     <div class="select-wrap">
-      <select id="c">
+      <select id="c" aria-label="Filter by category">
         <option value="">All categories</option>
       </select>
     </div>
 
-    <span id="n">Loading...</span>
+    <span id="n" aria-live="polite">Loading...</span>
   </div>
 
   <ul id="l"></ul>
@@ -447,7 +478,7 @@ h1 {
   </div>
 
   <div id="more-wrap">
-    <button id="m" type="button">Show more ↓</button>
+    <button id="m" type="button" hidden>Show more ↓</button>
   </div>
 
   <footer class="footer">
@@ -457,39 +488,85 @@ h1 {
 </div>
 
 <script>
-(function () {
-  var girls = [
+(() => {
+  const girls = [
     "anime-angel-angels-f4fedc8bdece753d52194942c9208a0c.png",
     "anime-catgirl-female-manga-anime-5f05a0d6d2365127d56b3201347bb931.png",
     "anime-female-manga-deviantart-anime-c21040575c55246776c9eaa04358e794.png",
     "anime-girl-desktop-wallpaper-deviantart-cute-girl-e106054dd70335cdbb959d7df059c792.png",
-    "anime-high-school-dxd-thigh-koneko-tōjo-foot-anime-b5637848622a6f4adf516b61b2476503.png",
     "anime-tsundere-manga-yandere-anime-e0c76b7422d8e70fdf5341da4c533320.png",
     "black-hair-hime-cut-art-long-hair-asuna-c6ea18bb84fcb8462a74dd7ebc891a26.png",
     "catgirl-anime-cosplay-drawing-anime-girl-f34129e138c3da47bf75cab82eaddf35.png",
-    "catgirl-anime-kemonomimi-ecchi-maneki-neko-b19029eac52c94818becb18638400ffd.png",
     "catgirl-anime-manga-cat-5b251b20bbdb5ad6533b7a68ba2954ad.png",
     "danganronpa-trigger-happy-havoc-desktop-wallpaper-anime-cute-girl-be9a0be822c44b3e5f11acca1109f537.png",
     "kashiwazaki-deviantart-haganai-anime-quiet-girl-e594b796e3385ff299acb51a3b4b4ee8.png",
     "nekopara-chocolate-neko-works-anime-catgirl-vanilla-65acdf9d7b8748c148f4a807beba93eb.png"
   ];
 
-  var pick = girls[Math.floor(Math.random() * girls.length)];
-  var img = document.getElementById("waifu");
+  const image = document.getElementById("waifu");
+  const selected = girls[Math.floor(Math.random() * girls.length)];
 
-  img.src = "https://hexrays.su/cuteanimegirls/" + encodeURIComponent(pick);
+  image.src =
+    "https://hexrays.su/cuteanimegirls/" + encodeURIComponent(selected);
 
-  img.onerror = function () {
-    img.style.display = "none";
+  image.onerror = () => {
+    image.style.display = "none";
   };
 })();
 
-(function () {
+(() => {
   const $ = id => document.getElementById(id);
 
   let max = 100;
 
-  function draw() {
+  function showError(message) {
+    $("n").textContent = "Could not load data";
+    $("empty").classList.add("visible");
+    $("empty").querySelector("strong").textContent =
+      "Data could not be loaded";
+    $("empty").querySelector("span").textContent =
+      message || "Please try again later.";
+    $("l").replaceChildren();
+    $("m").hidden = true;
+  }
+
+  function createLink(label, url, className = "") {
+    if (!url) return null;
+
+    try {
+      const parsed = new URL(url);
+
+      if (!["http:", "https:"].includes(parsed.protocol)) {
+        return null;
+      }
+
+      const link = document.createElement("a");
+      link.href = parsed.href;
+      link.textContent = label;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+
+      if (className) {
+        link.className = className;
+      }
+
+      return link;
+    } catch {
+      return null;
+    }
+  }
+
+  function render() {
+    if (!window.DATA || DATA.loading) {
+      $("n").textContent = "Loading...";
+      return;
+    }
+
+    if (DATA.error) {
+      showError(DATA.error);
+      return;
+    }
+
     const words = $("q").value
       .toLowerCase()
       .trim()
@@ -498,12 +575,16 @@ h1 {
 
     const category = $("c").value;
 
-    const results = DATA.rows.filter(x => {
+    const results = DATA.rows.filter(item => {
       const matchesCategory =
-        category === "" || String(x[4]) === category;
+        category === "" || item.category === category;
 
-      const searchable =
-        (x[0] + " " + x[2] + " " + x[3]).toLowerCase();
+      const searchable = [
+        item.name,
+        item.category,
+        item.description,
+        ...(item.tags || [])
+      ].join(" ").toLowerCase();
 
       return matchesCategory &&
         words.every(word => searchable.includes(word));
@@ -515,24 +596,49 @@ h1 {
 
     const fragment = document.createDocumentFragment();
 
-    results.slice(0, max).forEach(x => {
+    results.slice(0, max).forEach(item => {
       const li = document.createElement("li");
-      const a = document.createElement("a");
-      const small = document.createElement("small");
 
-      a.href = x[1];
-      a.textContent = x[0];
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
+      const title = createLink(item.name, item.url, "project-title");
 
-      small.textContent = " · " + x[2];
+      if (!title) return;
 
-      li.append(
-        a,
-        small,
-        document.createElement("br"),
-        document.createTextNode(x[3])
-      );
+      const categoryLabel = document.createElement("small");
+      categoryLabel.textContent = "· " + item.category;
+
+      const description = document.createElement("p");
+      description.className = "description";
+      description.textContent =
+        item.description || "No description available.";
+
+      li.append(title, categoryLabel, description);
+
+      if (Array.isArray(item.tags) && item.tags.length) {
+        const tags = document.createElement("div");
+        tags.className = "tags";
+
+        item.tags.forEach(tag => {
+          const span = document.createElement("span");
+          span.className = "tag";
+          span.textContent = tag;
+          tags.appendChild(span);
+        });
+
+        li.appendChild(tags);
+      }
+
+      const links = document.createElement("div");
+      links.className = "project-links";
+
+      const demoLink = createLink("Demo ↗", item.demo);
+      const sourceLink = createLink("Source Code ↗", item.source);
+
+      if (demoLink) links.appendChild(demoLink);
+      if (sourceLink) links.appendChild(sourceLink);
+
+      if (links.childNodes.length) {
+        li.appendChild(links);
+      }
 
       fragment.appendChild(li);
     });
@@ -540,34 +646,58 @@ h1 {
     $("l").replaceChildren(fragment);
   }
 
-  if (typeof DATA === "undefined" || !DATA.cats || !DATA.rows) {
-    $("n").textContent = "Data could not be loaded";
-    $("empty").classList.add("visible");
-    return;
+  function populateCategories() {
+    const select = $("c");
+    const previousValue = select.value;
+
+    select.replaceChildren(new Option("All categories", ""));
+
+    DATA.cats.forEach(category => {
+      select.add(new Option(category, category));
+    });
+
+    if (DATA.cats.includes(previousValue)) {
+      select.value = previousValue;
+    }
   }
 
-  DATA.cats.forEach((name, index) => {
-    $("c").add(new Option(name, index));
-  });
+  function init() {
+    if (!window.DATA || DATA.loading) return;
+
+    if (DATA.error) {
+      render();
+      return;
+    }
+
+    populateCategories();
+    render();
+  }
 
   $("q").addEventListener("input", () => {
     max = 100;
-    draw();
+    render();
   });
 
   $("c").addEventListener("change", () => {
     max = 100;
-    draw();
+    render();
   });
 
   $("m").addEventListener("click", () => {
     max += 100;
-    draw();
+    render();
   });
 
-  draw();
+  window.addEventListener("catalog:ready", init);
+  window.addEventListener("catalog:error", render);
+
+  if (window.DATA && !DATA.loading) {
+    init();
+  }
 })();
 </script>
+
+<script src="data.js"></script>
 
 </body>
 </html>

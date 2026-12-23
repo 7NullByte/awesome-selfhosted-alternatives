@@ -24,3 +24,19 @@ Descriptions were shortened and entries re-categorised. Each source keeps its ow
 - [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell): CC0 1.0
 - [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools): MIT
 - [nodiscc/awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio): CC BY-SA 3.0
+
+## Mods and add-ons
+
+Names, links and descriptions were collected from GitHub topic search and from the registries below; each keeps its own licence.
+
+- https://github.com/obsidianmd/obsidian-releases
+- https://github.com/Flow-Launcher/Flow.Launcher.PluginsManifest
+- https://github.com/hacs/default
+- https://github.com/zed-industries/extensions
+- https://github.com/SteamDeckHomebrew/decky-plugin-database
+- https://github.com/SteamClientHomebrew/PluginDatabase
+- https://github.com/wbond/package_control_channel
+- https://github.com/logseq/marketplace
+- https://github.com/joplin/plugins
+- https://github.com/Vendicated/Vencord
+- https://github.com/Equicord/Equicord

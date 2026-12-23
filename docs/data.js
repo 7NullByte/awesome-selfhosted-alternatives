@@ -7,10 +7,7 @@
   const BASE_URL =
     `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/categories/`;
 
-  const CACHE_KEY = "search-alternatives-cache-v4";
-  const CACHE_TIME = 12 * 60 * 60 * 1000;
-
-  const CATEGORIES = {
+  const FILES = {
     "ai.md": "Artificial intelligence",
     "automation.md": "Automation",
     "cloud-storage.md": "Cloud and files",
@@ -30,8 +27,6 @@
     "utilities.md": "Utilities and other apps"
   };
 
-  const FILES = Object.keys(CATEGORIES);
-
   window.DATA = {
     cats: [],
     rows: [],
@@ -39,243 +34,126 @@
     error: null
   };
 
-  function notify(event) {
-    window.dispatchEvent(new Event(event));
-  }
-
-  function readCache() {
-    try {
-      const cached = JSON.parse(localStorage.getItem(CACHE_KEY));
-
-      if (
-        cached &&
-        Array.isArray(cached.cats) &&
-        Array.isArray(cached.rows) &&
-        cached.rows.length
-      ) {
-        return cached;
-      }
-    } catch (error) {
-      console.warn("Cache read error:", error);
-    }
-
-    return null;
-  }
-
-  function saveCache(data) {
-    try {
-      localStorage.setItem(CACHE_KEY, JSON.stringify({
-        cats: data.cats,
-        rows: data.rows,
-        savedAt: Date.now()
-      }));
-    } catch (error) {
-      console.warn("Cache save error:", error);
-    }
-  }
-
-  function clean(text) {
-    return text
+  function clean(value) {
+    return value
       .replace(/<[^>]*>/g, "")
-      .replace(/&amp;/g, "&")
-      .replace(/&lt;/g, "<")
-      .replace(/&gt;/g, ">")
-      .replace(/&quot;/g, '"')
-      .replace(/&#39;/g, "'")
       .replace(/\*\*(.*?)\*\*/g, "$1")
       .replace(/\*(.*?)\*/g, "$1")
-      .replace(/~~(.*?)~~/g, "$1")
       .replace(/`([^`]+)`/g, "$1")
+      .replace(/&amp;/g, "&")
       .replace(/\s+/g, " ")
       .trim();
   }
 
-  function getLinks(text) {
-    return [
-      ...text.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)
-    ].map(match => ({
-      label: clean(match[1]),
-      url: match[2].replace(/&amp;/g, "&")
-    }));
-  }
-
-  function parseTableRow(line, category) {
-    const cells = line
+  function splitCells(line) {
+    return line
       .trim()
       .replace(/^\|/, "")
       .replace(/\|$/, "")
-      .split("|")
-      .map(cell => cell.trim());
-
-    if (cells.length < 4) return null;
-
-    if (!/^\d+\.?$/.test(cells[0])) return null;
-
-    const programCell = cells[1];
-    const alternativeCell = cells[2];
-    const descriptionCell = cells.slice(3).join(" | ");
-
-    const programLinks = getLinks(programCell);
-
-    if (!programLinks.length) return null;
-
-    const project = programLinks[0];
-
-    if (!project.label || !project.url) return null;
-
-    let description = clean(
-      descriptionCell.replace(
-        /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,
-        "$1"
-      )
-    );
-
-    const alternatives = clean(
-      alternativeCell.replace(
-        /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,
-        "$1"
-      )
-    );
-
-    const extraLinks = getLinks(descriptionCell);
-
-    const demo = extraLinks.find(link =>
-      /demo|live|preview/i.test(link.label)
-    );
-
-    const source = extraLinks.find(link =>
-      /source code|github|gitlab/i.test(link.label)
-    );
-
-    const tags = [
-      ...descriptionCell.matchAll(/`([^`]+)`/g)
-    ].map(match => clean(match[1]));
-
-    return {
-      name: project.label,
-      url: project.url,
-      category,
-      alternativeTo: alternatives,
-      description,
-      demo: demo?.url || "",
-      source: source?.url || "",
-      tags
-    };
+      .split(/(?<!\\)\|/)
+      .map(cell => cell.trim().replace(/\\\|/g, "|"));
   }
 
-  function parseMarkdown(markdown, category) {
-    const rows = [];
-    const seen = new Set();
+  function parseRows(markdown, category) {
+    const projects = [];
 
     for (const line of markdown.split(/\r?\n/)) {
-      const trimmed = line.trim();
+      if (!line.trim().startsWith("|")) continue;
 
-      if (!trimmed.startsWith("|")) continue;
-      if (/^\|[\s:|-]+\|$/.test(trimmed)) continue;
+      const cells = splitCells(line);
 
-      const item = parseTableRow(trimmed, category);
+      if (cells.length < 4) continue;
+      if (!/^\d+\.?$/.test(cells[0])) continue;
 
-      if (!item || seen.has(item.url)) continue;
+      const link = cells[1].match(
+        /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/
+      );
 
-      seen.add(item.url);
-      rows.push(item);
+      if (!link) continue;
+
+      const description = cells.slice(3).join(" | ");
+
+      const extraLinks = [
+        ...description.matchAll(
+          /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g
+        )
+      ];
+
+      projects.push({
+        name: clean(link[1]),
+        url: link[2],
+        category,
+        alternativeTo: clean(cells[2]),
+        description: clean(
+          description.replace(
+            /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,
+            "$1"
+          )
+        ),
+        tags: [
+          ...description.matchAll(/`([^`]+)`/g)
+        ].map(match => clean(match[1])),
+        demo: extraLinks.find(x =>
+          /demo|live|preview/i.test(x[1])
+        )?.[2] || "",
+        source: extraLinks.find(x =>
+          /source code|github|gitlab/i.test(x[1])
+        )?.[2] || ""
+      });
     }
 
-    return rows;
+    return projects;
   }
 
-  async function fetchCategory(filename) {
-    const url = BASE_URL + encodeURIComponent(filename);
-
-    const response = await fetch(url);
+  async function fetchCategory(filename, category) {
+    const response = await fetch(BASE_URL + filename);
 
     if (!response.ok) {
-      throw new Error(
-        `${filename}: HTTP ${response.status}`
-      );
+      throw new Error(`${filename}: HTTP ${response.status}`);
     }
 
-    const markdown = await response.text();
-    const category = CATEGORIES[filename];
-
-    return parseMarkdown(markdown, category);
+    return parseRows(await response.text(), category);
   }
 
-  async function refresh() {
+  async function refreshData() {
     const results = await Promise.allSettled(
-      FILES.map(fetchCategory)
+      Object.entries(FILES).map(([file, category]) =>
+        fetchCategory(file, category)
+      )
     );
 
     const rows = results
       .filter(result => result.status === "fulfilled")
       .flatMap(result => result.value);
 
-    const failed = results.filter(
-      result => result.status === "rejected"
-    );
+    console.log("Category results:", results);
+    console.log("Projects found:", rows.length);
 
     if (!rows.length) {
-      throw new Error(
-        "Could not read projects from the Markdown tables."
-      );
+      throw new Error("No projects were found.");
     }
 
-    const cats = [
-      ...new Set(rows.map(item => item.category))
-    ].sort((a, b) => a.localeCompare(b));
-
-    const data = {
-      cats,
-      rows,
-      savedAt: Date.now()
-    };
-
-    saveCache(data);
-
-    window.DATA.cats = cats;
     window.DATA.rows = rows;
+    window.DATA.cats = [
+      ...new Set(rows.map(project => project.category))
+    ].sort();
+
     window.DATA.loading = false;
     window.DATA.error = null;
 
-    notify("catalog:ready");
-
-    console.log(
-      `Loaded ${rows.length} projects in ${cats.length} categories.`
-    );
-
-    if (failed.length) {
-      console.warn(
-        `${failed.length} categories could not be loaded.`
-      );
-    }
+    window.dispatchEvent(new Event("catalog:ready"));
   }
 
   async function start() {
-    const cached = readCache();
-
-    if (cached) {
-      window.DATA.cats = cached.cats;
-      window.DATA.rows = cached.rows;
-      window.DATA.loading = false;
-
-      notify("catalog:ready");
-
-      const fresh =
-        Date.now() - cached.savedAt < CACHE_TIME;
-
-      if (fresh) return;
-    }
-
     try {
-      await refresh();
+      await refreshData();
     } catch (error) {
-      console.error("Catalog loading error:", error);
+      console.error("Catalog loading failed:", error);
 
-      if (!cached) {
-        window.DATA.loading = false;
-        window.DATA.error = error.message;
-        notify("catalog:error");
-      }
+      window.DATA.loading = false;
+      window.DATA.error = error.message;
+
+      window.dispatchEvent(new Event("catalog:error"));
     }
   }
 

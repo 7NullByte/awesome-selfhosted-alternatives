@@ -4,14 +4,33 @@
   const REPO = "awesome-selfhosted-alternatives";
   const BRANCH = "main";
 
-  const TREE_URL =
-    `https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
+  const BASE_URL =
+    `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/categories/`;
 
-  const RAW_URL =
-    `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`;
-
-  const CACHE_KEY = "search-alternatives-cache-v3";
+  const CACHE_KEY = "search-alternatives-cache-v4";
   const CACHE_TIME = 12 * 60 * 60 * 1000;
+
+  const CATEGORIES = {
+    "ai.md": "Artificial intelligence",
+    "automation.md": "Automation",
+    "cloud-storage.md": "Cloud and files",
+    "communication.md": "Communication",
+    "design.md": "Design and creative work",
+    "development.md": "Programming and DevOps",
+    "education.md": "Education and learning",
+    "entertainment.md": "Entertainment and games",
+    "finance.md": "Business, finance and e-commerce",
+    "health.md": "Health and fitness",
+    "maps-travel.md": "Maps and travel",
+    "media.md": "Multimedia",
+    "monitoring.md": "Monitoring and observability",
+    "networking.md": "Networking and remote access",
+    "privacy.md": "Privacy and security",
+    "productivity.md": "Productivity",
+    "utilities.md": "Utilities and other apps"
+  };
+
+  const FILES = Object.keys(CATEGORIES);
 
   window.DATA = {
     cats: [],
@@ -32,11 +51,13 @@
         cached &&
         Array.isArray(cached.cats) &&
         Array.isArray(cached.rows) &&
-        cached.rows.length > 0
+        cached.rows.length
       ) {
         return cached;
       }
-    } catch {}
+    } catch (error) {
+      console.warn("Cache read error:", error);
+    }
 
     return null;
   }
@@ -49,193 +70,159 @@
         savedAt: Date.now()
       }));
     } catch (error) {
-      console.warn("Cache unavailable:", error);
+      console.warn("Cache save error:", error);
     }
-  }
-
-  async function fetchJSON(url) {
-    const response = await fetch(url);
-
-    if (!response.ok) {
-      throw new Error(`Request failed: ${response.status} (${url})`);
-    }
-
-    return response.json();
   }
 
   function clean(text) {
     return text
       .replace(/<[^>]*>/g, "")
+      .replace(/&amp;/g, "&")
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
       .replace(/\*\*(.*?)\*\*/g, "$1")
       .replace(/\*(.*?)\*/g, "$1")
       .replace(/~~(.*?)~~/g, "$1")
+      .replace(/`([^`]+)`/g, "$1")
       .replace(/\s+/g, " ")
       .trim();
   }
 
-  function getCategory(path) {
-    const parts = path.split("/");
-    const categoryIndex = parts.indexOf("categories");
+  function getLinks(text) {
+    return [
+      ...text.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)
+    ].map(match => ({
+      label: clean(match[1]),
+      url: match[2].replace(/&amp;/g, "&")
+    }));
+  }
 
-    if (categoryIndex === -1) return "Other";
+  function parseTableRow(line, category) {
+    const cells = line
+      .trim()
+      .replace(/^\|/, "")
+      .replace(/\|$/, "")
+      .split("|")
+      .map(cell => cell.trim());
 
-    const categoryPart = parts[categoryIndex + 1];
+    if (cells.length < 4) return null;
 
-    if (!categoryPart) return "Other";
+    if (!/^\d+\.?$/.test(cells[0])) return null;
 
-    const name = categoryPart.endsWith(".md")
-      ? categoryPart.replace(/\.md$/i, "")
-      : categoryPart;
+    const programCell = cells[1];
+    const alternativeCell = cells[2];
+    const descriptionCell = cells.slice(3).join(" | ");
 
-    return name
-      .replace(/[-_]/g, " ")
-      .replace(/\b\w/g, char => char.toUpperCase());
+    const programLinks = getLinks(programCell);
+
+    if (!programLinks.length) return null;
+
+    const project = programLinks[0];
+
+    if (!project.label || !project.url) return null;
+
+    let description = clean(
+      descriptionCell.replace(
+        /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,
+        "$1"
+      )
+    );
+
+    const alternatives = clean(
+      alternativeCell.replace(
+        /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,
+        "$1"
+      )
+    );
+
+    const extraLinks = getLinks(descriptionCell);
+
+    const demo = extraLinks.find(link =>
+      /demo|live|preview/i.test(link.label)
+    );
+
+    const source = extraLinks.find(link =>
+      /source code|github|gitlab/i.test(link.label)
+    );
+
+    const tags = [
+      ...descriptionCell.matchAll(/`([^`]+)`/g)
+    ].map(match => clean(match[1]));
+
+    return {
+      name: project.label,
+      url: project.url,
+      category,
+      alternativeTo: alternatives,
+      description,
+      demo: demo?.url || "",
+      source: source?.url || "",
+      tags
+    };
   }
 
   function parseMarkdown(markdown, category) {
     const rows = [];
     const seen = new Set();
 
-    for (const originalLine of markdown.split(/\r?\n/)) {
-      const line = originalLine.trim();
+    for (const line of markdown.split(/\r?\n/)) {
+      const trimmed = line.trim();
 
-      if (!line || line.startsWith("#")) continue;
+      if (!trimmed.startsWith("|")) continue;
+      if (/^\|[\s:|-]+\|$/.test(trimmed)) continue;
 
-      const links = [
-        ...line.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)
-      ].map(match => ({
-        label: clean(match[1]),
-        url: match[2].replace(/&amp;/g, "&")
-      }));
+      const item = parseTableRow(trimmed, category);
 
-      if (!links.length) continue;
+      if (!item || seen.has(item.url)) continue;
 
-      const excluded = /^(demo|live demo|preview|source code|github|gitlab|website|homepage|documentation|docs|clients?)$/i;
-
-      const project = links.find(link => !excluded.test(link.label));
-
-      if (!project || !project.label || !project.url) continue;
-
-      if (seen.has(project.url)) continue;
-
-      let description = line
-        .replace(/^[-*+]\s+/, "")
-        .replace(/^\d+\.\s+/, "")
-        .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, "$1")
-        .replace(/`([^`]+)`/g, "")
-        .replace(/\*\*(.*?)\*\*/g, "$1")
-        .replace(/\*(.*?)\*/g, "$1")
-        .replace(/\s+/g, " ")
-        .trim();
-
-      description = description
-        .replace(project.label, "")
-        .replace(/^[\s:–—-]+/, "")
-        .replace(/\s+/g, " ")
-        .trim();
-
-      const demo = links.find(link =>
-        /^(demo|live demo|preview)$/i.test(link.label)
-      );
-
-      const source = links.find(link =>
-        /^(source code|github|gitlab)$/i.test(link.label)
-      );
-
-      const tags = [
-        ...line.matchAll(/`([^`]+)`/g)
-      ].map(match => clean(match[1]));
-
-      rows.push({
-        name: project.label,
-        url: project.url,
-        category,
-        description,
-        demo: demo?.url || "",
-        source: source?.url || "",
-        tags
-      });
-
-      seen.add(project.url);
+      seen.add(item.url);
+      rows.push(item);
     }
 
     return rows;
   }
 
-  async function fetchMarkdownFiles(files) {
-    const results = [];
-    let index = 0;
+  async function fetchCategory(filename) {
+    const url = BASE_URL + encodeURIComponent(filename);
 
-    async function worker() {
-      while (index < files.length) {
-        const file = files[index++];
+    const response = await fetch(url);
 
-        try {
-          const url = RAW_URL + file.path
-            .split("/")
-            .map(encodeURIComponent)
-            .join("/");
-
-          const response = await fetch(url);
-
-          if (!response.ok) {
-            console.warn("Could not fetch:", file.path);
-            continue;
-          }
-
-          const markdown = await response.text();
-          const category = getCategory(file.path);
-          const rows = parseMarkdown(markdown, category);
-
-          if (rows.length) {
-            results.push(...rows);
-          }
-        } catch (error) {
-          console.warn("Markdown error:", file.path, error);
-        }
-      }
-    }
-
-    const workers = Math.min(12, files.length);
-
-    await Promise.all(
-      Array.from({ length: workers }, () => worker())
-    );
-
-    return results;
-  }
-
-  async function refresh() {
-    const tree = await fetchJSON(TREE_URL);
-
-    if (!Array.isArray(tree.tree)) {
-      throw new Error("GitHub returned an invalid file tree.");
-    }
-
-    if (tree.truncated) {
-      console.warn("GitHub file tree was truncated.");
-    }
-
-    const files = tree.tree.filter(file =>
-      file.type === "blob" &&
-      file.path.startsWith("categories/") &&
-      file.path.toLowerCase().endsWith(".md")
-    );
-
-    if (!files.length) {
-      throw new Error("No Markdown files found in categories/.");
-    }
-
-    const rows = await fetchMarkdownFiles(files);
-
-    if (!rows.length) {
+    if (!response.ok) {
       throw new Error(
-        "Markdown files were found, but no project links were recognized."
+        `${filename}: HTTP ${response.status}`
       );
     }
 
-    const cats = [...new Set(rows.map(item => item.category))]
-      .sort((a, b) => a.localeCompare(b));
+    const markdown = await response.text();
+    const category = CATEGORIES[filename];
+
+    return parseMarkdown(markdown, category);
+  }
+
+  async function refresh() {
+    const results = await Promise.allSettled(
+      FILES.map(fetchCategory)
+    );
+
+    const rows = results
+      .filter(result => result.status === "fulfilled")
+      .flatMap(result => result.value);
+
+    const failed = results.filter(
+      result => result.status === "rejected"
+    );
+
+    if (!rows.length) {
+      throw new Error(
+        "Could not read projects from the Markdown tables."
+      );
+    }
+
+    const cats = [
+      ...new Set(rows.map(item => item.category))
+    ].sort((a, b) => a.localeCompare(b));
 
     const data = {
       cats,
@@ -252,7 +239,15 @@
 
     notify("catalog:ready");
 
-    console.log(`Loaded ${rows.length} projects in ${cats.length} categories.`);
+    console.log(
+      `Loaded ${rows.length} projects in ${cats.length} categories.`
+    );
+
+    if (failed.length) {
+      console.warn(
+        `${failed.length} categories could not be loaded.`
+      );
+    }
   }
 
   async function start() {
@@ -265,15 +260,16 @@
 
       notify("catalog:ready");
 
-      if (Date.now() - cached.savedAt < CACHE_TIME) {
-        return;
-      }
+      const fresh =
+        Date.now() - cached.savedAt < CACHE_TIME;
+
+      if (fresh) return;
     }
 
     try {
       await refresh();
     } catch (error) {
-      console.error("Catalog error:", error);
+      console.error("Catalog loading error:", error);
 
       if (!cached) {
         window.DATA.loading = false;

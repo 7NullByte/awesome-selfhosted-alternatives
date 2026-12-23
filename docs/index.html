@@ -204,7 +204,6 @@
     border-radius: var(--radius);
     overflow-wrap: anywhere;
     transition: border-color .2s, background-color .2s, transform .25s var(--ease), box-shadow .25s;
-      animation: appear .3s var(--ease) backwards;
   }
   
   #l li:focus-within {
@@ -394,13 +393,6 @@
     animation: slide-in 1.2s var(--ease) backwards, float 7s ease-in-out 1.2s infinite alternate;
   }
   
-    #l li { animation-duration: .45s; }
-  #l li:nth-child(2) { animation-delay: .05s; }
-  #l li:nth-child(3) { animation-delay: .1s; }
-  #l li:nth-child(4) { animation-delay: .15s; }
-  #l li:nth-child(5) { animation-delay: .2s; }
-  #l li:nth-child(6) { animation-delay: .25s; }
-  #l li:nth-child(n+7) { animation-delay: .3s; }
   
     #l li { position: relative; overflow: hidden; }
   #l li::after {
@@ -450,22 +442,6 @@
   .footer { animation: glow 3s ease-in-out infinite alternate; }
   #waifu { animation: slide-in 1.4s var(--ease) backwards, float 4s ease-in-out 1.4s infinite alternate; }
   
-  #l li { animation: from-left .7s var(--ease) backwards; }
-  #l li:nth-child(even) { animation-name: from-right; }
-  #l li:nth-child(2) { animation-delay: .1s; }
-  #l li:nth-child(3) { animation-delay: .2s; }
-  #l li:nth-child(4) { animation-delay: .3s; }
-  #l li:nth-child(5) { animation-delay: .4s; }
-  #l li:nth-child(6) { animation-delay: .5s; }
-  #l li:nth-child(n+7) { animation-delay: .6s; }
-  
-  @supports (animation-timeline: view()) {
-    #l li:nth-child(n+7) {
-      animation: reveal linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 90%;
-    }
-  }
   
   @media (hover: hover) {
     #l li:hover { transform: translateY(-5px) scale(1.015); box-shadow: 0 18px 40px rgba(0,0,0,.5), 0 0 24px rgba(255,255,255,.08); }
@@ -480,6 +456,10 @@
   @keyframes from-left { from { opacity: 0; transform: translateX(-60px); } }
   @keyframes from-right { from { opacity: 0; transform: translateX(60px); } }
   @keyframes reveal { from { opacity: .1; transform: translateY(40px) scale(.94); } }
+  
+  #l.js li:not(.in) { opacity: 0; }
+  #l li.in { animation: from-left .6s var(--ease) var(--d, 0ms) backwards; }
+  #l li.in:nth-child(even) { animation-name: from-right; }
 </style>
 </head>
 
@@ -744,6 +724,6 @@
 </script>
 
 <script src="data.js"></script>
-
+<script src="animate.js"></script>
 </body>
 </html>

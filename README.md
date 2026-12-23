@@ -2,21 +2,28 @@
 
 <h1 align="center">Awesome Selfhosted Alternatives</h1>
 
-<p align="center">969 open and self-hosted alternatives to popular software and services.</p>
+<p align="center">1196 open and self-hosted alternatives to popular software and services.</p>
 
 ## Categories
 
 | | Category | Entries |
 |---|---|---:|
-| 🤖 | [Artificial intelligence](categories/ai.md) | 108 |
+| 🤖 | [Artificial intelligence](categories/ai.md) | 110 |
 | ☁️ | [Cloud and files](categories/cloud-storage.md) | 103 |
 | 💬 | [Communication](categories/communication.md) | 104 |
-| 🛠️ | [Programming and DevOps](categories/development.md) | 114 |
+| 🛠️ | [Programming and DevOps](categories/development.md) | 115 |
 | 🎮 | [Entertainment and games](categories/entertainment.md) | 105 |
-| 📋 | [Productivity](categories/productivity.md) | 112 |
-| 🔒 | [Privacy and security](categories/privacy.md) | 112 |
+| 📋 | [Productivity](categories/productivity.md) | 114 |
+| 🔒 | [Privacy and security](categories/privacy.md) | 114 |
 | 🎬 | [Multimedia](categories/media.md) | 109 |
 | ⚙️ | [Automation](categories/automation.md) | 102 |
+| 🩺 | [Health and fitness](categories/health.md) | 25 |
+| 🎓 | [Education and learning](categories/education.md) | 34 |
+| 🎨 | [Design and creative work](categories/design.md) | 32 |
+| 📈 | [Monitoring and observability](categories/monitoring.md) | 30 |
+| 🌐 | [Networking and remote access](categories/networking.md) | 34 |
+| 🗺️ | [Maps and travel](categories/maps-travel.md) | 34 |
+| 💼 | [Business, finance and e-commerce](categories/finance.md) | 31 |
 
 ## How to use
 

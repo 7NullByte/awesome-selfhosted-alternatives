@@ -1,6 +1,6 @@
 # 🛠️ Programming and DevOps
 
-[← Home](../README.md) · **114 entries**
+[← Home](../README.md) · **115 entries**
 
 | # | Program | Alternative to | Description |
 |---:|---|---|---|
@@ -66,58 +66,59 @@
 | 60 | [Kamal](https://github.com/basecamp/kamal) | Render | deployments via Docker |
 | 61 | [Knative](https://github.com/knative/serving) | Cloud Run | serverless on Kubernetes |
 | 62 | [Lapce](https://github.com/lapce/lapce) | VS Code | lightweight editor |
-| 63 | [Locust](https://github.com/locustio/locust) | BlazeMeter | testing in Python |
-| 64 | [Loki](https://github.com/grafana/loki) | Splunk | log aggregation |
-| 65 | [MariaDB](https://github.com/MariaDB/server) | Oracle MySQL | MySQL fork |
-| 66 | [marimo](https://github.com/marimo-team/marimo) | Hex | reactive notebooks |
-| 67 | [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Charles Proxy | traffic analysis |
-| 68 | [MkDocs Material](https://github.com/squidfunk/mkdocs-material) | GitBook | docs from Markdown |
-| 69 | [Neovim](https://github.com/neovim/neovim) | commercial editors | extensible editor |
-| 70 | [Netdata](https://github.com/netdata/netdata) | Datadog | real-time monitoring |
-| 71 | [Nhost](https://github.com/nhost/nhost) | Firebase | GraphQL backend |
-| 72 | [OneDev](https://github.com/theonedev/onedev) | GitHub | Git with CI and kanban |
-| 73 | [OpenFaaS](https://github.com/openfaas/faas) | AWS Lambda | serverless functions |
-| 74 | [OpenTofu](https://github.com/opentofu/opentofu) | Terraform Cloud | infrastructure as code |
-| 75 | [Parse Server](https://github.com/parse-community/parse-server) | Firebase | mobile backend |
-| 76 | [Payload](https://github.com/payloadcms/payload) | Sanity | CMS in TypeScript |
-| 77 | [Penpot](https://github.com/penpot/penpot) | Figma | interface design |
-| 78 | [pgAdmin](https://github.com/pgadmin-org/pgadmin4) | Navicat | PostgreSQL admin panel |
-| 79 | [Piku](https://github.com/piku/piku) | Heroku | the smallest PaaS |
-| 80 | [Playwright](https://github.com/microsoft/playwright) | BrowserStack Automate | browser testing |
-| 81 | [Podman](https://github.com/podman-container-tools/podman) | Docker Desktop | daemonless containers |
-| 82 | [Podman Desktop](https://github.com/podman-desktop/podman-desktop) | Docker Desktop | container GUI |
-| 83 | [Portainer](https://github.com/portainer/portainer) | Docker Desktop | container dashboard |
-| 84 | [PostgreSQL](https://github.com/postgres/postgres) | Oracle | relational database |
-| 85 | [PostgREST](https://github.com/PostgREST/postgrest) | backend SaaS | REST from PostgreSQL |
-| 86 | [Prometheus](https://github.com/prometheus/prometheus) | Datadog | metrics collection |
-| 87 | [Renovate](https://github.com/renovatebot/renovate) | manual updates | dependency updates |
-| 88 | [Scalar](https://github.com/scalar/scalar) | ReadMe | API reference |
-| 89 | [Selenium](https://github.com/SeleniumHQ/selenium) | Sauce Labs | test automation |
-| 90 | [Semgrep](https://github.com/semgrep/semgrep) | Snyk Code | static analysis |
-| 91 | [Sentry](https://github.com/getsentry/sentry) | Rollbar | error tracking |
-| 92 | [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) | TablePlus | MySQL on macOS |
-| 93 | [SigNoz](https://github.com/SigNoz/signoz) | New Relic | APM on OpenTelemetry |
-| 94 | [SonarQube](https://github.com/SonarSource/sonarqube) | Codacy | code quality analysis |
-| 95 | [Sourcebot](https://github.com/sourcebot-dev/sourcebot) | Sourcegraph | code search |
-| 96 | [Strapi](https://github.com/strapi/strapi) | Contentful | headless CMS |
-| 97 | [Supabase](https://github.com/supabase/supabase) | Firebase | Postgres with an API |
-| 98 | [Swagger UI](https://github.com/swagger-api/swagger-ui) | Stoplight | API documentation |
-| 99 | [Tekton](https://github.com/tektoncd/pipeline) | AWS CodePipeline | CI/CD on Kubernetes |
-| 100 | [Theia](https://github.com/eclipse-theia/theia) | VS Code | IDE platform |
-| 101 | [Unleash](https://github.com/Unleash/unleash) | LaunchDarkly | feature flags |
-| 102 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | UptimeRobot | uptime monitoring |
-| 103 | [Valkey](https://github.com/valkey-io/valkey) | Redis Enterprise | key-value store |
-| 104 | [Verdaccio](https://github.com/verdaccio/verdaccio) | npm Private | private npm repository |
-| 105 | [Vim](https://github.com/vim/vim) | commercial editors | classic editor |
-| 106 | [VitePress](https://github.com/vuejs/vitepress) | ReadMe | Vite-based documentation |
-| 107 | [VSCodium](https://github.com/VSCodium/vscodium) | VS Code | editor without telemetry |
-| 108 | [Wagtail](https://github.com/wagtail/wagtail) | Adobe AEM | CMS on Django |
-| 109 | [WireMock](https://github.com/wiremock/wiremock) | Mocky | API mocks |
-| 110 | [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | Travis CI | lightweight CI |
-| 111 | [WordPress](https://github.com/WordPress/WordPress) | Wix | popular CMS |
-| 112 | [Yaak](https://github.com/mountain-loop/yaak) | Insomnia | desktop API client |
-| 113 | [Zabbix](https://github.com/zabbix/zabbix) | PRTG | infrastructure monitoring |
-| 114 | [Zed](https://github.com/zed-industries/zed) | Sublime Text | fast editor in Rust |
+| 63 | [lazydocker](https://github.com/jesseduffield/lazydocker) | Docker Desktop | terminal Docker interface |
+| 64 | [Locust](https://github.com/locustio/locust) | BlazeMeter | testing in Python |
+| 65 | [Loki](https://github.com/grafana/loki) | Splunk | log aggregation |
+| 66 | [MariaDB](https://github.com/MariaDB/server) | Oracle MySQL | MySQL fork |
+| 67 | [marimo](https://github.com/marimo-team/marimo) | Hex | reactive notebooks |
+| 68 | [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Charles Proxy | traffic analysis |
+| 69 | [MkDocs Material](https://github.com/squidfunk/mkdocs-material) | GitBook | docs from Markdown |
+| 70 | [Neovim](https://github.com/neovim/neovim) | commercial editors | extensible editor |
+| 71 | [Netdata](https://github.com/netdata/netdata) | Datadog | real-time monitoring |
+| 72 | [Nhost](https://github.com/nhost/nhost) | Firebase | GraphQL backend |
+| 73 | [OneDev](https://github.com/theonedev/onedev) | GitHub | Git with CI and kanban |
+| 74 | [OpenFaaS](https://github.com/openfaas/faas) | AWS Lambda | serverless functions |
+| 75 | [OpenTofu](https://github.com/opentofu/opentofu) | Terraform Cloud | infrastructure as code |
+| 76 | [Parse Server](https://github.com/parse-community/parse-server) | Firebase | mobile backend |
+| 77 | [Payload](https://github.com/payloadcms/payload) | Sanity | CMS in TypeScript |
+| 78 | [Penpot](https://github.com/penpot/penpot) | Figma | interface design |
+| 79 | [pgAdmin](https://github.com/pgadmin-org/pgadmin4) | Navicat | PostgreSQL admin panel |
+| 80 | [Piku](https://github.com/piku/piku) | Heroku | the smallest PaaS |
+| 81 | [Playwright](https://github.com/microsoft/playwright) | BrowserStack Automate | browser testing |
+| 82 | [Podman](https://github.com/podman-container-tools/podman) | Docker Desktop | daemonless containers |
+| 83 | [Podman Desktop](https://github.com/podman-desktop/podman-desktop) | Docker Desktop | container GUI |
+| 84 | [Portainer](https://github.com/portainer/portainer) | Docker Desktop | container dashboard |
+| 85 | [PostgreSQL](https://github.com/postgres/postgres) | Oracle | relational database |
+| 86 | [PostgREST](https://github.com/PostgREST/postgrest) | backend SaaS | REST from PostgreSQL |
+| 87 | [Prometheus](https://github.com/prometheus/prometheus) | Datadog | metrics collection |
+| 88 | [Renovate](https://github.com/renovatebot/renovate) | manual updates | dependency updates |
+| 89 | [Scalar](https://github.com/scalar/scalar) | ReadMe | API reference |
+| 90 | [Selenium](https://github.com/SeleniumHQ/selenium) | Sauce Labs | test automation |
+| 91 | [Semgrep](https://github.com/semgrep/semgrep) | Snyk Code | static analysis |
+| 92 | [Sentry](https://github.com/getsentry/sentry) | Rollbar | error tracking |
+| 93 | [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) | TablePlus | MySQL on macOS |
+| 94 | [SigNoz](https://github.com/SigNoz/signoz) | New Relic | APM on OpenTelemetry |
+| 95 | [SonarQube](https://github.com/SonarSource/sonarqube) | Codacy | code quality analysis |
+| 96 | [Sourcebot](https://github.com/sourcebot-dev/sourcebot) | Sourcegraph | code search |
+| 97 | [Strapi](https://github.com/strapi/strapi) | Contentful | headless CMS |
+| 98 | [Supabase](https://github.com/supabase/supabase) | Firebase | Postgres with an API |
+| 99 | [Swagger UI](https://github.com/swagger-api/swagger-ui) | Stoplight | API documentation |
+| 100 | [Tekton](https://github.com/tektoncd/pipeline) | AWS CodePipeline | CI/CD on Kubernetes |
+| 101 | [Theia](https://github.com/eclipse-theia/theia) | VS Code | IDE platform |
+| 102 | [Unleash](https://github.com/Unleash/unleash) | LaunchDarkly | feature flags |
+| 103 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | UptimeRobot | uptime monitoring |
+| 104 | [Valkey](https://github.com/valkey-io/valkey) | Redis Enterprise | key-value store |
+| 105 | [Verdaccio](https://github.com/verdaccio/verdaccio) | npm Private | private npm repository |
+| 106 | [Vim](https://github.com/vim/vim) | commercial editors | classic editor |
+| 107 | [VitePress](https://github.com/vuejs/vitepress) | ReadMe | Vite-based documentation |
+| 108 | [VSCodium](https://github.com/VSCodium/vscodium) | VS Code | editor without telemetry |
+| 109 | [Wagtail](https://github.com/wagtail/wagtail) | Adobe AEM | CMS on Django |
+| 110 | [WireMock](https://github.com/wiremock/wiremock) | Mocky | API mocks |
+| 111 | [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | Travis CI | lightweight CI |
+| 112 | [WordPress](https://github.com/WordPress/WordPress) | Wix | popular CMS |
+| 113 | [Yaak](https://github.com/mountain-loop/yaak) | Insomnia | desktop API client |
+| 114 | [Zabbix](https://github.com/zabbix/zabbix) | PRTG | infrastructure monitoring |
+| 115 | [Zed](https://github.com/zed-industries/zed) | Sublime Text | fast editor in Rust |
 
 ---
 

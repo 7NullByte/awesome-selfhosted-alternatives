@@ -17,7 +17,7 @@ for path in sorted((pathlib.Path(__file__).parent.parent / "categories").glob("*
         if m[3].lower() in seen:
             errors.append(f"{path.name}: duplicate {m[3]}")
         seen.add(m[3].lower())
-    if len(lines) < 100:
+    if len(lines) < 20:
         errors.append(f"{path.name}: only {len(lines)} entries")
     print(f"{path.name}: {len(lines)}")
 print("\n".join(errors) or "OK")

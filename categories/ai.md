@@ -1,6 +1,6 @@
 # 🤖 Artificial intelligence
 
-[← Home](../README.md) · **108 entries**
+[← Home](../README.md) · **110 entries**
 
 | # | Program | Alternative to | Description |
 |---:|---|---|---|
@@ -65,53 +65,55 @@
 | 59 | [llamafile](https://github.com/mozilla-ai/llamafile) | ChatGPT | model in a single file |
 | 60 | [LlamaIndex](https://github.com/run-llama/llama_index) | Assistants API | data indexing for LLMs |
 | 61 | [Lobe Chat](https://github.com/lobehub/lobehub) | ChatGPT | modern interface with agents |
-| 62 | [LocalAI](https://github.com/mudler/LocalAI) | OpenAI API | compatible API run locally |
-| 63 | [Marker](https://github.com/datalab-to/marker) | Mathpix | PDF to Markdown |
-| 64 | [MarkItDown](https://github.com/microsoft/markitdown) | AI conversion services | files to Markdown |
-| 65 | [Milvus](https://github.com/milvus-io/milvus) | Pinecone | scalable vector database |
-| 66 | [MLC LLM](https://github.com/mlc-ai/mlc-llm) | cloud APIs | models across multiple devices |
-| 67 | [MLflow](https://github.com/mlflow/mlflow) | Weights & Biases | experiment tracking |
-| 68 | [MLX LM](https://github.com/ml-explore/mlx-lm) | cloud APIs | models on Apple Silicon |
-| 69 | [NeMo](https://github.com/NVIDIA-NeMo/Speech) | Azure Speech | speech and model toolkit |
-| 70 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPT | lightweight web client |
-| 71 | [Ollama](https://github.com/ollama/ollama) | ChatGPT API | local LLMs |
-| 72 | [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | Code Interpreter | code execution from chat |
-| 73 | [Open WebUI](https://github.com/open-webui/open-webui) | ChatGPT | chat interface for LLMs |
-| 74 | [OpenCode](https://github.com/anomalyco/opencode) | Claude Code | coding agent in the terminal |
-| 75 | [OpenHands](https://github.com/OpenHands/OpenHands) | Devin | developer agent |
-| 76 | [OpenVoice](https://github.com/myshell-ai/OpenVoice) | ElevenLabs | voice timbre cloning |
-| 77 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Amazon Textract | multilingual OCR |
-| 78 | [Perplexica](https://github.com/ItzCrazyKns/Vane) | Perplexity | search engine with AI answers |
-| 79 | [pgvector](https://github.com/pgvector/pgvector) | Pinecone | vectors in PostgreSQL |
-| 80 | [Phoenix](https://github.com/Arize-ai/phoenix) | LangSmith | LLM tracing and evaluation |
-| 81 | [PrivateGPT](https://github.com/zylon-ai/private-gpt) | ChatPDF | private questions about your files |
-| 82 | [promptfoo](https://github.com/promptfoo/promptfoo) | platformy ewaluacji SaaS | prompt testing |
-| 83 | [Qdrant](https://github.com/qdrant/qdrant) | Pinecone | vector database in Rust |
-| 84 | [RAGFlow](https://github.com/infiniflow/ragflow) | Vectara | RAG engine for documents |
-| 85 | [Ray](https://github.com/ray-project/ray) | Vertex AI | distributed computing |
-| 86 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | Topaz Photo AI | photo quality enhancement |
-| 87 | [rembg](https://github.com/danielgatis/rembg) | remove.bg | background removal |
-| 88 | [SD.Next](https://github.com/vladmandic/sdnext) | DALL-E | multi-model generator |
-| 89 | [Segment Anything](https://github.com/facebookresearch/segment-anything) | Canva Magic Grab | image segmentation |
-| 90 | [SGLang](https://github.com/sgl-project/sglang) | cloud inference APIs | fast model serving |
-| 91 | [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character.AI | chat with characters |
-| 92 | [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Midjourney | popular SD web UI |
-| 93 | [Supervision](https://github.com/roboflow/supervision) | Roboflow Cloud | computer vision tools |
-| 94 | [Surya](https://github.com/datalab-to/surya) | Azure Document AI | OCR and layout analysis |
-| 95 | [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) | Leonardo AI | ComfyUI-based interface |
-| 96 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | Google Vision OCR | text recognition |
-| 97 | [text-generation-webui](https://github.com/oobabooga/textgen) | ChatGPT | feature-rich interface for models |
-| 98 | [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) | Moises | vocal removal |
-| 99 | [Ultralytics](https://github.com/ultralytics/ultralytics) | Amazon Rekognition | YOLO object detection |
-| 100 | [Unsloth](https://github.com/unslothai/unsloth) | OpenAI Fine-tuning | fast fine-tuning |
-| 101 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | LlamaParse | data preparation for RAG |
-| 102 | [Upscayl](https://github.com/upscayl/upscayl) | Topaz Gigapixel | image upscaling |
-| 103 | [vLLM](https://github.com/vllm-project/vllm) | OpenAI API | fast model server |
-| 104 | [Vosk](https://github.com/alphacep/vosk-api) | Google Speech | offline speech recognition |
-| 105 | [Weaviate](https://github.com/weaviate/weaviate) | Pinecone | vector database with modules |
-| 106 | [Whisper](https://github.com/openai/whisper) | Google Speech-to-Text | speech transcription |
-| 107 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Otter.ai | Whisper on CPU |
-| 108 | [WhisperX](https://github.com/m-bain/whisperX) | Rev | subtitles with speaker separation |
+| 62 | [LocalAGI](https://github.com/mudler/LocalAGI) | hosted agent platforms | local agent platform |
+| 63 | [LocalAI](https://github.com/mudler/LocalAI) | OpenAI API | compatible API run locally |
+| 64 | [Marker](https://github.com/datalab-to/marker) | Mathpix | PDF to Markdown |
+| 65 | [MarkItDown](https://github.com/microsoft/markitdown) | AI conversion services | files to Markdown |
+| 66 | [Milvus](https://github.com/milvus-io/milvus) | Pinecone | scalable vector database |
+| 67 | [MLC LLM](https://github.com/mlc-ai/mlc-llm) | cloud APIs | models across multiple devices |
+| 68 | [MLflow](https://github.com/mlflow/mlflow) | Weights & Biases | experiment tracking |
+| 69 | [MLX LM](https://github.com/ml-explore/mlx-lm) | cloud APIs | models on Apple Silicon |
+| 70 | [NeMo](https://github.com/NVIDIA-NeMo/Speech) | Azure Speech | speech and model toolkit |
+| 71 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPT | lightweight web client |
+| 72 | [Ollama](https://github.com/ollama/ollama) | ChatGPT API | local LLMs |
+| 73 | [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | Code Interpreter | code execution from chat |
+| 74 | [Open WebUI](https://github.com/open-webui/open-webui) | ChatGPT | chat interface for LLMs |
+| 75 | [OpenCode](https://github.com/anomalyco/opencode) | Claude Code | coding agent in the terminal |
+| 76 | [OpenHands](https://github.com/OpenHands/OpenHands) | Devin | developer agent |
+| 77 | [OpenVoice](https://github.com/myshell-ai/OpenVoice) | ElevenLabs | voice timbre cloning |
+| 78 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Amazon Textract | multilingual OCR |
+| 79 | [Perplexica](https://github.com/ItzCrazyKns/Vane) | Perplexity | search engine with AI answers |
+| 80 | [pgvector](https://github.com/pgvector/pgvector) | Pinecone | vectors in PostgreSQL |
+| 81 | [Phoenix](https://github.com/Arize-ai/phoenix) | LangSmith | LLM tracing and evaluation |
+| 82 | [PrivateGPT](https://github.com/zylon-ai/private-gpt) | ChatPDF | private questions about your files |
+| 83 | [promptfoo](https://github.com/promptfoo/promptfoo) | platformy ewaluacji SaaS | prompt testing |
+| 84 | [Qdrant](https://github.com/qdrant/qdrant) | Pinecone | vector database in Rust |
+| 85 | [RAGFlow](https://github.com/infiniflow/ragflow) | Vectara | RAG engine for documents |
+| 86 | [Ray](https://github.com/ray-project/ray) | Vertex AI | distributed computing |
+| 87 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | Topaz Photo AI | photo quality enhancement |
+| 88 | [rembg](https://github.com/danielgatis/rembg) | remove.bg | background removal |
+| 89 | [SD.Next](https://github.com/vladmandic/sdnext) | DALL-E | multi-model generator |
+| 90 | [Segment Anything](https://github.com/facebookresearch/segment-anything) | Canva Magic Grab | image segmentation |
+| 91 | [SGLang](https://github.com/sgl-project/sglang) | cloud inference APIs | fast model serving |
+| 92 | [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character.AI | chat with characters |
+| 93 | [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Midjourney | popular SD web UI |
+| 94 | [StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) | Midjourney | image generation interface |
+| 95 | [Supervision](https://github.com/roboflow/supervision) | Roboflow Cloud | computer vision tools |
+| 96 | [Surya](https://github.com/datalab-to/surya) | Azure Document AI | OCR and layout analysis |
+| 97 | [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) | Leonardo AI | ComfyUI-based interface |
+| 98 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | Google Vision OCR | text recognition |
+| 99 | [text-generation-webui](https://github.com/oobabooga/textgen) | ChatGPT | feature-rich interface for models |
+| 100 | [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) | Moises | vocal removal |
+| 101 | [Ultralytics](https://github.com/ultralytics/ultralytics) | Amazon Rekognition | YOLO object detection |
+| 102 | [Unsloth](https://github.com/unslothai/unsloth) | OpenAI Fine-tuning | fast fine-tuning |
+| 103 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | LlamaParse | data preparation for RAG |
+| 104 | [Upscayl](https://github.com/upscayl/upscayl) | Topaz Gigapixel | image upscaling |
+| 105 | [vLLM](https://github.com/vllm-project/vllm) | OpenAI API | fast model server |
+| 106 | [Vosk](https://github.com/alphacep/vosk-api) | Google Speech | offline speech recognition |
+| 107 | [Weaviate](https://github.com/weaviate/weaviate) | Pinecone | vector database with modules |
+| 108 | [Whisper](https://github.com/openai/whisper) | Google Speech-to-Text | speech transcription |
+| 109 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Otter.ai | Whisper on CPU |
+| 110 | [WhisperX](https://github.com/m-bain/whisperX) | Rev | subtitles with speaker separation |
 
 ---
 

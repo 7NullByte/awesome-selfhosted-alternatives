@@ -24,7 +24,26 @@
     "networking.md": "Networking and remote access",
     "privacy.md": "Privacy and security",
     "productivity.md": "Productivity",
-    "utilities.md": "Utilities and other apps"
+    "utilities.md": "Utilities and other apps",
+    "mods-discord.md": "Discord mods, plugins and themes",
+    "mods-spotify.md": "Spotify and Spicetify add-ons",
+    "mods-steam.md": "Steam and Steam Deck add-ons",
+    "mods-browser.md": "Browser userscripts and themes",
+    "mods-editors-1.md": "Code editor plugins and themes (part 1)",
+    "mods-editors-2.md": "Code editor plugins and themes (part 2)",
+    "mods-editors-3.md": "Code editor plugins and themes (part 3)",
+    "mods-notes-1.md": "Note app plugins and themes (part 1)",
+    "mods-notes-2.md": "Note app plugins and themes (part 2)",
+    "mods-notes-3.md": "Note app plugins and themes (part 3)",
+    "mods-notes-4.md": "Note app plugins and themes (part 4)",
+    "mods-notes-5.md": "Note app plugins and themes (part 5)",
+    "mods-notes-6.md": "Note app plugins and themes (part 6)",
+    "mods-notes-7.md": "Note app plugins and themes (part 7)",
+    "mods-home-assistant-1.md": "Home Assistant add-ons (part 1)",
+    "mods-home-assistant-2.md": "Home Assistant add-ons (part 2)",
+    "mods-home-assistant-3.md": "Home Assistant add-ons (part 3)",
+    "mods-launchers.md": "Launcher plugins",
+    "mods-apps.md": "Other app mods and plugins"
   };
 
   window.DATA = {

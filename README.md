@@ -4,7 +4,7 @@
 
 <p align="center">11036 open and self-hosted alternatives to popular software and services.</p>
 
-**🔎 [Search all programs](docs/index.html)** 
+**🔎 [Search all programs](https://7nullbyte.github.io/awesome-selfhosted-alternatives/)** 
 
 
 ## Categories

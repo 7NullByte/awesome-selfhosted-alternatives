@@ -2,7 +2,7 @@
 
 1. Fork the repository and create a new branch.
 2. Add a row to the right file in `categories/`, keeping alphabetical order and numbering.
-3. Run `python scripts/validate.py`.
+3. Run `python scripts/validate.py` and `python scripts/build.py`.
 4. Open a pull request and explain why the project is worth adding.
 
 ## Criteria

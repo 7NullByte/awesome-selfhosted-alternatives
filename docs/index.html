@@ -2,425 +2,572 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Search alternatives</title>
-
-  <style>
-    :root {
-      color-scheme: dark;
-
-      --bg: #101010;
-      --bg2: #181818;
-      --fg: #eeeeee;
-      --muted: #929292;
-      --rule: #353535;
-      --accent: #ffffff;
-      --card: rgba(255,255,255,.045);
-      --card-hover: rgba(255,255,255,.085);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      color-scheme: dark;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0 auto;
-      min-height: 100vh;
-      max-width: 900px;
-      padding: 36px 22px 80px;
-
-      color: var(--fg);
-      font-family:
-        "Segoe UI",
-        "Helvetica Neue",
-        system-ui,
-        sans-serif;
-
-      font-size: 15px;
-      line-height: 1.7;
-
-      background:
-        radial-gradient(
-          900px 600px at 50% -15%,
-          rgba(255,255,255,.075),
-          transparent 70%
-        ),
-        linear-gradient(
-          145deg,
-          #191919,
-          #101010 55%,
-          #080808
-        );
-
-      background-attachment: fixed;
-    }
-
-    h1 {
-      text-align: center;
-      font-size: clamp(26px, 5vw, 36px);
-      font-weight: 750;
-      letter-spacing: -.055em;
-      margin: 35px 0 30px;
-
-      color: #fff;
-
-      text-shadow:
-        0 0 25px rgba(255,255,255,.12);
-    }
-
-    #q {
-      width: 100%;
-      padding: 15px 19px;
-      margin-bottom: 13px;
-
-      color: var(--fg);
-      background: rgba(255,255,255,.055);
-
-      border: 1px solid var(--rule);
-      border-radius: 14px;
-
-      outline: none;
-      font: inherit;
-      font-size: 15px;
-
-      transition: .2s ease;
-    }
-
-    #q::placeholder {
-      color: #777;
-    }
-
-    #q:focus {
-      border-color: #999;
-      background: rgba(255,255,255,.085);
-      box-shadow: 0 0 0 4px rgba(255,255,255,.045);
-    }
-
-    .filters {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-
-    select {
-      padding: 11px 15px;
-
-      color: var(--fg);
-      background: #202020;
-
-      border: 1px solid var(--rule);
-      border-radius: 11px;
-
-      font: inherit;
-      outline: none;
-      cursor: pointer;
-
-      transition: .2s ease;
-    }
-
-    select:hover {
-      border-color: #777;
-    }
-
-    select option {
-      background: #181818;
-      color: white;
-    }
-
-    #n {
-      display: inline-block;
-      color: var(--muted);
-      font-size: 13px;
-      letter-spacing: .02em;
-    }
-
-    #l {
-      list-style: none;
-      padding: 0;
-      margin: 8px 0 26px;
-
-      display: grid;
-      gap: 10px;
-    }
-
-    #l li {
-      position: relative;
-      margin: 0;
-      padding: 16px 19px;
-
-      background: var(--card);
-      border: 1px solid #303030;
-      border-radius: 13px;
-
-      color: #aaa;
-      font-size: 13px;
-
-      transition:
-        background .2s ease,
-        border-color .2s ease,
-        transform .2s ease,
-        box-shadow .2s ease;
-
-      animation: appear .3s ease both;
-    }
-
-    #l li:hover {
-      background: var(--card-hover);
-      border-color: #656565;
-      transform: translateY(-2px);
-
-      box-shadow:
-        0 8px 25px rgba(0,0,0,.25);
-    }
-
-    #l li a {
-      display: inline-block;
-
-      color: #fff;
-      font-size: 16px;
-      font-weight: 650;
-      letter-spacing: -.02em;
-
-      text-decoration: none;
-      border: none;
-
-      transition: opacity .2s ease;
-    }
-
-    #l li a:hover {
-      opacity: .65;
-    }
-
-    #l li small {
-      display: inline-block;
-      margin-left: 8px;
-
-      color: #999;
-      font-size: 12px;
-      font-weight: 500;
-    }
-
-    button {
-      display: block;
-      margin: 25px auto 0;
-      padding: 12px 27px;
-
-      color: #111;
-      background: #eee;
-
-      border: 1px solid #fff;
-      border-radius: 999px;
-
-      font: inherit;
-      font-size: 14px;
-      font-weight: 700;
-
-      cursor: pointer;
-
-      transition:
-        background .2s ease,
-        transform .2s ease,
-        box-shadow .2s ease;
-    }
-
-    button:hover {
-      background: #fff;
-      transform: translateY(-2px);
-
-      box-shadow:
-        0 5px 25px rgba(255,255,255,.13);
-    }
-
-    button:active {
-      transform: scale(.97);
-    }
-
-    button[hidden] {
-      display: none;
-    }
-
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-
-    ::-webkit-scrollbar-track {
-      background: #101010;
-    }
-
-    ::-webkit-scrollbar-thumb {
-      background: #444;
-      border-radius: 20px;
-    }
-
-    ::-webkit-scrollbar-thumb:hover {
-      background: #777;
-    }
-
-    ::selection {
-      color: #000;
-      background: #ddd;
-    }
-    
-    @keyframes appear {
-      from {
-        opacity: 0;
-        transform: translateY(7px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    @media (max-width: 600px) {
-      body {
-        padding: 20px 14px 60px;
-      }
-
-      h1 {
-        margin: 25px 0;
-      }
-
-      #l li {
-        padding: 14px;
-      }
-
-      #l li a {
-        font-size: 15px;
-      }
-
-      select {
-        max-width: 100%;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b0b">
+<title>Search alternatives</title>
+
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0b0b0b;
+  --fg: #ededed;
+  --muted: #888;
+  --border: rgba(255,255,255,.12);
+  --card: rgba(255,255,255,.045);
+  --card-hover: rgba(255,255,255,.085);
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 35px 20px 90px;
+  color: var(--fg);
+  font-family: "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+
+  background:
+    radial-gradient(ellipse at 50% 0%, #292929 0%, transparent 55%),
+    linear-gradient(145deg, #171717, #0b0b0b 65%, #050505);
+
+  background-attachment: fixed;
+}
+
+#waifu {
+  position: fixed;
+  right: 1vw;
+  bottom: 0;
+  height: 90vh;
+  max-width: 46vw;
+  object-fit: contain;
+  object-position: bottom right;
+  opacity: .16;
+  z-index: 0;
+  pointer-events: none;
+  filter: grayscale(1) contrast(.9);
+
+  mask-image: linear-gradient(to top, transparent 0%, #000 25%);
+  -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 25%);
+}
+
+.wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+  margin: auto;
+}
+
+.header {
+  text-align: center;
+  padding: 45px 10px 32px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(29px, 5vw, 40px);
+  font-weight: 800;
+  letter-spacing: -.065em;
+  color: #fff;
+  text-shadow: 0 0 30px rgba(255,255,255,.17);
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  color: #888;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.search-box {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
+  font-size: 21px;
+  pointer-events: none;
+}
+
+#q {
+  width: 100%;
+  height: 56px;
+  padding: 0 18px 0 48px;
+  color: white;
+  background: rgba(255,255,255,.055);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+  transition: .25s ease;
+  backdrop-filter: blur(12px);
+}
+
+#q::placeholder {
+  color: #777;
+}
+
+#q:focus {
+  border-color: #aaa;
+  background: rgba(255,255,255,.085);
+  box-shadow: 0 0 0 4px rgba(255,255,255,.045);
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 18px 0 22px;
+}
+
+.select-wrap {
+  position: relative;
+  min-width: 190px;
+}
+
+.select-wrap::after {
+  content: "";
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 1.5px solid #aaa;
+  border-bottom: 1.5px solid #aaa;
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+  transition: .2s ease;
+}
+
+.select-wrap:focus-within::after {
+  transform: translateY(-25%) rotate(225deg);
+}
+
+#c {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  min-width: 190px;
+  height: 44px;
+  padding: 0 42px 0 15px;
+  color: #eee;
+  background: rgba(255,255,255,.055);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  outline: none;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+#c:hover,
+#c:focus {
+  border-color: #888;
+  background-color: #222;
+}
+
+#c option {
+  background: #171717;
+  color: #eee;
+}
+
+#n {
+  color: #888;
+  font-size: 12px;
+  letter-spacing: .04em;
+}
+
+#l {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+#l li {
+  padding: 17px 19px;
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,.085);
+  border-radius: 14px;
+  color: #aaa;
+  font-size: 13px;
+  backdrop-filter: blur(10px);
+
+  transition:
+    background .2s ease,
+    border-color .2s ease,
+    transform .2s ease,
+    box-shadow .2s ease;
+
+  animation: appear .35s ease both;
+}
+
+#l li:hover {
+  background: var(--card-hover);
+  border-color: rgba(255,255,255,.27);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+#l li a {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -.025em;
+  text-decoration: none;
+  transition: opacity .2s ease;
+}
+
+#l li a:hover {
+  opacity: .6;
+}
+
+#l li small {
+  margin-left: 9px;
+  color: #777;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+#l li br {
+  display: block;
+  content: "";
+  margin-top: 5px;
+}
+
+#empty {
+  display: none;
+  padding: 45px 20px;
+  text-align: center;
+  color: #777;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+#empty.visible {
+  display: block;
+}
+
+#empty strong {
+  display: block;
+  color: #ddd;
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+#empty span {
+  font-size: 13px;
+}
+
+#l:empty {
+  display: none;
+}
+
+#more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+#m {
+  padding: 12px 30px;
+  color: #111;
+  background: #eee;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+#m:hover {
+  background: white;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 25px rgba(255,255,255,.12);
+}
+
+#m:active {
+  transform: scale(.96);
+}
+
+#m[hidden] {
+  display: none;
+}
+
+.footer {
+  margin-top: 55px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: #666;
+  font-size: 11px;
+  letter-spacing: .08em;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #777;
+}
+
+::selection {
+  color: #000;
+  background: #fff;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width: 640px) {
+  body {
+    padding: 15px 14px 60px;
+  }
+
+  #waifu {
+    height: 70vh;
+    max-width: 90vw;
+    right: 0;
+    opacity: .09;
+  }
+
+  .header {
+    padding: 35px 5px 25px;
+  }
+
+  .filters {
+    align-items: stretch;
+  }
+
+  .select-wrap,
+  #c {
+    width: 100%;
+  }
+
+  #n {
+    width: 100%;
+  }
+
+  #l li {
+    padding: 15px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <h1>Search alternatives</h1>
+<img id="waifu" alt="" aria-hidden="true">
 
-  <input
-    id="q"
-    type="search"
-    placeholder="Notion, Spotify, photo…"
-    autocomplete="off"
-    autofocus
-  >
+<div class="wrap">
+
+  <header class="header">
+    <h1>Search alternatives</h1>
+    <p class="subtitle">Discover better alternatives</p>
+  </header>
+
+  <div class="search-box">
+    <span class="search-icon">⌕</span>
+    <input
+      id="q"
+      type="search"
+      placeholder="Notion, Spotify, photo…"
+      autocomplete="off"
+      autofocus
+    >
+  </div>
 
   <div class="filters">
-    <select id="c">
-      <option value="">All categories</option>
-    </select>
+    <div class="select-wrap">
+      <select id="c">
+        <option value="">All categories</option>
+      </select>
+    </div>
 
     <span id="n">Loading...</span>
   </div>
 
   <ul id="l"></ul>
 
-  <button id="m" type="button">
-    Show more
-  </button>
+  <div id="empty">
+    <strong>No results found</strong>
+    <span>Try another search phrase or category.</span>
+  </div>
 
-  <script src="data.js"></script>
+  <div id="more-wrap">
+    <button id="m" type="button">Show more ↓</button>
+  </div>
 
-  <script>
-    const $ = id => document.getElementById(id);
+  <footer class="footer">
+    SEARCH ALTERNATIVES · DISCOVER SOMETHING NEW
+  </footer>
 
-    let max = 100;
-    DATA.cats.forEach((name, index) => {
-      $('c').add(new Option(name, index));
+</div>
+
+<script>
+(function () {
+  var girls = [
+    "anime-angel-angels-f4fedc8bdece753d52194942c9208a0c.png",
+    "anime-catgirl-female-manga-anime-5f05a0d6d2365127d56b3201347bb931.png",
+    "anime-female-manga-deviantart-anime-c21040575c55246776c9eaa04358e794.png",
+    "anime-girl-desktop-wallpaper-deviantart-cute-girl-e106054dd70335cdbb959d7df059c792.png",
+    "anime-high-school-dxd-thigh-koneko-tōjo-foot-anime-b5637848622a6f4adf516b61b2476503.png",
+    "anime-tsundere-manga-yandere-anime-e0c76b7422d8e70fdf5341da4c533320.png",
+    "black-hair-hime-cut-art-long-hair-asuna-c6ea18bb84fcb8462a74dd7ebc891a26.png",
+    "catgirl-anime-cosplay-drawing-anime-girl-f34129e138c3da47bf75cab82eaddf35.png",
+    "catgirl-anime-kemonomimi-ecchi-maneki-neko-b19029eac52c94818becb18638400ffd.png",
+    "catgirl-anime-manga-cat-5b251b20bbdb5ad6533b7a68ba2954ad.png",
+    "danganronpa-trigger-happy-havoc-desktop-wallpaper-anime-cute-girl-be9a0be822c44b3e5f11acca1109f537.png",
+    "kashiwazaki-deviantart-haganai-anime-quiet-girl-e594b796e3385ff299acb51a3b4b4ee8.png",
+    "nekopara-chocolate-neko-works-anime-catgirl-vanilla-65acdf9d7b8748c148f4a807beba93eb.png"
+  ];
+
+  var pick = girls[Math.floor(Math.random() * girls.length)];
+  var img = document.getElementById("waifu");
+
+  img.src = "https://hexrays.su/cuteanimegirls/" + encodeURIComponent(pick);
+
+  img.onerror = function () {
+    img.style.display = "none";
+  };
+})();
+
+(function () {
+  const $ = id => document.getElementById(id);
+
+  let max = 100;
+
+  function draw() {
+    const words = $("q").value
+      .toLowerCase()
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean);
+
+    const category = $("c").value;
+
+    const results = DATA.rows.filter(x => {
+      const matchesCategory =
+        category === "" || String(x[4]) === category;
+
+      const searchable =
+        (x[0] + " " + x[2] + " " + x[3]).toLowerCase();
+
+      return matchesCategory &&
+        words.every(word => searchable.includes(word));
     });
 
-    function draw() {
-      const words = $('q').value
-        .toLowerCase()
-        .trim()
-        .split(/\s+/)
-        .filter(Boolean);
+    $("n").textContent = results.length + " results";
+    $("m").hidden = results.length <= max;
+    $("empty").classList.toggle("visible", results.length === 0);
 
-      const category = $('c').value;
+    const fragment = document.createDocumentFragment();
 
-      const results = DATA.rows.filter(x => {
-        const matchesCategory =
-          category === '' || String(x[4]) === category;
+    results.slice(0, max).forEach(x => {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      const small = document.createElement("small");
 
-        const searchable =
-          (x[0] + ' ' + x[2] + ' ' + x[3]).toLowerCase();
+      a.href = x[1];
+      a.textContent = x[0];
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
 
-        const matchesSearch =
-          words.every(word => searchable.includes(word));
+      small.textContent = " · " + x[2];
 
-        return matchesCategory && matchesSearch;
-      });
+      li.append(
+        a,
+        small,
+        document.createElement("br"),
+        document.createTextNode(x[3])
+      );
 
-      $('n').textContent =
-        results.length + ' results';
-
-      $('m').hidden =
-        results.length <= max;
-
-      const fragment = document.createDocumentFragment();
-
-      results.slice(0, max).forEach(x => {
-        const li = document.createElement('li');
-        const a = document.createElement('a');
-        const small = document.createElement('small');
-
-        a.href = x[1];
-        a.textContent = x[0];
-
-        small.textContent = ' · ' + x[2];
-
-        li.append(
-          a,
-          small,
-          document.createElement('br'),
-          document.createTextNode(x[3])
-        );
-
-        fragment.appendChild(li);
-      });
-
-      $('l').replaceChildren(fragment);
-    }
-
-    $('q').addEventListener('input', () => {
-      max = 100;
-      draw();
+      fragment.appendChild(li);
     });
 
-    $('c').addEventListener('change', () => {
-      max = 100;
-      draw();
-    });
+    $("l").replaceChildren(fragment);
+  }
 
-    $('m').addEventListener('click', () => {
-      max += 100;
-      draw();
-    });
+  if (typeof DATA === "undefined" || !DATA.cats || !DATA.rows) {
+    $("n").textContent = "Data could not be loaded";
+    $("empty").classList.add("visible");
+    return;
+  }
 
+  DATA.cats.forEach((name, index) => {
+    $("c").add(new Option(name, index));
+  });
+
+  $("q").addEventListener("input", () => {
+    max = 100;
     draw();
-  </script>
+  });
+
+  $("c").addEventListener("change", () => {
+    max = 100;
+    draw();
+  });
+
+  $("m").addEventListener("click", () => {
+    max += 100;
+    draw();
+  });
+
+  draw();
+})();
+</script>
 
 </body>
 </html>

@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Awesome Selfhosted Alternatives</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#16181d;--mut:#667;--line:#ddd;--acc:#2563eb}
+@media(prefers-color-scheme:dark){:root{--bg:#111318;--fg:#eceef2;--mut:#99a;--line:#2a2d36;--acc:#7aa7ff}}
+body{margin:0 auto;max-width:860px;padding:16px;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
+input,select,button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+input{flex:1;min-width:200px}.bar{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);padding:8px 0}
+a{color:var(--acc);font-weight:600}li{list-style:none;border-bottom:1px solid var(--line);padding:10px 0}ul{padding:0}small{color:var(--mut);display:block}
+</style></head><body>
+<h1>Awesome Selfhosted Alternatives</h1><p id="n"></p>
+<div class="bar"><input id="q" type="search" placeholder="What do you want to replace? e.g. Notion, Spotify" aria-label="Search"><select id="c" aria-label="Category"><option value="">All categories</option></select></div>
+<ul id="l"></ul><button id="m">Show more</button>
+<script src="data.js"></script>
+<script>
+const {cats,rows}=DATA,$=id=>document.getElementById(id);let hits=[],shown=0;
+cats.forEach((c,i)=>$('c').add(new Option(c,i)));
+function more(){for(const [name,url,alt,desc,cat] of hits.slice(shown,shown+=100)){
+ const li=document.createElement('li'),a=document.createElement('a'),s=document.createElement('small');
+ a.href=url;a.textContent=name;s.textContent='Alternative to: '+alt+' · '+cats[cat];li.append(a,' – '+desc,s);$('l').append(li)}
+ $('m').hidden=shown>=hits.length}
+function run(){const q=$('q').value.trim().toLowerCase(),c=$('c').value;
+ hits=rows.filter(r=>(c===''||r[4]==c)&&(!q||(r[0]+' '+r[2]+' '+r[3]).toLowerCase().includes(q)));
+ if(q){const rank=r=>r[2].toLowerCase()===q?0:r[2].toLowerCase().includes(q)&&!r[2].startsWith('≈')?1:r[0].toLowerCase().includes(q)?2:r[2].toLowerCase().includes(q)?3:4;hits.sort((a,b)=>rank(a)-rank(b))}
+ $('n').textContent=hits.length+' of '+rows.length+' programs';$('l').replaceChildren();shown=0;more();
+ history.replaceState(null,'',q?'#'+encodeURIComponent(q):location.pathname)}
+$('q').value=decodeURIComponent(location.hash.slice(1));$('q').oninput=$('c').onchange=run;$('m').onclick=more;run();
+</script></body></html>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sprawdza liczbę pozycji, format i duplikaty w categories/."""
+"""Checks the entry count, format and duplicates in categories/."""
 import pathlib, re, sys
 
 ROW = re.compile(r"^\| (\d+) \| \[(.+?)\]\((https://\S+?)\) \| .+ \| .+ \|$")
@@ -10,15 +10,15 @@ for path in sorted((pathlib.Path(__file__).parent.parent / "categories").glob("*
     for i, line in enumerate(lines, 1):
         m = ROW.match(line)
         if not m:
-            errors.append(f"{path.name}: zły format: {line}")
+            errors.append(f"{path.name}: bad format: {line}")
             continue
         if int(m[1]) != i:
-            errors.append(f"{path.name}: zła numeracja przy {m[2]}")
+            errors.append(f"{path.name}: wrong numbering at {m[2]}")
         if m[3].lower() in seen:
-            errors.append(f"{path.name}: duplikat {m[3]}")
+            errors.append(f"{path.name}: duplicate {m[3]}")
         seen.add(m[3].lower())
     if len(lines) < 100:
-        errors.append(f"{path.name}: tylko {len(lines)} pozycji")
+        errors.append(f"{path.name}: only {len(lines)} entries")
     print(f"{path.name}: {len(lines)}")
 print("\n".join(errors) or "OK")
 sys.exit(1 if errors else 0)

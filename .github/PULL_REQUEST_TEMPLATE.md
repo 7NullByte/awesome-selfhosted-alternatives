@@ -1,6 +1,6 @@
-## Co dodajesz lub zmieniasz?
+## What are you adding or changing?
 
-## Dlaczego?
+## Why?
 
-- [ ] Projekt ma publiczny kod i nie jest zarchiwizowany
-- [ ] `python scripts/validate.py` przechodzi
+- [ ] The project has public code and is not archived
+- [ ] `python scripts/validate.py` passes

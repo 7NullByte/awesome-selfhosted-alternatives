@@ -1,13 +1,13 @@
-# Bezpieczeństwo
+# Security
 
-To repozytorium zawiera listę linków i prosty skrypt sprawdzający.
+This repository contains a list of links and a simple checking script.
 
-## Zgłaszanie
+## Reporting
 
-Złośliwy lub przejęty link zgłoś przez **Security → Report a vulnerability** (jeśli jest włączone) albo prywatnie do opiekuna. Nie publikuj szczegółów w otwartym issue.
+Report a malicious or hijacked link through **Security → Report a vulnerability** (if enabled) or privately to a maintainer. Don't publish details in a public issue.
 
-Luki w opisanych programach zgłaszaj bezpośrednio ich autorom.
+Report vulnerabilities in the listed programs directly to their authors.
 
-## Uwaga
+## Note
 
-Obecność na liście nie oznacza audytu bezpieczeństwa. Przed wdrożeniem sprawdź projekt, aktualizuj go i rób kopie zapasowe.
+Being on the list does not mean a security audit. Before deploying a project, review it, keep it updated and make backups.

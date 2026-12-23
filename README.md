@@ -2,38 +2,38 @@
 
 <h1 align="center">Awesome Selfhosted Alternatives</h1>
 
-<p align="center">969 otwartych i samodzielnie hostowanych zamienników popularnych programów i usług.</p>
+<p align="center">969 open and self-hosted alternatives to popular software and services.</p>
 
-## Kategorie
+## Categories
 
-| | Kategoria | Pozycje |
+| | Category | Entries |
 |---|---|---:|
-| 🤖 | [Sztuczna inteligencja](categories/ai.md) | 108 |
-| ☁️ | [Chmura i pliki](categories/cloud-storage.md) | 103 |
-| 💬 | [Komunikacja](categories/communication.md) | 104 |
-| 🛠️ | [Programowanie i DevOps](categories/development.md) | 114 |
-| 🎮 | [Rozrywka i gry](categories/entertainment.md) | 105 |
-| 📋 | [Produktywność](categories/productivity.md) | 112 |
-| 🔒 | [Prywatność i bezpieczeństwo](categories/privacy.md) | 112 |
+| 🤖 | [Artificial intelligence](categories/ai.md) | 108 |
+| ☁️ | [Cloud and files](categories/cloud-storage.md) | 103 |
+| 💬 | [Communication](categories/communication.md) | 104 |
+| 🛠️ | [Programming and DevOps](categories/development.md) | 114 |
+| 🎮 | [Entertainment and games](categories/entertainment.md) | 105 |
+| 📋 | [Productivity](categories/productivity.md) | 112 |
+| 🔒 | [Privacy and security](categories/privacy.md) | 112 |
 | 🎬 | [Multimedia](categories/media.md) | 109 |
-| ⚙️ | [Automatyzacja](categories/automation.md) | 102 |
+| ⚙️ | [Automation](categories/automation.md) | 102 |
 
-## Jak korzystać
+## How to use
 
-Otwórz kategorię i wyszukaj (`Ctrl+F`) nazwę programu, który chcesz zastąpić, np. `Notion`, `Spotify` albo `Zapier`.
+Open a category and search (`Ctrl+F`) for the name of the program you want to replace, e.g. `Notion`, `Spotify` or `Zapier`.
 
-## O czym pamiętać
+## Keep in mind
 
-- Lista obejmuje aplikacje serwerowe, programy desktopowe i mobilne oraz biblioteki. Nie wszystko wymaga własnego serwera.
-- „Alternatywa” oznacza podobne zastosowanie, a nie pełną zgodność funkcji.
-- Nie każdy projekt ma licencję open source zatwierdzoną przez OSI (są też fair-code, source-available i modele open core). Przed użyciem sprawdź licencję.
-- Część gier i silników wymaga legalnie posiadanych plików oryginału.
-- Linki do GitHuba sprawdzono w grudniu 2026. Kilka linków do stron projektów spoza GitHuba nie było sprawdzanych automatycznie.
+- The list covers server apps, desktop and mobile programs, and libraries. Not everything needs your own server.
+- "Alternative" means a similar use, not full feature parity.
+- Not every project has an OSI-approved open-source licence (some are fair-code, source-available or open core). Check the licence before use.
+- Some games and engines require legally owned files of the original.
+- GitHub links were checked in December 2026. A few links to project sites outside GitHub were not checked automatically.
 
-## Współpraca
+## Contributing
 
-Zobacz [CONTRIBUTING.md](CONTRIBUTING.md), [kodeks postępowania](CODE_OF_CONDUCT.md) i [politykę bezpieczeństwa](SECURITY.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md), the [code of conduct](CODE_OF_CONDUCT.md) and the [security policy](SECURITY.md).
 
-## Licencja
+## Licence
 
-[MIT](LICENSE). Licencja dotyczy tej listy, nie opisanych w niej projektów.
+[MIT](LICENSE). The licence covers this list, not the projects described in it.

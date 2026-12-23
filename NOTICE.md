@@ -1,0 +1,26 @@
+# Sources of imported entries
+
+Descriptions were shortened and entries re-categorised. Each source keeps its own licence; check the linked repository for the full text.
+
+- [awesome-selfhosted/awesome-selfhosted-data](https://github.com/awesome-selfhosted/awesome-selfhosted-data): CC BY-SA 3.0
+- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac): CC0 1.0
+- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps): CC0 1.0
+- [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps): CC0 1.0
+- [pcqpcq/open-source-android-apps](https://github.com/pcqpcq/open-source-android-apps): MIT
+- [offa/android-foss](https://github.com/offa/android-foss): GPL-3.0
+- [pluja/awesome-privacy](https://github.com/pluja/awesome-privacy): CC0 1.0
+- [Lissy93/awesome-privacy](https://github.com/Lissy93/awesome-privacy): CC0 1.0
+- [awesome-foss/awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin): CC BY-SA 4.0
+- [luong-komorebi/Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software): CC BY 4.0
+- [0PandaDEV/awesome-windows](https://github.com/0PandaDEV/awesome-windows): CC0 1.0
+- [mahmoud/awesome-python-applications](https://github.com/mahmoud/awesome-python-applications): no licence file found
+- [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps): CC0 1.0
+- [toolleeo/awesome-cli-apps-in-a-csv](https://github.com/toolleeo/awesome-cli-apps-in-a-csv): no licence stated
+- [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis): no licence stated
+- [bobeff/open-source-games](https://github.com/bobeff/open-source-games): CC0 1.0
+- [michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games): CC0 1.0
+- [Trilarion/opensourcegames](https://github.com/Trilarion/opensourcegames): CC0 1.0
+- [unicodeveloper/awesome-opensource-apps](https://github.com/unicodeveloper/awesome-opensource-apps): no licence stated
+- [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell): CC0 1.0
+- [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools): MIT
+- [nodiscc/awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio): CC BY-SA 3.0

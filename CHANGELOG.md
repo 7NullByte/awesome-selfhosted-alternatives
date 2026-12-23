@@ -1,12 +1,21 @@
 # Changelog
 
-<<<<<<< HEAD
+## 3.0.0 (2026-12-23)
+
+- Resolved leftover merge conflicts and removed duplicate entries.
+- Over 11,000 entries in total (see NOTICE.md for sources).
+- Added the search page and NOTICE.md.
+
+## 3.0.0 (2026-12-23)
+
+- Resolved leftover merge conflicts and removed duplicate entries.
+- Over 11,000 entries in total (see NOTICE.md for sources).
+- Added the search page and NOTICE.md.
+
 ## 2.1.0 (2026-12-23)
 
 - More entries in design, maps, monitoring, health, networking and education.
 
-=======
->>>>>>> 8f630590a65a4b259a5733a2b1c60edee649319a
 ## 2.0.0 (2026-12-23)
 
 - Over 2700 new entries imported from open lists (see NOTICE.md).

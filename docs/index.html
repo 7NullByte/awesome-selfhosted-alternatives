@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search alternatives</title><style>:root{color-scheme:light dark}body{font:15px system-ui,sans-serif;max-width:900px;margin:auto;padding:16px}input,select,button{font:inherit;padding:8px}#q{width:100%;box-sizing:border-box;margin-bottom:8px}li{margin:10px 0}small{opacity:.7}</style>
+<h1>Search alternatives</h1><input id="q" placeholder="Notion, Spotify, photo…" autofocus><select id="c"><option value="">All categories</option></select> <span id="n"></span><ul id="l"></ul><button id="m">Show more</button>
+<script src="data.js"></script><script>
+const $=id=>document.getElementById(id);let max=100;
+DATA.cats.forEach((n,i)=>$('c').add(new Option(n,i)));
+function draw(){const w=$('q').value.toLowerCase().split(/\s+/),c=$('c').value;
+const r=DATA.rows.filter(x=>(c===''||x[4]==c)&&w.every(s=>(x[0]+' '+x[2]+' '+x[3]).toLowerCase().includes(s)));
+$('n').textContent=r.length+' results';$('m').hidden=r.length<=max;$('l').replaceChildren(...r.slice(0,max).map(x=>{const li=document.createElement('li'),a=document.createElement('a'),s=document.createElement('small');a.href=x[1];a.textContent=x[0];s.textContent=' · '+x[2];li.append(a,s,document.createElement('br'),x[3]);return li}))}
+$('q').oninput=$('c').onchange=()=>{max=100;draw()};$('m').onclick=()=>{max+=100;draw()};draw()
+</script></html>

@@ -2,6 +2,12 @@ import pathlib, re, sys
 
 ROW = re.compile(r"^\| (\d+) \| \[(.+?)\]\((https://\S+?)\) \| .+ \| .+ \|$")
 errors = []
+for f in pathlib.Path(__file__).parent.parent.rglob("*.md"):
+    if re.search(r"^(<<<<<<<|>>>>>>>) ", f.read_text(encoding="utf-8"), re.M):
+        errors.append(f"{f.name}: merge conflict marker")
+for f in pathlib.Path(__file__).parent.parent.rglob("*.md"):
+    if re.search(r"^(<<<<<<<|>>>>>>>) ", f.read_text(encoding="utf-8"), re.M):
+        errors.append(f"{f.name}: merge conflict marker")
 for path in sorted((pathlib.Path(__file__).parent.parent / "categories").glob("*.md")):
     lines = [l for l in path.read_text(encoding="utf-8").splitlines() if re.match(r"\| \d", l)]
     seen = set()

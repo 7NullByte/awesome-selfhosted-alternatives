@@ -2,7 +2,7 @@
 
 <h1 align="center">Awesome Selfhosted Alternatives</h1>
 
-<p align="center">11036 open and self-hosted alternatives to popular software and services.</p>
+<p align="center">48545 open and self-hosted alternatives, mods, plugins and themes.</p>
 
 **🔎 [Search all programs](https://7nullbyte.github.io/awesome-selfhosted-alternatives/)** 
 
@@ -28,6 +28,25 @@
 | 🗺️ | [Maps and travel](categories/maps-travel.md) | 209 |
 | 💼 | [Business, finance and e-commerce](categories/finance.md) | 202 |
 | 🧰 | [Utilities and other apps](categories/utilities.md) | 1342 |
+| 💜 | [Discord mods, plugins and themes](categories/mods-discord.md) | 1087 |
+| 🎧 | [Spotify and Spicetify add-ons](categories/mods-spotify.md) | 526 |
+| 🕹️ | [Steam and Steam Deck add-ons](categories/mods-steam.md) | 350 |
+| 🧭 | [Browser userscripts and themes](categories/mods-browser.md) | 1801 |
+| ⌨️ | [Code editor plugins and themes (part 1)](categories/mods-editors-1.md) | 3500 |
+| ⌨️ | [Code editor plugins and themes (part 2)](categories/mods-editors-2.md) | 3418 |
+| ⌨️ | [Code editor plugins and themes (part 3)](categories/mods-editors-3.md) | 3242 |
+| 🗒️ | [Note app plugins and themes (part 1)](categories/mods-notes-1.md) | 2103 |
+| 🗒️ | [Note app plugins and themes (part 2)](categories/mods-notes-2.md) | 2092 |
+| 🗒️ | [Note app plugins and themes (part 3)](categories/mods-notes-3.md) | 2097 |
+| 🗒️ | [Note app plugins and themes (part 4)](categories/mods-notes-4.md) | 2119 |
+| 🗒️ | [Note app plugins and themes (part 5)](categories/mods-notes-5.md) | 2112 |
+| 🗒️ | [Note app plugins and themes (part 6)](categories/mods-notes-6.md) | 2093 |
+| 🗒️ | [Note app plugins and themes (part 7)](categories/mods-notes-7.md) | 1748 |
+| 🏠 | [Home Assistant add-ons (part 1)](categories/mods-home-assistant-1.md) | 3067 |
+| 🏠 | [Home Assistant add-ons (part 2)](categories/mods-home-assistant-2.md) | 2926 |
+| 🏠 | [Home Assistant add-ons (part 3)](categories/mods-home-assistant-3.md) | 2306 |
+| 🚀 | [Launcher plugins](categories/mods-launchers.md) | 259 |
+| 🧩 | [Other app mods and plugins](categories/mods-apps.md) | 663 |
 
 ## How to use
 

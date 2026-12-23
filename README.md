@@ -20,21 +20,18 @@
 | 🔒 | [Privacy and security](categories/privacy.md) | 208 |
 | 🎬 | [Multimedia](categories/media.md) | 421 |
 | ⚙️ | [Automation](categories/automation.md) | 126 |
-<<<<<<< HEAD
 | 🩺 | [Health and fitness](categories/health.md) | 102 |
 | 🎓 | [Education and learning](categories/education.md) | 132 |
 | 🎨 | [Design and creative work](categories/design.md) | 125 |
 | 📈 | [Monitoring and observability](categories/monitoring.md) | 133 |
 | 🌐 | [Networking and remote access](categories/networking.md) | 185 |
 | 🗺️ | [Maps and travel](categories/maps-travel.md) | 117 |
-=======
 | 🩺 | [Health and fitness](categories/health.md) | 71 |
 | 🎓 | [Education and learning](categories/education.md) | 87 |
 | 🎨 | [Design and creative work](categories/design.md) | 49 |
 | 📈 | [Monitoring and observability](categories/monitoring.md) | 56 |
 | 🌐 | [Networking and remote access](categories/networking.md) | 74 |
 | 🗺️ | [Maps and travel](categories/maps-travel.md) | 56 |
->>>>>>> 8f630590a65a4b259a5733a2b1c60edee649319a
 | 💼 | [Business, finance and e-commerce](categories/finance.md) | 112 |
 | 🧰 | [Utilities and other apps](categories/utilities.md) | 880 |
 

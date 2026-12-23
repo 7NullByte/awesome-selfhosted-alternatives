@@ -3,71 +3,79 @@
   const OWNER = "7NullByte";
   const REPO = "awesome-selfhosted-alternatives";
   const BRANCH = "main";
-  const API = `https://api.github.com/repos/${OWNER}/${REPO}/contents/categories?ref=${BRANCH}`;
 
-  const DATA = {
+  const API_URL =
+    `https://api.github.com/repos/${OWNER}/${REPO}/contents/categories?ref=${BRANCH}`;
+
+  window.DATA = {
     cats: [],
     rows: [],
     loading: true,
     error: null
   };
 
-  window.DATA = DATA;
-
   function clean(text) {
     return text
-      .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/<[^>]*>/g, "")
       .replace(/\*\*(.*?)\*\*/g, "$1")
       .replace(/\*(.*?)\*/g, "$1")
       .replace(/`([^`]+)`/g, "$1")
+      .replace(/\s+/g, " ")
       .trim();
   }
 
   function parseMarkdown(markdown, category) {
     const rows = [];
-    const lines = markdown.split(/\r?\n/);
 
-    for (const line of lines) {
+    for (const line of markdown.split(/\r?\n/)) {
       const match = line.match(/^\s*[-*+]\s+(.+)$/);
-
       if (!match) continue;
 
-      const content = match[1].trim();
-      const links = [...content.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)];
+      const content = match[1];
+
+      const links = [
+        ...content.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)
+      ].map(link => ({
+        label: clean(link[1]),
+        url: link[2]
+      }));
 
       if (!links.length) continue;
 
       const project = links[0];
-      const name = clean(project[1]);
-      const url = project[2];
+      if (!project.label || !project.url) continue;
 
-      if (!name || !url || name.length > 120) continue;
+      const demo = links.find(link =>
+        /demo|live|preview|website|homepage/i.test(link.label)
+      );
+
+      const source = links.find(link =>
+        /source code|github|gitlab|code/i.test(link.label)
+      );
 
       let description = content
         .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, "$1")
-        .replace(/`([^`]+)`/g, "$1")
-        .replace(/^\s*[-*+]\s*/, "")
+        .replace(/^\s*[-*+]\s+/, "")
+        .replace(/`[^`]+`/g, "")
+        .replace(/\([^)]*(?:Demo|Source Code|Website)[^)]*\)/gi, "")
+        .replace(/\s+/g, " ")
         .trim();
 
       description = description
-        .replace(/^[-–—:]\s*/, "")
-        .replace(/\s+/g, " ");
+        .replace(new RegExp("^" + project.label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*[-–—:]?\\s*", "i"), "")
+        .trim();
 
-      const demo = links.find(x => /demo|live|preview/i.test(x[1]));
-      const source = links.find(x => /source code|github|gitlab|code/i.test(x[1]));
-
-      const tags = [...content.matchAll(/`([^`]+)`/g)]
-        .map(x => x[1])
-        .filter(x => x.length < 60);
+      const tags = [
+        ...content.matchAll(/`([^`]+)`/g)
+      ].map(tag => clean(tag[1]));
 
       rows.push({
-        name,
-        url,
-        description,
+        name: project.label,
+        url: project.url,
         category,
-        demo: demo ? demo[2] : null,
-        source: source ? source[2] : null,
+        description,
+        demo: demo?.url || "",
+        source: source?.url || "",
         tags
       });
     }
@@ -75,13 +83,16 @@
     return rows;
   }
 
-  async function load() {
+  function categoryName(filename) {
+    return filename
+      .replace(/\.md$/i, "")
+      .replace(/[-_]/g, " ")
+      .replace(/\b\w/g, char => char.toUpperCase());
+  }
+
+  async function loadData() {
     try {
-      const response = await fetch(API, {
-        headers: {
-          Accept: "application/vnd.github+json"
-        }
-      });
+      const response = await fetch(API_URL);
 
       if (!response.ok) {
         throw new Error(`GitHub API error: ${response.status}`);
@@ -89,28 +100,20 @@
 
       const files = await response.json();
 
-      if (!Array.isArray(files)) {
-        throw new Error("Invalid GitHub directory response");
-      }
-
       const markdownFiles = files.filter(file =>
         file.type === "file" &&
-        /\.md$/i.test(file.name)
+        file.name.toLowerCase().endsWith(".md") &&
+        file.download_url
       );
 
       const results = await Promise.all(
         markdownFiles.map(async file => {
-          const rawResponse = await fetch(file.download_url);
+          const response = await fetch(file.download_url);
 
-          if (!rawResponse.ok) {
-            throw new Error(`Cannot load ${file.name}`);
-          }
+          if (!response.ok) return null;
 
-          const markdown = await rawResponse.text();
-          const category = file.name
-            .replace(/\.md$/i, "")
-            .replace(/[-_]/g, " ")
-            .replace(/\b\w/g, char => char.toUpperCase());
+          const markdown = await response.text();
+          const category = categoryName(file.name);
 
           return {
             category,
@@ -119,21 +122,26 @@
         })
       );
 
-      DATA.cats = results.map(x => x.category);
-      DATA.rows = results.flatMap(x => x.rows);
+      const validResults = results.filter(Boolean);
+
+      DATA.cats = validResults
+        .filter(item => item.rows.length)
+        .map(item => item.category);
+
+      DATA.rows = validResults.flatMap(item => item.rows);
+
       DATA.loading = false;
 
-      window.dispatchEvent(new CustomEvent("catalog:ready"));
-
+      window.dispatchEvent(new Event("catalog:ready"));
     } catch (error) {
+      console.error("Could not load catalog:", error);
+
       DATA.loading = false;
       DATA.error = error.message;
 
-      window.dispatchEvent(new CustomEvent("catalog:error"));
-
-      console.error("Catalog loading failed:", error);
+      window.dispatchEvent(new Event("catalog:error"));
     }
   }
 
-  load();
+  loadData();
 })();

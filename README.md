@@ -2,13 +2,10 @@
 
 <h1 align="center">Awesome Selfhosted Alternatives</h1>
 
-<<<<<<< HEAD
 <p align="center">4345 open and self-hosted alternatives to popular software and services.</p>
 
 **🔎 [Search all programs](docs/index.html)** (download the repo and open `docs/index.html`, or enable GitHub Pages for `/docs`).
-=======
-<p align="center">3944 open and self-hosted alternatives to popular software and services.</p>
->>>>>>> 8f630590a65a4b259a5733a2b1c60edee649319a
+
 
 ## Categories
 

@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""Checks the entry count, format and duplicates in categories/."""
 import pathlib, re, sys
 
 ROW = re.compile(r"^\| (\d+) \| \[(.+?)\]\((https://\S+?)\) \| .+ \| .+ \|$")

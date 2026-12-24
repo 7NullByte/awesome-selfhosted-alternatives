@@ -2,7 +2,7 @@
 
 <h1 align="center">Awesome Selfhosted Alternatives</h1>
 
-<p align="center">48851 open and self-hosted alternatives, mods, plugins and themes.</p>
+<p align="center">50782 open and self-hosted alternatives, mods, plugins and themes.</p>
 
 📍 **New here? See [START-HERE.md](START-HERE.md) for learning paths.**
 
@@ -13,21 +13,22 @@
 
 | | Category | Entries |
 |---|---|---:|
-| 🚀 | [Learn: Programming start here](categories/learn-programming.md) | 21 |
-| 🐍 | [Learn: Python](categories/learn-python.md) | 20 |
-| 🌐 | [Learn: Web development](categories/learn-web.md) | 21 |
-| ⚙️ | [Learn: C, C++, Rust and Go](categories/learn-systems.md) | 21 |
-| ☕ | [Learn: Java, Kotlin and C#](categories/learn-jvm-dotnet.md) | 20 |
-| 🧩 | [Learn: Algorithms and practice](categories/learn-algorithms.md) | 20 |
-| 🤖 | [Learn: Data science and AI](categories/learn-data-ai.md) | 20 |
-| 🐳 | [Learn: Linux, Docker and DevOps](categories/learn-devops.md) | 20 |
-| 🛡️ | [Learn: Cybersecurity (legal practice)](categories/learn-security.md) | 20 |
-| 🎮 | [Learn: Game development](categories/learn-gamedev.md) | 21 |
-| 📚 | [Learn: Free books and cheat sheets](categories/learn-books-roadmaps.md) | 20 |
-| 🧮 | [Learn: Math and science](categories/learn-math-science.md) | 20 |
+| 🚀 | [Learn: Programming start here](categories/learn-programming.md) | 150 |
+| 🐍 | [Learn: Python](categories/learn-python.md) | 150 |
+| 🌐 | [Learn: Web development](categories/learn-web.md) | 150 |
+| ⚙️ | [Learn: C, C++, Rust and Go](categories/learn-systems.md) | 150 |
+| ☕ | [Learn: Java, Kotlin and C#](categories/learn-jvm-dotnet.md) | 150 |
+| 🧩 | [Learn: Algorithms and practice](categories/learn-algorithms.md) | 150 |
+| 🤖 | [Learn: Data science and AI](categories/learn-data-ai.md) | 150 |
+| 🐳 | [Learn: Linux, Docker and DevOps](categories/learn-devops.md) | 150 |
+| 🛡️ | [Learn: Cybersecurity (legal practice)](categories/learn-security.md) | 150 |
+| 🎮 | [Learn: Game development](categories/learn-gamedev.md) | 115 |
+| 🧊 | [Learn: 3D modeling and Blender](categories/learn-3d-modeling.md) | 150 |
+| 📚 | [Learn: Free books and cheat sheets](categories/learn-books-roadmaps.md) | 150 |
+| 🧮 | [Learn: Math and science](categories/learn-math-science.md) | 150 |
 | 🧰 | [Best developer tools](categories/dev-essentials.md) | 21 |
-| 🔌 | [Learn: Electronics and 3D printing](categories/learn-hardware.md) | 20 |
-| 🗣️ | [Learn: Human languages](categories/learn-languages.md) | 20 |
+| 🔌 | [Learn: Electronics and 3D printing](categories/learn-hardware.md) | 150 |
+| 🗣️ | [Learn: Human languages](categories/learn-languages.md) | 150 |
 
 ## Alternatives
 

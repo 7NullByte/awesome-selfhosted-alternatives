@@ -25,6 +25,19 @@ Descriptions were shortened and entries re-categorised. Each source keeps its ow
 - [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools): MIT
 - [nodiscc/awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio): CC BY-SA 3.0
 
+## Learning categories
+
+Entries in `categories/learn-*.md` were also taken from these lists, with names kept and descriptions replaced by short section labels:
+
+- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books): CC BY 4.0
+- [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender): CC0 1.0
+- [kitspace/awesome-electronics](https://github.com/kitspace/awesome-electronics): CC0 1.0
+- [rossant/awesome-math](https://github.com/rossant/awesome-math): CC0 1.0
+- [sbilly/awesome-security](https://github.com/sbilly/awesome-security): MIT
+- [Vuizur/awesome-language-learning](https://github.com/Vuizur/awesome-language-learning): CC0 1.0
+- [tayllan/awesome-algorithms](https://github.com/tayllan/awesome-algorithms): see repository
+- [tigertv/language-learning](https://github.com/tigertv/language-learning): see repository
+
 ## Mods and add-ons
 
 Names, links and descriptions were collected from GitHub topic search and from the registries below; each keeps its own licence.

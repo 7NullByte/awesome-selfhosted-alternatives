@@ -2,7 +2,7 @@
 
 <h1 align="center">Awesome Selfhosted Alternatives</h1>
 
-<p align="center">110620 open and self-hosted alternatives, mods, plugins and themes.</p>
+<p align="center">112917 open and self-hosted alternatives, mods, plugins and themes.</p>
 
 📍 **New here? See [START-HERE.md](START-HERE.md) for learning paths.**
 
@@ -14,20 +14,29 @@
 | | Category | Entries |
 |---|---|---:|
 | 🚀 | [Learn: Programming start here](categories/learn-programming.md) | 150 |
-| 🐍 | [Learn: Python](categories/learn-python.md) | 150 |
-| 🌐 | [Learn: Web development](categories/learn-web.md) | 150 |
-| ⚙️ | [Learn: C, C++, Rust and Go](categories/learn-systems.md) | 150 |
-| ☕ | [Learn: Java, Kotlin and C#](categories/learn-jvm-dotnet.md) | 150 |
-| 🧩 | [Learn: Algorithms and practice](categories/learn-algorithms.md) | 150 |
-| 🤖 | [Learn: Data science and AI](categories/learn-data-ai.md) | 150 |
-| 🐳 | [Learn: Linux, Docker and DevOps](categories/learn-devops.md) | 150 |
-| 🛡️ | [Learn: Cybersecurity (legal practice)](categories/learn-security.md) | 150 |
-| 🎮 | [Learn: Game development](categories/learn-gamedev.md) | 115 |
+| 🐍 | [Learn: Python](categories/learn-python.md) | 326 |
+| 🌐 | [Learn: Web development](categories/learn-web.md) | 490 |
+| ⚙️ | [Learn: C, C++, Rust and Go](categories/learn-systems.md) | 286 |
+| ☕ | [Learn: Java, Kotlin and C#](categories/learn-jvm-dotnet.md) | 243 |
+| 🧩 | [Learn: Algorithms and practice](categories/learn-algorithms.md) | 172 |
+| 🤖 | [Learn: Data science and AI](categories/learn-data-ai.md) | 394 |
+| 🐳 | [Learn: Linux, Docker and DevOps](categories/learn-devops.md) | 336 |
+| 🛡️ | [Learn: Cybersecurity (legal practice)](categories/learn-security.md) | 174 |
+| 🎮 | [Learn: Game development](categories/learn-gamedev.md) | 117 |
 | 🧊 | [Learn: 3D modeling and Blender](categories/learn-3d-modeling.md) | 150 |
 | 📚 | [Learn: Free books and cheat sheets](categories/learn-books-roadmaps.md) | 150 |
-| 🧮 | [Learn: Math and science](categories/learn-math-science.md) | 150 |
+| 🧮 | [Learn: Math and science](categories/learn-math-science.md) | 252 |
+| 📱 | [Learn: Android, iOS and cross-platform](categories/learn-mobile.md) | 94 |
+| 🗄️ | [Learn: Databases and SQL](categories/learn-databases.md) | 94 |
+| 🕸️ | [Learn: Computer networks](categories/learn-networking.md) | 30 |
+| 📝 | [Learn: Cheat sheets](categories/learn-cheatsheets.md) | 210 |
+| 🎙️ | [Learn: Programming podcasts and screencasts](categories/learn-podcasts.md) | 235 |
+| 🇵🇱 | [Learn: Materials in Polish](categories/learn-polish.md) | 99 |
+| 🎼 | [Learn: Music theory, instruments and production](categories/learn-music.md) | 48 |
+| 🎹 | [Music creation and audio tools](categories/music-creation.md) | 124 |
+| 🎨 | [Learn: Design, drawing, photo and video](categories/learn-design.md) | 27 |
 | 🧰 | [Best developer tools](categories/dev-essentials.md) | 21 |
-| 🔌 | [Learn: Electronics and 3D printing](categories/learn-hardware.md) | 150 |
+| 🔌 | [Learn: Electronics and 3D printing](categories/learn-hardware.md) | 161 |
 | 🗣️ | [Learn: Human languages](categories/learn-languages.md) | 150 |
 
 ## Alternatives

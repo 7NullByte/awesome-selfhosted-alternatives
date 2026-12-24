@@ -63,57 +63,59 @@
 | 59 | [Learn Unity - Beginner's Game Development Tutorial](https://www.youtube.com/watch?v=gB1F9G0JXOo) | Paid courses | free course: Game Development |
 | 60 | [Learning Lua](https://youtube.com/playlist?list=PLxgtJR7f0RBKGid7F2dfv7qc-xWwSee2O) | Paid courses | free course: Lua |
 | 61 | [Learning Lua ebook](https://riptutorial.com/Download/lua.pdf) | Paid books | free book: Lua |
-| 62 | [LearnOpenGL Code](https://github.com/JoeyDeVries/LearnOpenGL) | Graphics courses | code for the tutorial |
-| 63 | [Level up your code with game programming patterns](https://resources.unity.com/games/level-up-your-code-with-game-programming-patterns) | Paid books | free book: Game Development |
-| 64 | [libGDX](https://github.com/libgdx/libgdx) | Paid game development courses | game development resource |
-| 65 | [LibreSprite](https://github.com/LibreSprite/LibreSprite) | Aseprite | pixel art editor |
-| 66 | [Lospec Palettes](https://lospec.com/palette-list) | Paid game development courses | game development resource |
-| 67 | [Low Poly Art For Video Games](https://www.coursera.org/learn/low-poly-art-video-games) | Paid courses | free course: Game Development |
-| 68 | [Lua for Beginners](https://www.youtube.com/playlist?list=PL9URkxPt-PndpZlw8m_NHh0vUBU5J-BRF) | Paid courses | free course: Lua |
-| 69 | [Lua Programming](https://en.wikibooks.org/wiki/Lua_Programming) | Paid books | free book: Lua |
-| 70 | [Lua Programming Tutorials](https://www.youtube.com/playlist?list=PLYBJzqz8zpWavt37pA6NANJTGStIHpybU) | Paid courses | free course: Lua |
-| 71 | [Lua Tutorial](https://www.youtube.com/watch?v=iMacxZQMPXs) | Paid courses | free course: Lua |
-| 72 | [Ludum Dare](https://ldjam.com) | Paid game development courses | game development resource |
-| 73 | [LÖVE](https://github.com/love2d/love) | GameMaker | 2D games in Lua |
-| 74 | [Magic Tools](https://github.com/ellisonleao/magictools) | Asset stores | list of game development resources |
-| 75 | [Make a Platform Shooter - GameMaker Studio 2](https://www.youtube.com/playlist?list=PL9FzW-m48fn3Ya8QUTsqU-SU6-UGEqhx6) | Paid courses | free course: Game Development |
-| 76 | [MonoGame](https://github.com/MonoGame/MonoGame) | XNA | cross-platform C# framework |
-| 77 | [Multiplayer Shooter Tutorials - Godot](https://www.youtube.com/playlist?list=PL6bQeQE-ybqDmGuN7Nz4ZbTAqyCMyEHQa) | Paid courses | free course: Game Development |
-| 78 | [Notes for a Computer Graphics Programming Course](https://dokumen.tips/documents/computer-grafics-notes.html) | Paid books | free book: Graphics Programming |
-| 79 | [OpenGameArt](https://opengameart.org) | Asset stores | free art and sound |
-| 80 | [OpenGL](https://www.songho.ca/opengl/index.html) | Paid books | free book: Graphics Programming |
-| 81 | [Phaser](https://github.com/phaserjs/phaser) | Construct | HTML5 game framework |
-| 82 | [Physically Based Rendering, Third Edition: from Theory to Implementation](https://www.pbr-book.org) | Paid books | free book: Graphics Programming |
-| 83 | [PixiJS](https://github.com/pixijs/pixijs) | Adobe Animate | fast 2D rendering |
-| 84 | [Platform Game Development w/ Construct 2](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAp287UuTE0-K7Ty-b8rGAX) | Paid courses | free course: Game Development |
-| 85 | [Procedural Content Generation in Games](https://pcgbook.com) | Paid books | free book: Game Development |
-| 86 | [Programming in Lua (first edition)](https://www.lua.org/pil/contents.html) | Paid books | free book: Lua |
-| 87 | [Pygame (Python Game Development)](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAjkwJocj7vlc_mFU-4wXJq) | Paid courses | free course: Game Development |
-| 88 | [pygame-ce](https://github.com/pygame-community/pygame-ce) | GameMaker | games in Python |
-| 89 | [Ray Tracing Gems](https://www.realtimerendering.com/raytracinggems/rtg/index.html) | Paid books | free book: Graphics Programming |
-| 90 | [Ray Tracing Gems II](https://www.realtimerendering.com/raytracinggems/rtg2/index.html) | Paid books | free book: Graphics Programming |
-| 91 | [Ray Tracing in One Weekend](https://github.com/RayTracing/raytracing.github.io) | Graphics courses | write a ray tracer |
-| 92 | [Ray Tracing: The Next Week](https://raytracing.github.io/books/RayTracingTheNextWeek.html) | Paid books | free book: Graphics Programming |
-| 93 | [Ray Tracing: The Rest of Your Life](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html) | Paid books | free book: Graphics Programming |
-| 94 | [raylib](https://github.com/raysan5/raylib) | Commercial engines | simple C library for learning |
-| 95 | [Red Blob Games](https://www.redblobgames.com) | Gamedev courses | visual guides to maps and pathfinding |
-| 96 | [Run Bunny, Run! Creating a 2D game in Unity](https://www.youtube.com/playlist?list=PLvUqRm2B9RRBgJipfDmFR7sFhEwBn7aGT) | Paid courses | free course: Game Development |
-| 97 | [SDL](https://github.com/libsdl-org/SDL) | Paid game development courses | game development resource |
-| 98 | [SFML](https://github.com/SFML/SFML) | Paid game development courses | game development resource |
-| 99 | [ShaderX series](https://www.realtimerendering.com/resources/shaderx/) | Paid books | free book: Graphics Programming |
-| 100 | [The Book of Shaders](https://github.com/patriciogonzalezvivo/thebookofshaders) | Shader courses | fragment shaders guide |
-| 101 | [three.js](https://github.com/mrdoob/three.js) | Commercial 3D engines | 3D in the browser |
-| 102 | [Three.js Advanced Tutorial](https://www.youtube.com/watch?v=rxTb9ys834w) | Paid courses | free course: Three.js |
-| 103 | [Three.js Tutorial Crash Course](https://www.youtube.com/watch?v=YK1Sw_hnm58) | Paid courses | free course: Three.js |
-| 104 | [Three.js Tutorials](https://www.youtube.com/playlist?list=PLjcjAqAnHd1EIxV4FSZIiJZvsdrBc1Xho) | Paid courses | free course: Three.js |
-| 105 | [TIC-80](https://github.com/nesbox/TIC-80) | PICO-8 | fantasy console |
-| 106 | [Tiled](https://github.com/mapeditor/tiled) | Level editors | 2D map editor |
-| 107 | [Tutorials for modern OpenGL](https://www.opengl-tutorial.org) | Paid books | free book: Graphics Programming |
-| 108 | [Unity Beginner Tutorials](https://www.youtube.com/playlist?list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6) | Paid courses | free course: Game Development |
-| 109 | [Unity Learn](https://learn.unity.com) | Paid game development courses | game development resource |
-| 110 | [Unity User Manual](https://docs.unity3d.com/Manual/) | Paid courses | free course: Game Development |
-| 111 | [Unreal Online Learning](https://dev.epicgames.com/community/unreal-engine/learning) | Paid game development courses | game development resource |
-| 112 | [Vulkan Tutorial](https://vulkan-tutorial.com) | Graphics courses | introduction to Vulkan |
-| 113 | [Vulkan Tutorial Java](https://github.com/Naitsirc98/Vulkan-Tutorial-Java) | Paid books | free book: Vulkan |
-| 114 | [Vulkan Tutorial RS](https://github.com/bwasty/vulkan-tutorial-rs) | Paid books | free book: Vulkan |
-| 115 | [Vulkano](https://vulkano.rs/01-introduction/01-introduction.html) | Paid books | free book: Vulkan |
+| 62 | [Learning Modern 3D Graphics Programming](https://web.archive.org/web/20150225192611/http://www.arcsynthesis.org/gltut/index.html) | Paid books | free book: Graphics Programming |
+| 63 | [LearnOpenGL Code](https://github.com/JoeyDeVries/LearnOpenGL) | Graphics courses | code for the tutorial |
+| 64 | [Level up your code with game programming patterns](https://resources.unity.com/games/level-up-your-code-with-game-programming-patterns) | Paid books | free book: Game Development |
+| 65 | [libGDX](https://github.com/libgdx/libgdx) | Paid game development courses | game development resource |
+| 66 | [LibreSprite](https://github.com/LibreSprite/LibreSprite) | Aseprite | pixel art editor |
+| 67 | [Lospec Palettes](https://lospec.com/palette-list) | Paid game development courses | game development resource |
+| 68 | [Low Poly Art For Video Games](https://www.coursera.org/learn/low-poly-art-video-games) | Paid courses | free course: Game Development |
+| 69 | [Lua for Beginners](https://www.youtube.com/playlist?list=PL9URkxPt-PndpZlw8m_NHh0vUBU5J-BRF) | Paid courses | free course: Lua |
+| 70 | [Lua Programming](https://en.wikibooks.org/wiki/Lua_Programming) | Paid books | free book: Lua |
+| 71 | [Lua Programming Tutorials](https://www.youtube.com/playlist?list=PLYBJzqz8zpWavt37pA6NANJTGStIHpybU) | Paid courses | free course: Lua |
+| 72 | [Lua Tutorial](https://www.youtube.com/watch?v=iMacxZQMPXs) | Paid courses | free course: Lua |
+| 73 | [Ludum Dare](https://ldjam.com) | Paid game development courses | game development resource |
+| 74 | [LÖVE](https://github.com/love2d/love) | GameMaker | 2D games in Lua |
+| 75 | [Magic Tools](https://github.com/ellisonleao/magictools) | Asset stores | list of game development resources |
+| 76 | [Make a Platform Shooter - GameMaker Studio 2](https://www.youtube.com/playlist?list=PL9FzW-m48fn3Ya8QUTsqU-SU6-UGEqhx6) | Paid courses | free course: Game Development |
+| 77 | [MonoGame](https://github.com/MonoGame/MonoGame) | XNA | cross-platform C# framework |
+| 78 | [Multiplayer Shooter Tutorials - Godot](https://www.youtube.com/playlist?list=PL6bQeQE-ybqDmGuN7Nz4ZbTAqyCMyEHQa) | Paid courses | free course: Game Development |
+| 79 | [Notes for a Computer Graphics Programming Course](https://dokumen.tips/documents/computer-grafics-notes.html) | Paid books | free book: Graphics Programming |
+| 80 | [OpenGameArt](https://opengameart.org) | Asset stores | free art and sound |
+| 81 | [OpenGL](https://www.songho.ca/opengl/index.html) | Paid books | free book: Graphics Programming |
+| 82 | [Phaser](https://github.com/phaserjs/phaser) | Construct | HTML5 game framework |
+| 83 | [Physically Based Rendering, Third Edition: from Theory to Implementation](https://www.pbr-book.org) | Paid books | free book: Graphics Programming |
+| 84 | [PixiJS](https://github.com/pixijs/pixijs) | Adobe Animate | fast 2D rendering |
+| 85 | [Platform Game Development w/ Construct 2](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAp287UuTE0-K7Ty-b8rGAX) | Paid courses | free course: Game Development |
+| 86 | [Procedural Content Generation in Games](https://pcgbook.com) | Paid books | free book: Game Development |
+| 87 | [Programming in Lua (first edition)](https://www.lua.org/pil/contents.html) | Paid books | free book: Lua |
+| 88 | [Pygame (Python Game Development)](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAjkwJocj7vlc_mFU-4wXJq) | Paid courses | free course: Game Development |
+| 89 | [pygame-ce](https://github.com/pygame-community/pygame-ce) | GameMaker | games in Python |
+| 90 | [Ray Tracing Gems](https://www.realtimerendering.com/raytracinggems/rtg/index.html) | Paid books | free book: Graphics Programming |
+| 91 | [Ray Tracing Gems II](https://www.realtimerendering.com/raytracinggems/rtg2/index.html) | Paid books | free book: Graphics Programming |
+| 92 | [Ray Tracing in One Weekend](https://github.com/RayTracing/raytracing.github.io) | Graphics courses | write a ray tracer |
+| 93 | [Ray Tracing in One Weekend](https://raytracing.github.io) | Paid books | free book: Graphics Programming |
+| 94 | [Ray Tracing: The Next Week](https://raytracing.github.io/books/RayTracingTheNextWeek.html) | Paid books | free book: Graphics Programming |
+| 95 | [Ray Tracing: The Rest of Your Life](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html) | Paid books | free book: Graphics Programming |
+| 96 | [raylib](https://github.com/raysan5/raylib) | Commercial engines | simple C library for learning |
+| 97 | [Red Blob Games](https://www.redblobgames.com) | Gamedev courses | visual guides to maps and pathfinding |
+| 98 | [Run Bunny, Run! Creating a 2D game in Unity](https://www.youtube.com/playlist?list=PLvUqRm2B9RRBgJipfDmFR7sFhEwBn7aGT) | Paid courses | free course: Game Development |
+| 99 | [SDL](https://github.com/libsdl-org/SDL) | Paid game development courses | game development resource |
+| 100 | [SFML](https://github.com/SFML/SFML) | Paid game development courses | game development resource |
+| 101 | [ShaderX series](https://www.realtimerendering.com/resources/shaderx/) | Paid books | free book: Graphics Programming |
+| 102 | [The Book of Shaders](https://github.com/patriciogonzalezvivo/thebookofshaders) | Shader courses | fragment shaders guide |
+| 103 | [three.js](https://github.com/mrdoob/three.js) | Commercial 3D engines | 3D in the browser |
+| 104 | [Three.js Advanced Tutorial](https://www.youtube.com/watch?v=rxTb9ys834w) | Paid courses | free course: Three.js |
+| 105 | [Three.js Tutorial Crash Course](https://www.youtube.com/watch?v=YK1Sw_hnm58) | Paid courses | free course: Three.js |
+| 106 | [Three.js Tutorials](https://www.youtube.com/playlist?list=PLjcjAqAnHd1EIxV4FSZIiJZvsdrBc1Xho) | Paid courses | free course: Three.js |
+| 107 | [TIC-80](https://github.com/nesbox/TIC-80) | PICO-8 | fantasy console |
+| 108 | [Tiled](https://github.com/mapeditor/tiled) | Level editors | 2D map editor |
+| 109 | [Tutorials for modern OpenGL](https://www.opengl-tutorial.org) | Paid books | free book: Graphics Programming |
+| 110 | [Unity Beginner Tutorials](https://www.youtube.com/playlist?list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6) | Paid courses | free course: Game Development |
+| 111 | [Unity Learn](https://learn.unity.com) | Paid game development courses | game development resource |
+| 112 | [Unity User Manual](https://docs.unity3d.com/Manual/) | Paid courses | free course: Game Development |
+| 113 | [Unreal Online Learning](https://dev.epicgames.com/community/unreal-engine/learning) | Paid game development courses | game development resource |
+| 114 | [Vulkan Tutorial](https://vulkan-tutorial.com) | Graphics courses | introduction to Vulkan |
+| 115 | [Vulkan Tutorial Java](https://github.com/Naitsirc98/Vulkan-Tutorial-Java) | Paid books | free book: Vulkan |
+| 116 | [Vulkan Tutorial RS](https://github.com/bwasty/vulkan-tutorial-rs) | Paid books | free book: Vulkan |
+| 117 | [Vulkano](https://vulkano.rs/01-introduction/01-introduction.html) | Paid books | free book: Vulkan |

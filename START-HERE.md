@@ -12,5 +12,9 @@ Pick one path, finish one main course and build your own projects. Don't collect
 | Games | [Godot Docs](https://docs.godotengine.org) | [Kenney Assets](https://kenney.nl/assets) | [Godot Engine](https://github.com/godotengine/godot) |
 | Security | [Web Security Academy](https://portswigger.net/web-security) | [picoCTF](https://picoctf.org) | [OWASP Juice Shop](https://github.com/juice-shop/juice-shop) |
 | DevOps | [Linux Journey](https://linuxjourney.com) | [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) | [90 Days of DevOps](https://github.com/MichaelCade/90DaysOfDevOps) |
+| Music | [musictheory.net](https://www.musictheory.net) | [Tonedear](https://tonedear.com) | [LMMS](https://github.com/LMMS/lmms) |
+| Design | [Laws of UX](https://lawsofux.com) | [Can't Unsee](https://cantunsee.space) | [Penpot](https://github.com/penpot/penpot) |
+
+Materials in Polish: [learn-polish](categories/learn-polish.md).
 
 Practise security only on your own lab or on platforms made for it.

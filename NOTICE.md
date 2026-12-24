@@ -38,6 +38,10 @@ Entries in `categories/learn-*.md` were also taken from these lists, with names 
 - [tayllan/awesome-algorithms](https://github.com/tayllan/awesome-algorithms): see repository
 - [tigertv/language-learning](https://github.com/tigertv/language-learning): see repository
 
+Version 5.1 added more entries from free-programming-books (books, courses, cheat sheets, interactive tutorials, podcasts and Polish materials; CC BY 4.0) and from:
+
+- [noteflakes/awesome-music](https://github.com/noteflakes/awesome-music): CC0 1.0
+
 ## Bulk import (4.0)
 
 Names, links and shortened descriptions from these lists; each keeps its own licence.

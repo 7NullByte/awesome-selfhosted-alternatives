@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.1.0 (2026-12-24)
+
+- Learning categories expanded from the open lists named in NOTICE.md.
+- New: mobile, databases, networks, cheat sheets, podcasts, materials in Polish, music, design.
+- New category: Music creation and audio tools.
+
 ## 5.0.0 (2026-12-24)
 
 - 59838 entries imported automatically from openly licensed awesome lists (see NOTICE.md).

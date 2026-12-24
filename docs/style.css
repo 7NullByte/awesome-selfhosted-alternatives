@@ -15,12 +15,6 @@
 
 *, *::before, *::after {
   box-sizing: border-box;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-  -webkit-user-drag: none;
-  -webkit-touch-callout: none;
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -28,8 +22,6 @@ html {
   scroll-behavior: smooth;
   scrollbar-color: #444 #090909;
   background: #050505;
-  -webkit-user-select: none;
-  user-select: none;
 }
 
 body {
@@ -44,8 +36,6 @@ body {
     linear-gradient(160deg, #161616, var(--bg) 55%, #050505);
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
-  -webkit-user-select: none;
-  user-select: none;
 }
 
 body::before {
@@ -272,8 +262,6 @@ h1 {
   font: inherit;
   caret-color: #fff;
   transition: border-color .2s, box-shadow .2s, background-color .2s;
-  -webkit-user-select: text;
-  user-select: text;
 }
 
 #q::placeholder { color: #7a7a7a; }

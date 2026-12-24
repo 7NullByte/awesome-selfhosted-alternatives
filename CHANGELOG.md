@@ -1,10 +1,13 @@
 # Changelog
 
-## 3.0.0 (2026-12-23)
+## 4.0.0 (2026-12-24)
 
-- Resolved leftover merge conflicts and removed duplicate entries.
-- Over 11,000 entries in total (see NOTICE.md for sources).
-- Added the search page and NOTICE.md.
+- 15 new categories with 305 hand-picked entries, mostly about learning programming.
+- Added START-HERE.md with learning paths.
+- Search also matches the "Alternative to" column and shows it.
+- The search page allows copying and the right-click menu again.
+- build.py no longer overwrites docs/data.js; it generates docs/files.js.
+- Removed duplicated code and changelog section.
 
 ## 3.0.0 (2026-12-23)
 

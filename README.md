@@ -2,12 +2,34 @@
 
 <h1 align="center">Awesome Selfhosted Alternatives</h1>
 
-<p align="center">48546 open and self-hosted alternatives, mods, plugins and themes.</p>
+<p align="center">48851 open and self-hosted alternatives, mods, plugins and themes.</p>
+
+📍 **New here? See [START-HERE.md](START-HERE.md) for learning paths.**
 
 **🔎 [Search all programs](https://7nullbyte.github.io/awesome-selfhosted-alternatives/)** 
 
 
-## Categories
+## Learn and build
+
+| | Category | Entries |
+|---|---|---:|
+| 🚀 | [Learn: Programming start here](categories/learn-programming.md) | 21 |
+| 🐍 | [Learn: Python](categories/learn-python.md) | 20 |
+| 🌐 | [Learn: Web development](categories/learn-web.md) | 21 |
+| ⚙️ | [Learn: C, C++, Rust and Go](categories/learn-systems.md) | 21 |
+| ☕ | [Learn: Java, Kotlin and C#](categories/learn-jvm-dotnet.md) | 20 |
+| 🧩 | [Learn: Algorithms and practice](categories/learn-algorithms.md) | 20 |
+| 🤖 | [Learn: Data science and AI](categories/learn-data-ai.md) | 20 |
+| 🐳 | [Learn: Linux, Docker and DevOps](categories/learn-devops.md) | 20 |
+| 🛡️ | [Learn: Cybersecurity (legal practice)](categories/learn-security.md) | 20 |
+| 🎮 | [Learn: Game development](categories/learn-gamedev.md) | 21 |
+| 📚 | [Learn: Free books and cheat sheets](categories/learn-books-roadmaps.md) | 20 |
+| 🧮 | [Learn: Math and science](categories/learn-math-science.md) | 20 |
+| 🧰 | [Best developer tools](categories/dev-essentials.md) | 21 |
+| 🔌 | [Learn: Electronics and 3D printing](categories/learn-hardware.md) | 20 |
+| 🗣️ | [Learn: Human languages](categories/learn-languages.md) | 20 |
+
+## Alternatives
 
 | | Category | Entries |
 |---|---|---:|
@@ -28,6 +50,11 @@
 | 🗺️ | [Maps and travel](categories/maps-travel.md) | 209 |
 | 💼 | [Business, finance and e-commerce](categories/finance.md) | 202 |
 | 🧰 | [Utilities and other apps](categories/utilities.md) | 1342 |
+
+## Mods and add-ons
+
+| | Category | Entries |
+|---|---|---:|
 | 💜 | [Discord mods, plugins and themes](categories/mods-discord.md) | 1087 |
 | 🎧 | [Spotify and Spicetify add-ons](categories/mods-spotify.md) | 526 |
 | 🕹️ | [Steam and Steam Deck add-ons](categories/mods-steam.md) | 350 |
@@ -54,12 +81,13 @@ Open a category and search (`Ctrl+F`) for the name of the program you want to re
 
 ## Keep in mind
 
+- Learning categories include free websites and books that are not all open source.
 - The list covers server apps, desktop and mobile programs, and libraries. Not everything needs your own server.
 - "Alternative" means a similar use, not full feature parity.
 - Not every project has an OSI-approved open-source licence (some are fair-code, source-available or open core). Check the licence before use.
 - Some games and engines require legally owned files of the original.
 - "≈" in *Alternative to* means an approximate suggestion based on the category of an imported entry.
-- GitHub links were checked in December 2026. Links outside GitHub were not checked automatically.
+- GitHub links of earlier entries and of the learning categories were checked in December 2026. Links outside GitHub were not checked automatically.
 - Imported entries were categorised automatically, so some may sit in the wrong category.
 
 ## Contributing

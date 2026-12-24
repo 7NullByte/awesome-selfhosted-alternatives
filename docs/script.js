@@ -42,6 +42,7 @@
         item,
         nameLc: (item.name || "").toLowerCase(),
         categoryLc: (item.category || "").toLowerCase(),
+        altLc: (item.alternativeTo || "").toLowerCase(),
         descLc: (item.description || "").toLowerCase(),
         tagsLc: (item.tags || []).map(t => String(t).toLowerCase()).join(" "),
       };
@@ -76,6 +77,7 @@
         if (entry.nameLc === word)               ws = 100;
         else if (entry.nameLc.startsWith(word))  ws = 60;
         else if (entry.nameLc.includes(word))    ws = 40;
+        else if (entry.altLc.includes(word))     ws = 30;
         else if (entry.tagsLc.includes(word))    ws = 20;
         else if (entry.categoryLc.includes(word)) ws = 15;
         else if (entry.descLc.includes(word))    ws = 5;
@@ -198,7 +200,15 @@
         item.description || "No description available.", words
       ));
 
-      li.append(title, catLabel, desc);
+      li.append(title, catLabel);
+      if (item.alternativeTo) {
+        const alt = document.createElement("small");
+        alt.className = "alternative";
+        alt.style.display = "block";
+        alt.appendChild(makeHighlighted("Alternative to: " + item.alternativeTo, words));
+        li.appendChild(alt);
+      }
+      li.appendChild(desc);
 
       if (Array.isArray(item.tags) && item.tags.length) {
         const tagsEl = document.createElement("div");
@@ -449,68 +459,3 @@
   }
 })();
 
-(() => {
-  const block = e => {
-    e.preventDefault();
-    return false;
-  };
-
-  const isEditable = el => {
-    if (!el) return false;
-    const tag = el.tagName;
-    return tag === "INPUT" || tag === "TEXTAREA" || el.isContentEditable;
-  };
-
-  document.addEventListener("contextmenu", block, { capture: true });
-  document.addEventListener("copy", block, { capture: true });
-  document.addEventListener("cut", block, { capture: true });
-  document.addEventListener("paste", e => {
-    if (!isEditable(e.target)) e.preventDefault();
-  }, { capture: true });
-  document.addEventListener("selectstart", e => {
-    if (!isEditable(e.target)) e.preventDefault();
-  }, { capture: true });
-  document.addEventListener("dragstart", block, { capture: true });
-  document.addEventListener("mousedown", e => {
-    if (e.detail > 1 && !isEditable(e.target)) e.preventDefault();
-  }, { capture: true });
-
-  window.addEventListener("keydown", e => {
-    const ctrl = e.ctrlKey || e.metaKey;
-    if (!ctrl) return;
-
-    const key = (e.key || "").toLowerCase();
-    const blocked = ["c", "x", "v", "a", "s", "u", "p"];
-    if (blocked.includes(key)) {
-      if (!isEditable(e.target) || key === "s" || key === "u") {
-        e.preventDefault();
-        return false;
-      }
-    }
-  }, { capture: true });
-
-  window.addEventListener("keyup", e => {
-    if ((e.ctrlKey || e.metaKey) && (e.key || "").toLowerCase() === "c") {
-      e.preventDefault();
-    }
-  }, { capture: true });
-
-  window.addEventListener("keydown", e => {
-    if (e.key === "F12") { e.preventDefault(); return false; }
-    if (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key.toUpperCase())) {
-      e.preventDefault();
-      return false;
-    }
-  }, { capture: true });
-
-  document.addEventListener("selectionchange", () => {
-    const sel = document.getSelection();
-    if (!sel) return;
-    if (isEditable(document.activeElement)) return;
-    if (sel.rangeCount && !sel.isCollapsed) sel.removeAllRanges();
-  });
-
-  document.addEventListener("touchstart", e => {
-    if (e.touches.length > 1) e.preventDefault();
-  }, { passive: false });
-})();

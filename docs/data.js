@@ -6,44 +6,7 @@
   const BASE_URL =
     `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/categories/`;
 
-  const FILES = {
-    "ai.md": "Artificial intelligence",
-    "automation.md": "Automation",
-    "cloud-storage.md": "Cloud and files",
-    "communication.md": "Communication",
-    "design.md": "Design and creative work",
-    "development.md": "Programming and DevOps",
-    "education.md": "Education and learning",
-    "entertainment.md": "Entertainment and games",
-    "finance.md": "Business, finance and e-commerce",
-    "health.md": "Health and fitness",
-    "maps-travel.md": "Maps and travel",
-    "media.md": "Multimedia",
-    "monitoring.md": "Monitoring and observability",
-    "networking.md": "Networking and remote access",
-    "privacy.md": "Privacy and security",
-    "productivity.md": "Productivity",
-    "utilities.md": "Utilities and other apps",
-    "mods-discord.md": "Discord mods, plugins and themes",
-    "mods-spotify.md": "Spotify and Spicetify add-ons",
-    "mods-steam.md": "Steam and Steam Deck add-ons",
-    "mods-browser.md": "Browser userscripts and themes",
-    "mods-editors-1.md": "Code editor plugins and themes",
-    "mods-editors-2.md": "Code editor plugins and themes",
-    "mods-editors-3.md": "Code editor plugins and themes",
-    "mods-notes-1.md": "Note app plugins and themes",
-    "mods-notes-2.md": "Note app plugins and themes",
-    "mods-notes-3.md": "Note app plugins and themes",
-    "mods-notes-4.md": "Note app plugins and themes",
-    "mods-notes-5.md": "Note app plugins and themes",
-    "mods-notes-6.md": "Note app plugins and themes",
-    "mods-notes-7.md": "Note app plugins and themes",
-    "mods-home-assistant-1.md": "Home Assistant add-ons",
-    "mods-home-assistant-2.md": "Home Assistant add-ons",
-    "mods-home-assistant-3.md": "Home Assistant add-ons",
-    "mods-launchers.md": "Launcher plugins",
-    "mods-apps.md": "Other app mods and plugins"
-  };
+  const FILES = window.FILES || {};
 
   window.DATA = {
     cats: [],

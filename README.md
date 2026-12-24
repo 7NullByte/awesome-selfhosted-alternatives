@@ -2,7 +2,7 @@
 
 <h1 align="center">Awesome Selfhosted Alternatives</h1>
 
-<p align="center">48545 open and self-hosted alternatives, mods, plugins and themes.</p>
+<p align="center">48546 open and self-hosted alternatives, mods, plugins and themes.</p>
 
 **🔎 [Search all programs](https://7nullbyte.github.io/awesome-selfhosted-alternatives/)** 
 
@@ -11,7 +11,7 @@
 
 | | Category | Entries |
 |---|---|---:|
-| 🤖 | [Artificial intelligence](categories/ai.md) | 351 |
+| 🤖 | [Artificial intelligence](categories/ai.md) | 352 |
 | ☁️ | [Cloud and files](categories/cloud-storage.md) | 380 |
 | 💬 | [Communication](categories/communication.md) | 573 |
 | 🛠️ | [Programming and DevOps](categories/development.md) | 1899 |

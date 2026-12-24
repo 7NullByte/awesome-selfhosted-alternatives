@@ -38,6 +38,694 @@ Entries in `categories/learn-*.md` were also taken from these lists, with names 
 - [tayllan/awesome-algorithms](https://github.com/tayllan/awesome-algorithms): see repository
 - [tigertv/language-learning](https://github.com/tigertv/language-learning): see repository
 
+## Bulk import (4.0)
+
+Names, links and shortened descriptions from these lists; each keeps its own licence.
+
+- [0pandadev/awesome-windows](https://github.com/0pandadev/awesome-windows): CC0 1.0
+- [0x4D31/awesome-threat-detection](https://github.com/0x4D31/awesome-threat-detection): CC0 1.0
+- [0xAxiome/awesome-threejs](https://github.com/0xAxiome/awesome-threejs): CC0 1.0
+- [3liAf/awesome-nfc](https://github.com/3liAf/awesome-nfc): MIT
+- [APA-Technology-Division/urban-and-regional-planning-resources](https://github.com/APA-Technology-Division/urban-and-regional-planning-resources): CC0 1.0
+- [AchoArnold/discount-for-student-dev](https://github.com/AchoArnold/discount-for-student-dev): CC0 1.0
+- [AdrienTorris/awesome-blazor](https://github.com/AdrienTorris/awesome-blazor): CC0 1.0
+- [Amin-Tgz/awesome-CARLA](https://github.com/Amin-Tgz/awesome-CARLA): CC0 1.0
+- [AppImageCommunity/awesome-appimage](https://github.com/AppImageCommunity/awesome-appimage): CC0 1.0
+- [BillyDM/awesome-audio-dsp](https://github.com/BillyDM/awesome-audio-dsp): CC0 1.0
+- [BubuAnabelas/awesome-markdown](https://github.com/BubuAnabelas/awesome-markdown): CC0 1.0
+- [CUTR-at-USF/awesome-transit](https://github.com/CUTR-at-USF/awesome-transit): CC0 1.0
+- [Caerind/AwesomeCppGameDev](https://github.com/Caerind/AwesomeCppGameDev): CC0 1.0
+- [ChessMax/awesome-game-engines](https://github.com/ChessMax/awesome-game-engines): MIT
+- [ChristianUlbrich/awesome-microfrontends](https://github.com/ChristianUlbrich/awesome-microfrontends): CC0 1.0
+- [ChristosChristofidis/awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning): CC0 1.0
+- [ChromeDevTools/awesome-chrome-devtools](https://github.com/ChromeDevTools/awesome-chrome-devtools): CC0 1.0
+- [Code-and-Sorts/awesome-copilot-agents](https://github.com/Code-and-Sorts/awesome-copilot-agents): CC0 1.0
+- [Codepoints/awesome-codepoints](https://github.com/Codepoints/awesome-codepoints): CC0 1.0
+- [ConstructCommunity/awesome-construct](https://github.com/ConstructCommunity/awesome-construct): CC0 1.0
+- [Curated-Awesome-Lists/awesome-ai-music-generation](https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation): Apache-2.0
+- [DaanDeSmedt/awesome-angular](https://github.com/DaanDeSmedt/awesome-angular): GPL
+- [DanailMinchev/awesome-eosio](https://github.com/DanailMinchev/awesome-eosio): CC0 1.0
+- [DanailMinchev/awesome-payload](https://github.com/DanailMinchev/awesome-payload): CC0 1.0
+- [DavidLambauer/awesome-magento2](https://github.com/DavidLambauer/awesome-magento2): MIT
+- [DevOpsHiveHQ/awesome-kustomize](https://github.com/DevOpsHiveHQ/awesome-kustomize): CC BY
+- [DmytroLitvinov/awesome-flake8-extensions](https://github.com/DmytroLitvinov/awesome-flake8-extensions): CC BY
+- [DopplerHQ/awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions): CC0 1.0
+- [Dvergar/awesome-haxe-gamedev](https://github.com/Dvergar/awesome-haxe-gamedev): CC0 1.0
+- [Esri/awesome-arcgis-developer](https://github.com/Esri/awesome-arcgis-developer): CC0 1.0
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning): MIT
+- [Famolus/awesome-sass](https://github.com/Famolus/awesome-sass): CC0 1.0
+- [FonduAI/awesome-prompt-injection](https://github.com/FonduAI/awesome-prompt-injection): CC0 1.0
+- [FoxFil/awesome-geocaching](https://github.com/FoxFil/awesome-geocaching): CC0 1.0
+- [Fr0sT-Brutal/awesome-pascal](https://github.com/Fr0sT-Brutal/awesome-pascal): CC0 1.0
+- [Friz-zy/awesome-linux-containers](https://github.com/Friz-zy/awesome-linux-containers): Apache-2.0
+- [GeiserX/awesome-europe](https://github.com/GeiserX/awesome-europe): CC0 1.0
+- [Granze/awesome-polymer](https://github.com/Granze/awesome-polymer): CC0 1.0
+- [Green-Software-Foundation/awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software): MIT
+- [GustavBertram/awesome-common-lisp-learning](https://github.com/GustavBertram/awesome-common-lisp-learning): CC BY
+- [HQarroum/awesome-iot](https://github.com/HQarroum/awesome-iot): MIT
+- [HollyAdele/awesome-programming-for-kids](https://github.com/HollyAdele/awesome-programming-for-kids): CC0 1.0
+- [HugoGiraudel/awesome-sass](https://github.com/HugoGiraudel/awesome-sass): CC0 1.0
+- [IAmCoder/awesome-lucid-dreams](https://github.com/IAmCoder/awesome-lucid-dreams): CC0 1.0
+- [IIIF/awesome-iiif](https://github.com/IIIF/awesome-iiif): CC0 1.0
+- [InQuest/awesome-yara](https://github.com/InQuest/awesome-yara): CC BY
+- [Ivorforce/Awesome-Godot-Scientific](https://github.com/Ivorforce/Awesome-Godot-Scientific): CC0 1.0
+- [JStumpp/awesome-android](https://github.com/JStumpp/awesome-android): CC0 1.0
+- [JanWerder/awesome-love2d](https://github.com/JanWerder/awesome-love2d): CC0 1.0
+- [JohnBlood/awesome-basic](https://github.com/JohnBlood/awesome-basic): CC0 1.0
+- [Jolg42/awesome-typography](https://github.com/Jolg42/awesome-typography): CC0 1.0
+- [Karneades/awesome-security-card-games](https://github.com/Karneades/awesome-security-card-games): CC0 1.0
+- [Kazhnuz/awesome-gnome](https://github.com/Kazhnuz/awesome-gnome): CC0 1.0
+- [Kickball/awesome-selfhosted](https://github.com/Kickball/awesome-selfhosted): CC BY-SA
+- [Kikobeats/awesome-network-js](https://github.com/Kikobeats/awesome-network-js): CC0 1.0
+- [KimberlyMunoz/empathy-in-engineering](https://github.com/KimberlyMunoz/empathy-in-engineering): CC0 1.0
+- [Kristories/awesome-guidelines](https://github.com/Kristories/awesome-guidelines): CC0 1.0
+- [LewisJEllis/awesome-lua](https://github.com/LewisJEllis/awesome-lua): CC0 1.0
+- [LucasBassetti/awesome-less](https://github.com/LucasBassetti/awesome-less): CC0 1.0
+- [MFatihMAR/Awesome-Game-Networking](https://github.com/MFatihMAR/Awesome-Game-Networking): CC0 1.0
+- [MagePsycho/awesome-magento-ai](https://github.com/MagePsycho/awesome-magento-ai): CC0 1.0
+- [MartinMiles/Awesome-Sitecore](https://github.com/MartinMiles/Awesome-Sitecore): CC0 1.0
+- [MartinZikmund/awesome-uno-platform](https://github.com/MartinZikmund/awesome-uno-platform): CC0 1.0
+- [MathiasPaulenko/awesome-behave](https://github.com/MathiasPaulenko/awesome-behave): CC BY-SA
+- [Matthias84/awesome-flying-fpv](https://github.com/Matthias84/awesome-flying-fpv): CC0 1.0
+- [MatthijsKamstra/awesome-haxe-js](https://github.com/MatthijsKamstra/awesome-haxe-js): CC0 1.0
+- [MentionNetwork/awesome-agentic-commerce](https://github.com/MentionNetwork/awesome-agentic-commerce): CC0 1.0
+- [Mo-way/awesome-aoip](https://github.com/Mo-way/awesome-aoip): CC0 1.0
+- [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners): CC0 1.0
+- [MyHoneyBadger/awesome-github-wiki](https://github.com/MyHoneyBadger/awesome-github-wiki): CC0 1.0
+- [MystenLabs/awesome-move](https://github.com/MystenLabs/awesome-move): CC BY
+- [NPACore/awesome-neuroimaging](https://github.com/NPACore/awesome-neuroimaging): CC0 1.0
+- [Neuraxio/Awesome-Neuraxle](https://github.com/Neuraxio/Awesome-Neuraxle): CC0 1.0
+- [PalindromeLabs/awesome-websocket-security](https://github.com/PalindromeLabs/awesome-websocket-security): Apache-2.0
+- [PandaFoss/Awesome-Arch](https://github.com/PandaFoss/Awesome-Arch): CC0 1.0
+- [PatrickJS/awesome-angular](https://github.com/PatrickJS/awesome-angular): CC0 1.0
+- [PavelGrigoryevDS/awesome-data-analysis](https://github.com/PavelGrigoryevDS/awesome-data-analysis): CC0 1.0
+- [PerfectCarl/awesome-play1](https://github.com/PerfectCarl/awesome-play1): CC0 1.0
+- [PhantomYdn/awesome-wicket](https://github.com/PhantomYdn/awesome-wicket): CC0 1.0
+- [Pico-Developer/awesome-webxr-development](https://github.com/Pico-Developer/awesome-webxr-development): CC0 1.0
+- [Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli): CC0 1.0
+- [Piebald-AI/awesome-gemini-cli-extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions): CC0 1.0
+- [Power-Maverick/awesome-power-platform](https://github.com/Power-Maverick/awesome-power-platform): CC0 1.0
+- [Richienb/awesome-ponyfills](https://github.com/Richienb/awesome-ponyfills): CC0 1.0
+- [RyanNielson/awesome-unity](https://github.com/RyanNielson/awesome-unity): CC0 1.0
+- [RyanZim/awesome-npm-scripts](https://github.com/RyanZim/awesome-npm-scripts): CC0 1.0
+- [SE-ML/awesome-seml](https://github.com/SE-ML/awesome-seml): CC0 1.0
+- [ScaleLeap/awesome-amazon-seller](https://github.com/ScaleLeap/awesome-amazon-seller): CC0 1.0
+- [Siddharth11/Colorful](https://github.com/Siddharth11/Colorful): CC0 1.0
+- [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter): CC0 1.0
+- [SrinivasanTarget/awesome-appium](https://github.com/SrinivasanTarget/awesome-appium): CC0 1.0
+- [Symbitic/awesome-babylonjs](https://github.com/Symbitic/awesome-babylonjs): CC0 1.0
+- [TalAter/awesome-progressive-web-apps](https://github.com/TalAter/awesome-progressive-web-apps): CC0 1.0
+- [TalAter/awesome-service-workers](https://github.com/TalAter/awesome-service-workers): CC0 1.0
+- [TaptuIT/awesome-devsecops](https://github.com/TaptuIT/awesome-devsecops): CC0 1.0
+- [TechforgoodCAST/awesome-techforgood](https://github.com/TechforgoodCAST/awesome-techforgood): CC0 1.0
+- [TheComputerM/awesome-svelte](https://github.com/TheComputerM/awesome-svelte): CC0 1.0
+- [TheJambo/awesome-testing](https://github.com/TheJambo/awesome-testing): CC0 1.0
+- [TupleType/awesome-cicd-attacks](https://github.com/TupleType/awesome-cicd-attacks): CC0 1.0
+- [Urigo/awesome-meteor](https://github.com/Urigo/awesome-meteor): MIT
+- [VascoSch92/awesome-python-math-packages](https://github.com/VascoSch92/awesome-python-math-packages): CC0 1.0
+- [VelocityRa/awesome-game-file-format-reversing](https://github.com/VelocityRa/awesome-game-file-format-reversing): CC0 1.0
+- [Yigtwxx/Awesome-RAG-Production](https://github.com/Yigtwxx/Awesome-RAG-Production): CC0 1.0
+- [YuzheSHI/awesome-agi-cocosci](https://github.com/YuzheSHI/awesome-agi-cocosci): CC0 1.0
+- [ZYSzys/awesome-captcha](https://github.com/ZYSzys/awesome-captcha): MIT
+- [Zheaoli/awesome-coins](https://github.com/Zheaoli/awesome-coins): CC0 1.0
+- [aaronhma/awesome-tensorflow-js](https://github.com/aaronhma/awesome-tensorflow-js): CC0 1.0
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience): MIT
+- [accelerated-text/awesome-nlg](https://github.com/accelerated-text/awesome-nlg): CC0 1.0
+- [acgeospatial/awesome-earthobservation-code](https://github.com/acgeospatial/awesome-earthobservation-code): CC0 1.0
+- [adafruit/awesome-adafruitio](https://github.com/adafruit/awesome-adafruitio): CC0 1.0
+- [adafruit/awesome-circuitpython](https://github.com/adafruit/awesome-circuitpython): CC0 1.0
+- [addyosmani/es6-tools](https://github.com/addyosmani/es6-tools): MIT
+- [afonsopacifer/awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox): MIT
+- [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps): CC0 1.0
+- [agarrharr/awesome-static-website-services](https://github.com/agarrharr/awesome-static-website-services): CC0 1.0
+- [agucova/awesome-esp](https://github.com/agucova/awesome-esp): CC0 1.0
+- [airscripts/awesome-steam-deck](https://github.com/airscripts/awesome-steam-deck): CC0 1.0
+- [akrawchyk/awesome-vim](https://github.com/akrawchyk/awesome-vim): MIT
+- [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell): CC0 1.0
+- [aleixmorgadas/awesome-engineering-strategy](https://github.com/aleixmorgadas/awesome-engineering-strategy): CC0 1.0
+- [aleksandrshoshiashvili/AwesomeSpotlightView](https://github.com/aleksandrshoshiashvili/AwesomeSpotlightView): MIT
+- [alexk111/awesome-bitcoin-payment-processors](https://github.com/alexk111/awesome-bitcoin-payment-processors): CC0 1.0
+- [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems): Unlicense
+- [alferov/awesome-gulp](https://github.com/alferov/awesome-gulp): CC0 1.0
+- [aliesbelik/awesome-gatling](https://github.com/aliesbelik/awesome-gatling): CC BY
+- [aliesbelik/awesome-jmeter](https://github.com/aliesbelik/awesome-jmeter): CC BY
+- [aliesbelik/awesome-locust](https://github.com/aliesbelik/awesome-locust): CC BY
+- [aliesbelik/awesome-tsung](https://github.com/aliesbelik/awesome-tsung): CC BY
+- [altamiracorp/awesome-xai](https://github.com/altamiracorp/awesome-xai): CC0 1.0
+- [amit-davidson/awesome-golang-workshops](https://github.com/amit-davidson/awesome-golang-workshops): MIT
+- [analysis-tools-dev/static-analysis](https://github.com/analysis-tools-dev/static-analysis): MIT
+- [analyticalmonk/awesome-neuroscience](https://github.com/analyticalmonk/awesome-neuroscience): CC0 1.0
+- [andrewda/awesome-frc](https://github.com/andrewda/awesome-frc): CC BY
+- [andys8/awesome-haskell-videos](https://github.com/andys8/awesome-haskell-videos): CC0 1.0
+- [angrykoala/awesome-esolangs](https://github.com/angrykoala/awesome-esolangs): CC0 1.0
+- [aniftyco/awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss): CC0 1.0
+- [ansible-community/awesome-ansible](https://github.com/ansible-community/awesome-ansible): CC0 1.0
+- [antonbabenko/awesome-terraform-compliance](https://github.com/antonbabenko/awesome-terraform-compliance): CC0 1.0
+- [antontarasenko/awesome-economics](https://github.com/antontarasenko/awesome-economics): CC0 1.0
+- [aorumbayev/awesome-algorand](https://github.com/aorumbayev/awesome-algorand): CC0 1.0
+- [aorumbayev/awesome-omarchy](https://github.com/aorumbayev/awesome-omarchy): CC0 1.0
+- [arbox/machine-learning-with-ruby](https://github.com/arbox/machine-learning-with-ruby): CC0 1.0
+- [arbox/nlp-with-ruby](https://github.com/arbox/nlp-with-ruby): CC0 1.0
+- [arggh/awesome-blaze](https://github.com/arggh/awesome-blaze): CC0 1.0
+- [ashishb/android-security-awesome](https://github.com/ashishb/android-security-awesome): Apache-2.0
+- [aspen-reeves/awesome-switchcraft](https://github.com/aspen-reeves/awesome-switchcraft): WTFPL
+- [atblueprints/awesome-atproto](https://github.com/atblueprints/awesome-atproto): CC0 1.0
+- [atkirtland/awesome-computational-geometry](https://github.com/atkirtland/awesome-computational-geometry): CC0 1.0
+- [automata/awesome-jamstack](https://github.com/automata/awesome-jamstack): CC0 1.0
+- [avajs/awesome-ava](https://github.com/avajs/awesome-ava): CC0 1.0
+- [avelino/awesome-go](https://github.com/avelino/awesome-go): MIT
+- [awesome-css-group/awesome-css](https://github.com/awesome-css-group/awesome-css): CC BY-SA
+- [awesome-fluxer/awesome-fluxer](https://github.com/awesome-fluxer/awesome-fluxer): CC BY-SA
+- [awesome-jellyfin/awesome-jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin): CC0 1.0
+- [awesome-mqtt/awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt): CC0 1.0
+- [awesome-roblox/awesome-roblox](https://github.com/awesome-roblox/awesome-roblox): CC0 1.0
+- [awesome-spark/awesome-spark](https://github.com/awesome-spark/awesome-spark): CC0 1.0
+- [ayr-ton/awesome-geek-podcasts](https://github.com/ayr-ton/awesome-geek-podcasts): CC BY
+- [azzamsa/awesome-cl-software](https://github.com/azzamsa/awesome-cl-software): CC0 1.0
+- [bakke92/awesome-gdpr](https://github.com/bakke92/awesome-gdpr): CC0 1.0
+- [balintkissdev/awesome-dos](https://github.com/balintkissdev/awesome-dos): CC0 1.0
+- [bcoe/awesome-cross-platform-nodejs](https://github.com/bcoe/awesome-cross-platform-nodejs): CC BY-SA
+- [be-next/awesome-performance-engineering](https://github.com/be-next/awesome-performance-engineering): CC0 1.0
+- [beardicus/awesome-plotters](https://github.com/beardicus/awesome-plotters): CC0 1.0
+- [benallfree/awesome-pocketbase](https://github.com/benallfree/awesome-pocketbase): CC0 1.0
+- [benb111/awesome-small-molecule-ml](https://github.com/benb111/awesome-small-molecule-ml): CC0 1.0
+- [bertjiazheng/awesome-scene-understanding](https://github.com/bertjiazheng/awesome-scene-understanding): MIT
+- [brabadu/awesome-fonts](https://github.com/brabadu/awesome-fonts): CC0 1.0
+- [bradoyler/awesome-all](https://github.com/bradoyler/awesome-all): MIT
+- [brianspiering/awesome-dl4nlp](https://github.com/brianspiering/awesome-dl4nlp): CC0 1.0
+- [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components): CC0 1.0
+- [brillout/awesome-redux](https://github.com/brillout/awesome-redux): CC0 1.0
+- [browserify/awesome-browserify](https://github.com/browserify/awesome-browserify): CC0 1.0
+- [brunopulis/awesome-a11y](https://github.com/brunopulis/awesome-a11y): CC0 1.0
+- [brycejohnston/awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture): CC0 1.0
+- [bs-community/awesome-minecraft](https://github.com/bs-community/awesome-minecraft): CC0 1.0
+- [burningtree/awesome-json](https://github.com/burningtree/awesome-json): CC0 1.0
+- [bytecauldron/awesome-gamemaker](https://github.com/bytecauldron/awesome-gamemaker): CC0 1.0
+- [caesar0301/awesome-pcaptools](https://github.com/caesar0301/awesome-pcaptools): CC0 1.0
+- [calee0219/awesome-5g](https://github.com/calee0219/awesome-5g): CC0 1.0
+- [candelibas/awesome-ionic](https://github.com/candelibas/awesome-ionic): CC0 1.0
+- [catalinmiron/awesome-prisma](https://github.com/catalinmiron/awesome-prisma): CC0 1.0
+- [caufieldjh/awesome-bioie](https://github.com/caufieldjh/awesome-bioie): CC0 1.0
+- [cdwv/awesome-helm](https://github.com/cdwv/awesome-helm): CC0 1.0
+- [cenoura/awesome-ads](https://github.com/cenoura/awesome-ads): CC BY
+- [cerberauth/awesome-openid-connect](https://github.com/cerberauth/awesome-openid-connect): CC0 1.0
+- [chainstack/awesome-corda](https://github.com/chainstack/awesome-corda): CC0 1.0
+- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql): CC0 1.0
+- [choojs/awesome-choo](https://github.com/choojs/awesome-choo): CC0 1.0
+- [chrieke/awesome-satellite-imagery-datasets](https://github.com/chrieke/awesome-satellite-imagery-datasets): MIT
+- [christian-bromann/awesome-selenium](https://github.com/christian-bromann/awesome-selenium): CC0 1.0
+- [ciandcd/awesome-ciandcd](https://github.com/ciandcd/awesome-ciandcd): GPL
+- [ciconia/awesome-music](https://github.com/ciconia/awesome-music): CC0 1.0
+- [cjbarber/ToolsOfTheTrade](https://github.com/cjbarber/ToolsOfTheTrade): CC BY
+- [cleder/awesome-python-testing](https://github.com/cleder/awesome-python-testing): CC0 1.0
+- [coderabbitai/awesome-coderabbit](https://github.com/coderabbitai/awesome-coderabbit): CC0 1.0
+- [collective/awesome-plone](https://github.com/collective/awesome-plone): CC0 1.0
+- [componently-com/awesome-building-blocks-for-web-apps](https://github.com/componently-com/awesome-building-blocks-for-web-apps): CC0 1.0
+- [compscilauren/awesome-git-hooks](https://github.com/compscilauren/awesome-git-hooks): CC0 1.0
+- [coq-community/awesome-coq](https://github.com/coq-community/awesome-coq): CC0 1.0
+- [cosmos/awesome-cosmos](https://github.com/cosmos/awesome-cosmos): CC0 1.0
+- [cpuu/awesome-fuzzing](https://github.com/cpuu/awesome-fuzzing): CC0 1.0
+- [craftcms/awesome](https://github.com/craftcms/awesome): CC0 1.0
+- [cristianoliveira/awesome4girls](https://github.com/cristianoliveira/awesome4girls): CC0 1.0
+- [crownpku/Awesome-Chinese-NLP](https://github.com/crownpku/Awesome-Chinese-NLP): Apache-2.0
+- [cryptocoinjs/awesome-cryptocoinjs](https://github.com/cryptocoinjs/awesome-cryptocoinjs): CC0 1.0
+- [csabapalfi/awesome-pagespeed-metrics](https://github.com/csabapalfi/awesome-pagespeed-metrics): CC0 1.0
+- [cugu/awesome-forensics](https://github.com/cugu/awesome-forensics): CC0 1.0
+- [cyclejs-community/awesome-cyclejs](https://github.com/cyclejs-community/awesome-cyclejs): CC0 1.0
+- [d3viant0ne/awesome-rethinkdb](https://github.com/d3viant0ne/awesome-rethinkdb): CC0 1.0
+- [danielecook/Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics): CC0 1.0
+- [danieljf24/awesome-video-text-retrieval](https://github.com/danieljf24/awesome-video-text-retrieval): CC0 1.0
+- [dastergon/awesome-chaos-engineering](https://github.com/dastergon/awesome-chaos-engineering): CC0 1.0
+- [dastergon/awesome-sre](https://github.com/dastergon/awesome-sre): CC0 1.0
+- [datamllab/awesome-fairness-in-ai](https://github.com/datamllab/awesome-fairness-in-ai): MIT
+- [dav009/awesome-spanish-nlp](https://github.com/dav009/awesome-spanish-nlp): CC0 1.0
+- [davidsonfellipe/awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo): MIT
+- [davisonio/awesome-irc](https://github.com/davisonio/awesome-irc): CC0 1.0
+- [deanhume/typography](https://github.com/deanhume/typography): CC0 1.0
+- [delftopenhardware/awesome-open-hardware](https://github.com/delftopenhardware/awesome-open-hardware): CC0 1.0
+- [dend/awesome-product-management](https://github.com/dend/awesome-product-management): CC0 1.0
+- [denji/awesome-http-benchmark](https://github.com/denji/awesome-http-benchmark): MIT
+- [denolib/awesome-deno](https://github.com/denolib/awesome-deno): CC0 1.0
+- [dersvenhesse/awesome-scriptable](https://github.com/dersvenhesse/awesome-scriptable): CC0 1.0
+- [desiderantes/awesome-vala](https://github.com/desiderantes/awesome-vala): CC0 1.0
+- [desireevl/awesome-quantum-computing](https://github.com/desireevl/awesome-quantum-computing): CC0 1.0
+- [dh-tech/awesome-digital-humanities](https://github.com/dh-tech/awesome-digital-humanities): CC0 1.0
+- [dhamaniasad/awesome-postgres](https://github.com/dhamaniasad/awesome-postgres): CC0 1.0
+- [dhondta/awesome-executable-packing](https://github.com/dhondta/awesome-executable-packing): CC0 1.0
+- [diegocard/awesome-html5](https://github.com/diegocard/awesome-html5): MIT
+- [diessica/awesome-sketch](https://github.com/diessica/awesome-sketch): CC0 1.0
+- [directus-community/awesome-directus](https://github.com/directus-community/awesome-directus): CC0 1.0
+- [dok/awesome-text-editing](https://github.com/dok/awesome-text-editing): CC0 1.0
+- [domenicosolazzo/awesome-okr](https://github.com/domenicosolazzo/awesome-okr): CC0 1.0
+- [donBarbos/awesome-standards](https://github.com/donBarbos/awesome-standards): CC0 1.0
+- [donnemartin/awesome-aws](https://github.com/donnemartin/awesome-aws): CC BY
+- [dotintent/awesome-ble](https://github.com/dotintent/awesome-ble): CC0 1.0
+- [drewrwilson/toolsforactivism](https://github.com/drewrwilson/toolsforactivism): CC0 1.0
+- [dspinellis/awesome-msr](https://github.com/dspinellis/awesome-msr): CC0 1.0
+- [dstdev/awesome-hpc](https://github.com/dstdev/awesome-hpc): CC0 1.0
+- [dustinspecker/awesome-eslint](https://github.com/dustinspecker/awesome-eslint): CC0 1.0
+- [dylanrees/citizen-science](https://github.com/dylanrees/citizen-science): CC0 1.0
+- [ebraminio/awesome-qsharp](https://github.com/ebraminio/awesome-qsharp): Unlicense
+- [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting): CC0 1.0
+- [egeerardyn/awesome-LaTeX](https://github.com/egeerardyn/awesome-LaTeX): CC BY-SA
+- [eleventigers/awesome-rxjava](https://github.com/eleventigers/awesome-rxjava): CC0 1.0
+- [ellisonleao/magictools](https://github.com/ellisonleao/magictools): MIT
+- [embedded-boston/awesome-embedded-systems](https://github.com/embedded-boston/awesome-embedded-systems): CC0 1.0
+- [ember-community-russia/awesome-ember](https://github.com/ember-community-russia/awesome-ember): CC0 1.0
+- [emijrp/awesome-awesome](https://github.com/emijrp/awesome-awesome): CC0 1.0
+- [eminyagiz42/awesome-hybris](https://github.com/eminyagiz42/awesome-hybris): CC0 1.0
+- [emptymalei/awesome-research](https://github.com/emptymalei/awesome-research): CC BY-SA
+- [enaqx/awesome-react](https://github.com/enaqx/awesome-react): CC0 1.0
+- [eozer/awesome-snmp](https://github.com/eozer/awesome-snmp): CC0 1.0
+- [evidencesynthesis-tools/awesome-evidence-synthesis](https://github.com/evidencesynthesis-tools/awesome-evidence-synthesis): CC BY
+- [exAspArk/awesome-chatops](https://github.com/exAspArk/awesome-chatops): CC0 1.0
+- [expede/awesome-relay](https://github.com/expede/awesome-relay): CC0 1.0
+- [fasouto/awesome-dataviz](https://github.com/fasouto/awesome-dataviz): CC BY
+- [fcambus/nginx-resources](https://github.com/fcambus/nginx-resources): CC0 1.0
+- [feross/awesome-mad-science](https://github.com/feross/awesome-mad-science): CC0 1.0
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp): MIT
+- [fiatjaf/awesome-jq](https://github.com/fiatjaf/awesome-jq): CC0 1.0
+- [filipecalegario/awesome-generative-ai](https://github.com/filipecalegario/awesome-generative-ai): CC0 1.0
+- [fkie-cad/awesome-embedded-and-iot-security](https://github.com/fkie-cad/awesome-embedded-and-iot-security): CC0 1.0
+- [flame-engine/awesome-flame](https://github.com/flame-engine/awesome-flame): CC0 1.0
+- [fleveque/awesome-awesomes](https://github.com/fleveque/awesome-awesomes): MIT
+- [fliptheweb/motion-ui-design](https://github.com/fliptheweb/motion-ui-design): CC0 1.0
+- [fnielsen/awesome-danish](https://github.com/fnielsen/awesome-danish): CC BY
+- [folkswhocode/awesome-diversity](https://github.com/folkswhocode/awesome-diversity): CC0 1.0
+- [francoism90/awesome-kde](https://github.com/francoism90/awesome-kde): CC0 1.0
+- [fregante/Awesome-WebExtensions](https://github.com/fregante/Awesome-WebExtensions): CC0 1.0
+- [frenck/awesome-home-assistant](https://github.com/frenck/awesome-home-assistant): CC BY
+- [friedger/awesome-stacks-chain](https://github.com/friedger/awesome-stacks-chain): CC0 1.0
+- [friendsofcake/awesome-cakephp](https://github.com/friendsofcake/awesome-cakephp): WTFPL
+- [fukuball/Awesome-Laravel-Education](https://github.com/fukuball/Awesome-Laravel-Education): MIT
+- [fuse-compound/awesome-fuse](https://github.com/fuse-compound/awesome-fuse): CC0 1.0
+- [gaerae/awesome-algorithms-education](https://github.com/gaerae/awesome-algorithms-education): CC0 1.0
+- [gamontal/awesome-katas](https://github.com/gamontal/awesome-katas): CC0 1.0
+- [gbdev/awesome-gbadev](https://github.com/gbdev/awesome-gbadev): GPL
+- [gbdev/awesome-gbdev](https://github.com/gbdev/awesome-gbdev): GPL
+- [gdfsdjj145/awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill): CC0 1.0
+- [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance): CC0 1.0
+- [gianarb/awesome-angularjs](https://github.com/gianarb/awesome-angularjs): CC0 1.0
+- [glauberfc/awesome-react-hooks](https://github.com/glauberfc/awesome-react-hooks): CC0 1.0
+- [gmh5225/awesome-llvm-security](https://github.com/gmh5225/awesome-llvm-security): MIT
+- [godotengine/awesome-godot](https://github.com/godotengine/awesome-godot): CC BY
+- [gofiber/awesome-fiber](https://github.com/gofiber/awesome-fiber): MIT
+- [golemfactory/awesome-golem](https://github.com/golemfactory/awesome-golem): CC0 1.0
+- [gpotter2/awesome-scapy](https://github.com/gpotter2/awesome-scapy): CC BY
+- [grabear/awesome-rshiny](https://github.com/grabear/awesome-rshiny): CC0 1.0
+- [grafana/awesome-k6](https://github.com/grafana/awesome-k6): CC0 1.0
+- [gramantin/awesome-rails](https://github.com/gramantin/awesome-rails): MIT
+- [gruhn/awesome-naming](https://github.com/gruhn/awesome-naming): CC0 1.0
+- [guillaume-chevalier/awesome-deep-learning-resources](https://github.com/guillaume-chevalier/awesome-deep-learning-resources): CC0 1.0
+- [h2oai/awesome-h2o](https://github.com/h2oai/awesome-h2o): CC0 1.0
+- [h4cc/awesome-elixir](https://github.com/h4cc/awesome-elixir): MIT
+- [hachiojipm/awesome-perl](https://github.com/hachiojipm/awesome-perl): MIT
+- [hallvaaw/awesome-biological-image-analysis](https://github.com/hallvaaw/awesome-biological-image-analysis): CC0 1.0
+- [hantuzun/awesome-clojurescript](https://github.com/hantuzun/awesome-clojurescript): CC0 1.0
+- [haquefardeen/awesome-dot](https://github.com/haquefardeen/awesome-dot): Unlicense
+- [harryadel/awesome-meteor-jobs](https://github.com/harryadel/awesome-meteor-jobs): CC0 1.0
+- [henrikwirth/awesome-wordpress-gatsby](https://github.com/henrikwirth/awesome-wordpress-gatsby): CC0 1.0
+- [heynickc/awesome-ddd](https://github.com/heynickc/awesome-ddd): CC0 1.0
+- [hlaueriksson/awesome-powertoys-run-plugins](https://github.com/hlaueriksson/awesome-powertoys-run-plugins): CC0 1.0
+- [homematic-community/awesome-homematic](https://github.com/homematic-community/awesome-homematic): CC0 1.0
+- [hsiaoyi0504/awesome-cheminformatics](https://github.com/hsiaoyi0504/awesome-cheminformatics): CC0 1.0
+- [hstsethi/awesome-j2me](https://github.com/hstsethi/awesome-j2me): CC0 1.0
+- [hstsethi/awesome-symbian](https://github.com/hstsethi/awesome-symbian): CC0 1.0
+- [humiaozuzu/awesome-flask](https://github.com/humiaozuzu/awesome-flask): CC0 1.0
+- [hyperupcall/awesome-mastodon](https://github.com/hyperupcall/awesome-mastodon): CC0 1.0
+- [hysnsec/awesome-threat-modelling](https://github.com/hysnsec/awesome-threat-modelling): CC0 1.0
+- [iDoka/awesome-canbus](https://github.com/iDoka/awesome-canbus): CC0 1.0
+- [iJackUA/awesome-vagrant](https://github.com/iJackUA/awesome-vagrant): CC0 1.0
+- [iamakulov/awesome-webpack-perf](https://github.com/iamakulov/awesome-webpack-perf): CC0 1.0
+- [iamericfletcher/awesome-r-learning-resources](https://github.com/iamericfletcher/awesome-r-learning-resources): CC0 1.0
+- [ibaaj/awesome-OpenSourcePhotography](https://github.com/ibaaj/awesome-OpenSourcePhotography): CC0 1.0
+- [ictinnovations/awesome-asterisk](https://github.com/ictinnovations/awesome-asterisk): CC0 1.0
+- [ictinnovations/awesome-freeswitch](https://github.com/ictinnovations/awesome-freeswitch): CC0 1.0
+- [idematos/awesome-permacomputing](https://github.com/idematos/awesome-permacomputing): CC0 1.0
+- [idematos/awesome-webassembly](https://github.com/idematos/awesome-webassembly): CC0 1.0
+- [igorbarinov/awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin): CC0 1.0
+- [igorbarinov/awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering): CC0 1.0
+- [iipc/awesome-web-archiving](https://github.com/iipc/awesome-web-archiving): CC0 1.0
+- [infosecB/awesome-detection-engineering](https://github.com/infosecB/awesome-detection-engineering): CC0 1.0
+- [innocenzi/awesome-inertiajs](https://github.com/innocenzi/awesome-inertiajs): CC0 1.0
+- [inoue0426/awesome-computational-biology](https://github.com/inoue0426/awesome-computational-biology): CC0 1.0
+- [inspectit-labs/awesome-inspectit](https://github.com/inspectit-labs/awesome-inspectit): CC0 1.0
+- [insthync/awesome-ue4](https://github.com/insthync/awesome-ue4): Unlicense
+- [ipfs/awesome-ipfs](https://github.com/ipfs/awesome-ipfs): CC0 1.0
+- [irazasyed/awesome-cloudflare](https://github.com/irazasyed/awesome-cloudflare): CC0 1.0
+- [ironcev/awesome-roslyn](https://github.com/ironcev/awesome-roslyn): CC0 1.0
+- [ishantanu/awesome-kubectl-plugins](https://github.com/ishantanu/awesome-kubectl-plugins): CC0 1.0
+- [jacobdjwilson/awesome-annual-security-reports](https://github.com/jacobdjwilson/awesome-annual-security-reports): MIT
+- [jagracey/Awesome-Unicode](https://github.com/jagracey/Awesome-Unicode): CC0 1.0
+- [jakoch/awesome-composer](https://github.com/jakoch/awesome-composer): CC0 1.0
+- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac): CC0 1.0
+- [jaywcjlove/awesome-swift-macos-apps](https://github.com/jaywcjlove/awesome-swift-macos-apps): CC0 1.0
+- [jbhuang0604/awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision): CC0 1.0
+- [jbmoelker/progressive-enhancement-resources](https://github.com/jbmoelker/progressive-enhancement-resources): CC0 1.0
+- [jdorfman/awesome-json-datasets](https://github.com/jdorfman/awesome-json-datasets): CC0 1.0
+- [jetli/awesome-yew](https://github.com/jetli/awesome-yew): CC0 1.0
+- [jiachenli94/Awesome-Interaction-aware-Trajectory-Prediction](https://github.com/jiachenli94/Awesome-Interaction-aware-Trajectory-Prediction): MIT
+- [jinwchoi/awesome-action-recognition](https://github.com/jinwchoi/awesome-action-recognition): CC0 1.0
+- [joaomilho/awesome-idris](https://github.com/joaomilho/awesome-idris): CC0 1.0
+- [joe-shenouda/awesome-cyber-skills](https://github.com/joe-shenouda/awesome-cyber-skills): CC0 1.0
+- [joewdavies/awesome-frontend-gis](https://github.com/joewdavies/awesome-frontend-gis): CC0 1.0
+- [johnjago/awesome-ad-free](https://github.com/johnjago/awesome-ad-free): CC0 1.0
+- [johnjago/awesome-free-software](https://github.com/johnjago/awesome-free-software): CC0 1.0
+- [jonaschn/awesome-he](https://github.com/jonaschn/awesome-he): CC0 1.0
+- [jonathandion/awesome-emails](https://github.com/jonathandion/awesome-emails): CC0 1.0
+- [jonathandion/awesome-js-books](https://github.com/jonathandion/awesome-js-books): CC0 1.0
+- [jonleibowitz/awesome-digitalocean](https://github.com/jonleibowitz/awesome-digitalocean): CC0 1.0
+- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish): CC0 1.0
+- [jphall663/awesome-machine-learning-interpretability](https://github.com/jphall663/awesome-machine-learning-interpretability): CC0 1.0
+- [jphong1111/awesome-ios-developer](https://github.com/jphong1111/awesome-ios-developer): MIT
+- [jpnurmi/awesome-flutter-linux](https://github.com/jpnurmi/awesome-flutter-linux): CC0 1.0
+- [jsbroks/awesome-dataset-tools](https://github.com/jsbroks/awesome-dataset-tools): MIT
+- [jslee02/awesome-graphics-libraries](https://github.com/jslee02/awesome-graphics-libraries): CC0 1.0
+- [jthegedus/awesome-firebase](https://github.com/jthegedus/awesome-firebase): CC0 1.0
+- [jtoy/awesome-tensorflow](https://github.com/jtoy/awesome-tensorflow): CC0 1.0
+- [jyguyomarch/awesome-conversational-ai](https://github.com/jyguyomarch/awesome-conversational-ai): CC0 1.0
+- [jyguyomarch/awesome-productivity](https://github.com/jyguyomarch/awesome-productivity): CC0 1.0
+- [jzarca01/awesome-food](https://github.com/jzarca01/awesome-food): CC0 1.0
+- [k4m4/terminals-are-sexy](https://github.com/k4m4/terminals-are-sexy): CC0 1.0
+- [kai5263499/osx-security-awesome](https://github.com/kai5263499/osx-security-awesome): Apache-2.0
+- [kakoni/awesome-healthcare](https://github.com/kakoni/awesome-healthcare): CC0 1.0
+- [kareniel/awesome-evm-security](https://github.com/kareniel/awesome-evm-security): CC0 1.0
+- [kba/awesome-ocr](https://github.com/kba/awesome-ocr): CC0 1.0
+- [kdabir/awesome-groovy](https://github.com/kdabir/awesome-groovy): MIT
+- [kdeldycke/awesome-billing](https://github.com/kdeldycke/awesome-billing): CC0 1.0
+- [kdeldycke/awesome-engineering-team-management](https://github.com/kdeldycke/awesome-engineering-team-management): CC0 1.0
+- [kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood): CC0 1.0
+- [kdeldycke/awesome-iam](https://github.com/kdeldycke/awesome-iam): CC0 1.0
+- [keller-mark/awesome-biological-visualizations](https://github.com/keller-mark/awesome-biological-visualizations): CC0 1.0
+- [keon/awesome-nlp](https://github.com/keon/awesome-nlp): CC0 1.0
+- [khasky/awesome-agent-skills](https://github.com/khasky/awesome-agent-skills): MIT
+- [kitspace/awesome-electronics](https://github.com/kitspace/awesome-electronics): CC0 1.0
+- [klaufel/awesome-design-systems](https://github.com/klaufel/awesome-design-systems): CC0 1.0
+- [kodepandai/awesome-gh-cli-extensions](https://github.com/kodepandai/awesome-gh-cli-extensions): MIT
+- [kolomied/awesome-cdk](https://github.com/kolomied/awesome-cdk): CC0 1.0
+- [koolamusic/awesome-imba](https://github.com/koolamusic/awesome-imba): CC0 1.0
+- [kosmos/awesome-generative-art](https://github.com/kosmos/awesome-generative-art): CC0 1.0
+- [kr-stn/awesome-sentinel](https://github.com/kr-stn/awesome-sentinel): CC BY
+- [krispo/awesome-haskell](https://github.com/krispo/awesome-haskell): CC0 1.0
+- [krzjoa/awesome-python-data-science](https://github.com/krzjoa/awesome-python-data-science): CC BY
+- [ksoichiro/awesome-gradle](https://github.com/ksoichiro/awesome-gradle): CC0 1.0
+- [ksopyla/awesome-nlp-polish](https://github.com/ksopyla/awesome-nlp-polish): MIT
+- [landedjobs/awesome-ai-engineer-interview](https://github.com/landedjobs/awesome-ai-engineer-interview): MIT
+- [lauris/awesome-scala](https://github.com/lauris/awesome-scala): Apache-2.0
+- [lauthieb/awesome-storybook](https://github.com/lauthieb/awesome-storybook): CC0 1.0
+- [leanflutter/awesome-flutter-desktop](https://github.com/leanflutter/awesome-flutter-desktop): MIT
+- [lee2sman/awesome-puzzlescript](https://github.com/lee2sman/awesome-puzzlescript): Unlicense
+- [leomaurodesenv/game-datasets](https://github.com/leomaurodesenv/game-datasets): CC BY
+- [ligurio/awesome-ci](https://github.com/ligurio/awesome-ci): CC0 1.0
+- [linuxenko/awesome-smarttv](https://github.com/linuxenko/awesome-smarttv): CC0 1.0
+- [lmmentel/awesome-python-chemistry](https://github.com/lmmentel/awesome-python-chemistry): CC BY
+- [lnishan/awesome-competitive-programming](https://github.com/lnishan/awesome-competitive-programming): CC BY
+- [loverajoel/jstips](https://github.com/loverajoel/jstips): GPL
+- [lucasviola/awesome-functional-programming](https://github.com/lucasviola/awesome-functional-programming): CC0 1.0
+- [luisnts/awesome-computer-graphics](https://github.com/luisnts/awesome-computer-graphics): CC0 1.0
+- [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job): CC0 1.0
+- [lunohodov/awesome-astrophotography](https://github.com/lunohodov/awesome-astrophotography): CC0 1.0
+- [lvwzhen/tools](https://github.com/lvwzhen/tools): MIT
+- [lyqht/awesome-supabase](https://github.com/lyqht/awesome-supabase): CC0 1.0
+- [machawk1/awesome-memento](https://github.com/machawk1/awesome-memento): CC0 1.0
+- [mailtoharshit/awesome-heroku](https://github.com/mailtoharshit/awesome-heroku): CC0 1.0
+- [mailtoharshit/awesome-lighting](https://github.com/mailtoharshit/awesome-lighting): MIT
+- [mailtoharshit/awesome-salesforce](https://github.com/mailtoharshit/awesome-salesforce): CC0 1.0
+- [make-github-pseudonymous-again/awesome-qr-code](https://github.com/make-github-pseudonymous-again/awesome-qr-code): CC BY-SA
+- [mapbox/awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles): CC0 1.0
+- [maplibre/awesome-maplibre](https://github.com/maplibre/awesome-maplibre): BSD
+- [marcobiedermann/search-engine-optimization](https://github.com/marcobiedermann/search-engine-optimization): MIT
+- [margaretmz/awesome-tensorflow-lite](https://github.com/margaretmz/awesome-tensorflow-lite): Apache-2.0
+- [mark-rushakoff/awesome-influxdb](https://github.com/mark-rushakoff/awesome-influxdb): CC0 1.0
+- [marmelab/awesome-rest](https://github.com/marmelab/awesome-rest): CC0 1.0
+- [master-co/awesome-master-css](https://github.com/master-co/awesome-master-css): CC0 1.0
+- [matchai/awesome-pinned-gists](https://github.com/matchai/awesome-pinned-gists): CC0 1.0
+- [matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme): CC0 1.0
+- [matiassingers/awesome-slack](https://github.com/matiassingers/awesome-slack): CC0 1.0
+- [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift): CC0 1.0
+- [matteofigus/awesome-speaking](https://github.com/matteofigus/awesome-speaking): MIT
+- [matter-labs/awesome-zero-knowledge-proofs](https://github.com/matter-labs/awesome-zero-knowledge-proofs): WTFPL
+- [mbasso/awesome-wasm](https://github.com/mbasso/awesome-wasm): CC0 1.0
+- [mbiesiad/awesome-translations](https://github.com/mbiesiad/awesome-translations): CC0 1.0
+- [mcanouil/awesome-quarto](https://github.com/mcanouil/awesome-quarto): CC0 1.0
+- [mcauser/awesome-micropython](https://github.com/mcauser/awesome-micropython): CC0 1.0
+- [mdbootstrap/awesome-mdbootstrap](https://github.com/mdbootstrap/awesome-mdbootstrap): CC0 1.0
+- [meirwah/awesome-incident-response](https://github.com/meirwah/awesome-incident-response): Apache-2.0
+- [melvin0008/awesome-projects-boilerplates](https://github.com/melvin0008/awesome-projects-boilerplates): CC0 1.0
+- [mfkl/awesome-vlc](https://github.com/mfkl/awesome-vlc): CC0 1.0
+- [mfornos/awesome-microservices](https://github.com/mfornos/awesome-microservices): CC0 1.0
+- [mgramin/awesome-db-tools](https://github.com/mgramin/awesome-db-tools): CC0 1.0
+- [mhrimaz/AwesomeJavaFX](https://github.com/mhrimaz/AwesomeJavaFX): CC BY-SA
+- [michaelbrusegard/awesome-wezterm](https://github.com/michaelbrusegard/awesome-wezterm): CC0 1.0
+- [michelpereira/awesome-games-of-coding](https://github.com/michelpereira/awesome-games-of-coding): CC0 1.0
+- [michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games): CC0 1.0
+- [mikbry/awesome-webgpu](https://github.com/mikbry/awesome-webgpu): CC0 1.0
+- [mislavcimpersak/awesome-dev-fun](https://github.com/mislavcimpersak/awesome-dev-fun): CC0 1.0
+- [mjhea0/awesome-fastapi](https://github.com/mjhea0/awesome-fastapi): CC0 1.0
+- [mjhea0/awesome-flask](https://github.com/mjhea0/awesome-flask): CC0 1.0
+- [mohataher/awesome-tinkerpop](https://github.com/mohataher/awesome-tinkerpop): CC0 1.0
+- [mojoaxel/awesome-regression-testing](https://github.com/mojoaxel/awesome-regression-testing): CC BY-SA
+- [mostafatouny/awesome-theoretical-computer-science](https://github.com/mostafatouny/awesome-theoretical-computer-science): CC0 1.0
+- [moul/awesome-ssh](https://github.com/moul/awesome-ssh): CC0 1.0
+- [mre/awesome-dynamic-analysis](https://github.com/mre/awesome-dynamic-analysis): MIT
+- [msmolyakov/awesome-waves](https://github.com/msmolyakov/awesome-waves): CC0 1.0
+- [msub2/awesome-webxr](https://github.com/msub2/awesome-webxr): CC0 1.0
+- [mxschmitt/awesome-playwright](https://github.com/mxschmitt/awesome-playwright): CC0 1.0
+- [myshov/awesome-mobile-web-development](https://github.com/myshov/awesome-mobile-web-development): CC0 1.0
+- [n2cholas/awesome-jax](https://github.com/n2cholas/awesome-jax): CC0 1.0
+- [nadunindunil/awesome-material-ui](https://github.com/nadunindunil/awesome-material-ui): CC0 1.0
+- [naimo84/awesome-nodered](https://github.com/naimo84/awesome-nodered): CC0 1.0
+- [nashory/gans-awesome-applications](https://github.com/nashory/gans-awesome-applications): CC0 1.0
+- [nayafia/awesome-maintainers](https://github.com/nayafia/awesome-maintainers): CC0 1.0
+- [nekofar/awesome-slim](https://github.com/nekofar/awesome-slim): CC0 1.0
+- [neomatrix369/awesome-graal](https://github.com/neomatrix369/awesome-graal): CC BY-SA
+- [neueda/awesome-neo4j](https://github.com/neueda/awesome-neo4j): CC0 1.0
+- [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources): CC0 1.0
+- [nhivp/Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded): Unlicense
+- [nighttimecf/awesome-sleep-tracking](https://github.com/nighttimecf/awesome-sleep-tracking): CC0 1.0
+- [nikgraf/awesome-draft-js](https://github.com/nikgraf/awesome-draft-js): CC0 1.0
+- [nirgn975/awesome-drupal](https://github.com/nirgn975/awesome-drupal): CC0 1.0
+- [nix-community/awesome-nix](https://github.com/nix-community/awesome-nix): CC0 1.0
+- [notlmn/awesome-icons](https://github.com/notlmn/awesome-icons): CC0 1.0
+- [notpresident35/awesome-learn-gamedev](https://github.com/notpresident35/awesome-learn-gamedev): CC0 1.0
+- [notthetup/awesome-webaudio](https://github.com/notthetup/awesome-webaudio): CC0 1.0
+- [nschloe/awesome-scientific-computing](https://github.com/nschloe/awesome-scientific-computing): CC0 1.0
+- [ohenley/awesome-ada](https://github.com/ohenley/awesome-ada): CC0 1.0
+- [onqtam/awesome-cmake](https://github.com/onqtam/awesome-cmake): CC BY
+- [onurakpolat/awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata): MIT
+- [openassistive/awesome-assistivetech](https://github.com/openassistive/awesome-assistivetech): GPL
+- [osmlab/awesome-openstreetmap](https://github.com/osmlab/awesome-openstreetmap): CC0 1.0
+- [oven-sh/awesome-bun](https://github.com/oven-sh/awesome-bun): CC0 1.0
+- [owainlewis/awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence): MIT
+- [p-ranav/awesome-hpp](https://github.com/p-ranav/awesome-hpp): Unlicense
+- [pajaydev/awesome-web-performance-budget](https://github.com/pajaydev/awesome-web-performance-budget): CC0 1.0
+- [parro-it/awesome-micro-npm-packages](https://github.com/parro-it/awesome-micro-npm-packages): MIT
+- [passy/awesome-purescript](https://github.com/passy/awesome-purescript): CC0 1.0
+- [passy/awesome-recursion-schemes](https://github.com/passy/awesome-recursion-schemes): CC0 1.0
+- [pawl/awesome-etl](https://github.com/pawl/awesome-etl): CC0 1.0
+- [pd-andy/awesome-elm-pltd](https://github.com/pd-andy/awesome-elm-pltd): Unlicense
+- [pest-parser/awesome-pest](https://github.com/pest-parser/awesome-pest): CC0 1.0
+- [peterkokot/awesome-community](https://github.com/peterkokot/awesome-community): CC0 1.0
+- [petk/awesome-dojo](https://github.com/petk/awesome-dojo): CC0 1.0
+- [petk/awesome-jquery](https://github.com/petk/awesome-jquery): CC0 1.0
+- [phalcon/awesome-phalcon](https://github.com/phalcon/awesome-phalcon): MIT
+- [phillipadsmith/awesome-github](https://github.com/phillipadsmith/awesome-github): CC0 1.0
+- [philsturgeon/awesome-earth](https://github.com/philsturgeon/awesome-earth): CC0 1.0
+- [pico-8/awesome-PICO-8](https://github.com/pico-8/awesome-PICO-8): CC0 1.0
+- [pion/awesome-pion](https://github.com/pion/awesome-pion): CC0 1.0
+- [planetopendata/awesome-sqlite](https://github.com/planetopendata/awesome-sqlite): CC0 1.0
+- [playcanvas/awesome-playcanvas](https://github.com/playcanvas/awesome-playcanvas): CC0 1.0
+- [pluja/awesome-privacy](https://github.com/pluja/awesome-privacy): CC0 1.0
+- [pmuens/awesome-serverless](https://github.com/pmuens/awesome-serverless): MIT
+- [podo/awesome-framer](https://github.com/podo/awesome-framer): CC0 1.0
+- [polarisZhao/awesome-face](https://github.com/polarisZhao/awesome-face): MIT
+- [polycarbohydrate/awesome-tor](https://github.com/polycarbohydrate/awesome-tor): CC0 1.0
+- [prcutler/awesome-macropad](https://github.com/prcutler/awesome-macropad): CC BY-SA
+- [preactjs/awesome-preact](https://github.com/preactjs/awesome-preact): CC0 1.0
+- [protontypes/awesome-robotic-tooling](https://github.com/protontypes/awesome-robotic-tooling): CC0 1.0
+- [proyecto26/awesome-jsgames](https://github.com/proyecto26/awesome-jsgames): CC0 1.0
+- [psykon/awesome-demoscene](https://github.com/psykon/awesome-demoscene): CC0 1.0
+- [qazbnm456/awesome-web-security](https://github.com/qazbnm456/awesome-web-security): CC0 1.0
+- [rabbiabram/awesome-fortran](https://github.com/rabbiabram/awesome-fortran): MIT
+- [rabschi/awesome-beacon](https://github.com/rabschi/awesome-beacon): CC0 1.0
+- [radek-sprta/awesome-game-remakes](https://github.com/radek-sprta/awesome-game-remakes): CC BY-SA
+- [rafaskb/awesome-libgdx](https://github.com/rafaskb/awesome-libgdx): CC0 1.0
+- [raivivek/awesome-biology](https://github.com/raivivek/awesome-biology): CC0 1.0
+- [ramnes/awesome-mongodb](https://github.com/ramnes/awesome-mongodb): CC0 1.0
+- [raphamorim/awesome-canvas](https://github.com/raphamorim/awesome-canvas): MIT
+- [ravens/awesome-telco](https://github.com/ravens/awesome-telco): MIT
+- [ravirupareliya/awesome-actions-on-google](https://github.com/ravirupareliya/awesome-actions-on-google): CC0 1.0
+- [rayokota/awesome-hbase](https://github.com/rayokota/awesome-hbase): CC0 1.0
+- [redshiftzero/awesome-threat-modeling](https://github.com/redshiftzero/awesome-threat-modeling): Apache-2.0
+- [refinerycms-contrib/awesome-refinerycms](https://github.com/refinerycms-contrib/awesome-refinerycms): CC0 1.0
+- [reflex-dev/awesome-reflex](https://github.com/reflex-dev/awesome-reflex): CC0 1.0
+- [remiflavien1/awesome-anti-forensic](https://github.com/remiflavien1/awesome-anti-forensic): CC BY
+- [rickstaa/awesome-adsb](https://github.com/rickstaa/awesome-adsb): CC0 1.0
+- [roaldnefs/awesome-prometheus](https://github.com/roaldnefs/awesome-prometheus): CC0 1.0
+- [robinrodricks/awesome-actionscript3](https://github.com/robinrodricks/awesome-actionscript3): CC BY-SA
+- [rockerBOO/awesome-neovim](https://github.com/rockerBOO/awesome-neovim): CC0 1.0
+- [rossant/awesome-math](https://github.com/rossant/awesome-math): CC0 1.0
+- [rtckit/awesome-rtc](https://github.com/rtckit/awesome-rtc): CC0 1.0
+- [rust-embedded/awesome-embedded-rust](https://github.com/rust-embedded/awesome-embedded-rust): CC0 1.0
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): CC0 1.0
+- [rustwasm/awesome-rust-and-webassembly](https://github.com/rustwasm/awesome-rust-and-webassembly): CC BY-SA
+- [s-panferov/awesome-typescript-loader](https://github.com/s-panferov/awesome-typescript-loader): MIT
+- [s0md3v/AwesomeXSS](https://github.com/s0md3v/AwesomeXSS): MIT
+- [sachin1092/awesome-material](https://github.com/sachin1092/awesome-material): MIT
+- [sacridini/Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial): CC0 1.0
+- [sadcitizen/awesome-backbone](https://github.com/sadcitizen/awesome-backbone): Unlicense
+- [sadcitizen/awesome-marionette](https://github.com/sadcitizen/awesome-marionette): Unlicense
+- [sancarn/awesome-vba](https://github.com/sancarn/awesome-vba): CC BY
+- [satta/awesome-suricata](https://github.com/satta/awesome-suricata): CC0 1.0
+- [sbilly/awesome-security](https://github.com/sbilly/awesome-security): MIT
+- [schlessera/awesome-wp-cli](https://github.com/schlessera/awesome-wp-cli): CC0 1.0
+- [scholtzm/awesome-steam](https://github.com/scholtzm/awesome-steam): CC0 1.0
+- [sdras/awesome-actions](https://github.com/sdras/awesome-actions): CC0 1.0
+- [sduff/awesome-es](https://github.com/sduff/awesome-es): CC0 1.0
+- [sduff/awesome-splunk](https://github.com/sduff/awesome-splunk): CC0 1.0
+- [seancoyne/awesome-coldfusion](https://github.com/seancoyne/awesome-coldfusion): CC0 1.0
+- [sec-bit/awesome-buggy-erc20-tokens](https://github.com/sec-bit/awesome-buggy-erc20-tokens): CC0 1.0
+- [secretGeek/awesomeCSV](https://github.com/secretGeek/awesomeCSV): CC0 1.0
+- [seed-rs/awesome-seed-rs](https://github.com/seed-rs/awesome-seed-rs): CC0 1.0
+- [seifrajhi/awesome-cilium](https://github.com/seifrajhi/awesome-cilium): CC0 1.0
+- [sellisd/awesome-complexity](https://github.com/sellisd/awesome-complexity): CC0 1.0
+- [sergey-pimenov/awesome-web-animation](https://github.com/sergey-pimenov/awesome-web-animation): CC0 1.0
+- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps): CC0 1.0
+- [seriousran/awesome-qa](https://github.com/seriousran/awesome-qa): CC0 1.0
+- [sfischer13/awesome-ledger](https://github.com/sfischer13/awesome-ledger): CC0 1.0
+- [shano/awesome-backstage](https://github.com/shano/awesome-backstage): CC0 1.0
+- [shlomi-noach/awesome-mysql](https://github.com/shlomi-noach/awesome-mysql): CC BY-SA
+- [shopify/awesome-hydrogen](https://github.com/shopify/awesome-hydrogen): CC0 1.0
+- [shospodarets/awesome-platform-engineering](https://github.com/shospodarets/awesome-platform-engineering): CC0 1.0
+- [shuaibiyy/awesome-terraform](https://github.com/shuaibiyy/awesome-terraform): CC0 1.0
+- [siboehm/awesome-learn-datascience](https://github.com/siboehm/awesome-learn-datascience): CC0 1.0
+- [simskij/awesome-software-architecture](https://github.com/simskij/awesome-software-architecture): CC0 1.0
+- [sindresorhus/amas](https://github.com/sindresorhus/amas): CC0 1.0
+- [sindresorhus/awesome](https://github.com/sindresorhus/awesome): CC0 1.0
+- [sindresorhus/awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt): CC0 1.0
+- [sindresorhus/awesome-electron](https://github.com/sindresorhus/awesome-electron): CC0 1.0
+- [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs): CC0 1.0
+- [sindresorhus/awesome-npm](https://github.com/sindresorhus/awesome-npm): CC0 1.0
+- [sindresorhus/awesome-observables](https://github.com/sindresorhus/awesome-observables): CC0 1.0
+- [sindresorhus/awesome-tap](https://github.com/sindresorhus/awesome-tap): CC0 1.0
+- [sindresorhus/awesome-whisper](https://github.com/sindresorhus/awesome-whisper): CC0 1.0
+- [sipcapture/awesome-hep](https://github.com/sipcapture/awesome-hep): MIT
+- [sitepoint-editors/awesome-symfony](https://github.com/sitepoint-editors/awesome-symfony): CC0 1.0
+- [sjfricke/awesome-webgl](https://github.com/sjfricke/awesome-webgl): CC0 1.0
+- [slashdotdash/awesome-elixir-cqrs](https://github.com/slashdotdash/awesome-elixir-cqrs): CC0 1.0
+- [slevithan/awesome-regex](https://github.com/slevithan/awesome-regex): CC BY
+- [sobolevn/awesome-cryptography](https://github.com/sobolevn/awesome-cryptography): CC0 1.0
+- [softvar/awesome-web-storage](https://github.com/softvar/awesome-web-storage): CC0 1.0
+- [softwareunderground/awesome-open-geoscience](https://github.com/softwareunderground/awesome-open-geoscience): CC0 1.0
+- [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript): CC0 1.0
+- [soruly/awesome-acg](https://github.com/soruly/awesome-acg): CC0 1.0
+- [sporto/awesome-elm](https://github.com/sporto/awesome-elm): CC0 1.0
+- [springload/awesome-wagtail](https://github.com/springload/awesome-wagtail): CC0 1.0
+- [src-d/awesome-machine-learning-on-source-code](https://github.com/src-d/awesome-machine-learning-on-source-code): CC BY-SA
+- [sshuair/awesome-gis](https://github.com/sshuair/awesome-gis): MIT
+- [stackshareio/awesome-stacks](https://github.com/stackshareio/awesome-stacks): CC0 1.0
+- [standard/awesome-standard](https://github.com/standard/awesome-standard): CC0 1.0
+- [staticwebdev/awesome-azure-static-web-apps](https://github.com/staticwebdev/awesome-azure-static-web-apps): MIT
+- [stetso/awesome-gideros](https://github.com/stetso/awesome-gideros): CC0 1.0
+- [steven2358/awesome-blockchain-ai](https://github.com/steven2358/awesome-blockchain-ai): CC0 1.0
+- [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai): CC0 1.0
+- [steven2358/awesome-music-ai](https://github.com/steven2358/awesome-music-ai): CC0 1.0
+- [stevinz/awesome-game-engine-dev](https://github.com/stevinz/awesome-game-engine-dev): CC0 1.0
+- [stingalleman/awesome-audiovisual](https://github.com/stingalleman/awesome-audiovisual): CC0 1.0
+- [stn1slv/awesome-integration](https://github.com/stn1slv/awesome-integration): CC0 1.0
+- [stoeffel/awesome-fp-js](https://github.com/stoeffel/awesome-fp-js): CC0 1.0
+- [stoeffel/awesome-frp-js](https://github.com/stoeffel/awesome-frp-js): CC0 1.0
+- [strift/awesome-esports](https://github.com/strift/awesome-esports): CC0 1.0
+- [stuhli/awesome-event-ids](https://github.com/stuhli/awesome-event-ids): MIT
+- [sturobson/BEM-resources](https://github.com/sturobson/BEM-resources): MIT
+- [stve/awesome-dropwizard](https://github.com/stve/awesome-dropwizard): CC0 1.0
+- [styfle/awesome-desktop-js](https://github.com/styfle/awesome-desktop-js): CC0 1.0
+- [sublimino/awesome-funny-markov](https://github.com/sublimino/awesome-funny-markov): CC0 1.0
+- [substrate-developer-hub/awesome-substrate](https://github.com/substrate-developer-hub/awesome-substrate): Unlicense
+- [szabgab/awesome-for-non-programmers](https://github.com/szabgab/awesome-for-non-programmers): CC0 1.0
+- [szenergy/awesome-lidar](https://github.com/szenergy/awesome-lidar): CC0 1.0
+- [terkelg/awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding): CC0 1.0
+- [thangchung/awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core): CC0 1.0
+- [thaoshibe/awesome-makeup-transfer](https://github.com/thaoshibe/awesome-makeup-transfer): CC0 1.0
+- [thehappydinoa/awesome-censys-queries](https://github.com/thehappydinoa/awesome-censys-queries): CC0 1.0
+- [theimpossibleastronaut/awesome-linguistics](https://github.com/theimpossibleastronaut/awesome-linguistics): CC0 1.0
+- [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi): CC0 1.0
+- [thomasbnt/awesome-web-monetization](https://github.com/thomasbnt/awesome-web-monetization): CC0 1.0
+- [thoughtspile/awesome-tiny-js](https://github.com/thoughtspile/awesome-tiny-js): CC0 1.0
+- [timofurrer/awesome-asyncio](https://github.com/timofurrer/awesome-asyncio): CC BY
+- [tmcw/awesome-geojson](https://github.com/tmcw/awesome-geojson): CC0 1.0
+- [tobiasbueschel/awesome-pokemon](https://github.com/tobiasbueschel/awesome-pokemon): CC0 1.0
+- [tobiasvl/awesome-chip-8](https://github.com/tobiasvl/awesome-chip-8): CC0 1.0
+- [tolgakurtuluss/awesome-webos](https://github.com/tolgakurtuluss/awesome-webos): CC0 1.0
+- [tomodachi94/awesome-computercraft](https://github.com/tomodachi94/awesome-computercraft): CC BY-SA
+- [transitive-bullshit/awesome-ffmpeg](https://github.com/transitive-bullshit/awesome-ffmpeg): CC0 1.0
+- [transitive-bullshit/awesome-puppeteer](https://github.com/transitive-bullshit/awesome-puppeteer): CC0 1.0
+- [troxler/awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks): CC0 1.0
+- [ttt30ga/awesome-product-design](https://github.com/ttt30ga/awesome-product-design): CC0 1.0
+- [ttumiel/Awesome-Ethereum](https://github.com/ttumiel/Awesome-Ethereum): CC0 1.0
+- [tugkanboz/awesome-ai-testing](https://github.com/tugkanboz/awesome-ai-testing): CC0 1.0
+- [tyaga001/awesome-neon](https://github.com/tyaga001/awesome-neon): CC0 1.0
+- [typeddjango/awesome-python-typing](https://github.com/typeddjango/awesome-python-typing): CC BY-SA
+- [ubavic/awesome-interactive-math](https://github.com/ubavic/awesome-interactive-math): CC0 1.0
+- [ucg8j/awesome-dash](https://github.com/ucg8j/awesome-dash): CC0 1.0
+- [ujjwalkarn/Machine-Learning-Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials): CC0 1.0
+- [umbraco-community/awesome-umbraco](https://github.com/umbraco-community/awesome-umbraco): CC BY-SA
+- [unicodeveloper/awesome-lumen](https://github.com/unicodeveloper/awesome-lumen): CC0 1.0
+- [unicodeveloper/awesome-nextjs](https://github.com/unicodeveloper/awesome-nextjs): CC0 1.0
+- [unicodeveloper/awesome-tdd](https://github.com/unicodeveloper/awesome-tdd): CC0 1.0
+- [unixorn/awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins): BSD
+- [uraimo/Awesome-Swift-Playgrounds](https://github.com/uraimo/Awesome-Swift-Playgrounds): CC BY-SA
+- [uralbash/awesome-pyramid](https://github.com/uralbash/awesome-pyramid): CC0 1.0
+- [vapor-community/awesome-vapor](https://github.com/vapor-community/awesome-vapor): CC0 1.0
+- [vaticle/typedb-awesome](https://github.com/vaticle/typedb-awesome): CC0 1.0
+- [veelenga/awesome-crystal](https://github.com/veelenga/awesome-crystal): MIT
+- [veggiemonk/awesome-docker](https://github.com/veggiemonk/awesome-docker): Apache-2.0
+- [vhpoet/awesome-ripple](https://github.com/vhpoet/awesome-ripple): CC0 1.0
+- [viatsko/awesome-vscode](https://github.com/viatsko/awesome-vscode): CC0 1.0
+- [victorshinya/awesome-ibmcloud](https://github.com/victorshinya/awesome-ibmcloud): CC0 1.0
+- [vinta/awesome-python](https://github.com/vinta/awesome-python): CC BY
+- [virajkulkarni14/awesome-cucumber](https://github.com/virajkulkarni14/awesome-cucumber): CC0 1.0
+- [virtualroot/awesome-opentofu](https://github.com/virtualroot/awesome-opentofu): CC0 1.0
+- [vitalets/awesome-smart-tv](https://github.com/vitalets/awesome-smart-tv): CC0 1.0
+- [vitejs/awesome-vite](https://github.com/vitejs/awesome-vite): MIT
+- [vlang/awesome-v](https://github.com/vlang/awesome-v): CC0 1.0
+- [vorpaljs/awesome-vorpal](https://github.com/vorpaljs/awesome-vorpal): CC0 1.0
+- [vsitzmann/awesome-implicit-representations](https://github.com/vsitzmann/awesome-implicit-representations): MIT
+- [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios): MIT
+- [vue-a11y/awesome-a11y-vue](https://github.com/vue-a11y/awesome-a11y-vue): CC0 1.0
+- [vuejs/awesome-vue](https://github.com/vuejs/awesome-vue): MIT
+- [wardley-maps-community/awesome-wardley-maps](https://github.com/wardley-maps-community/awesome-wardley-maps): CC0 1.0
+- [watson/awesome-computer-history](https://github.com/watson/awesome-computer-history): CC0 1.0
+- [way2pramil/awesome-kicad-projects](https://github.com/way2pramil/awesome-kicad-projects): CC BY
+- [wbinnssmith/awesome-promises](https://github.com/wbinnssmith/awesome-promises): CC0 1.0
+- [wbkd/awesome-d3](https://github.com/wbkd/awesome-d3): CC0 1.0
+- [web-padawan/awesome-lit](https://github.com/web-padawan/awesome-lit): CC0 1.0
+- [web-padawan/awesome-web-components](https://github.com/web-padawan/awesome-web-components): CC0 1.0
+- [weblancaster/awesome-IoT-hybrid](https://github.com/weblancaster/awesome-IoT-hybrid): MIT
+- [websemantics/awesome-ant-design](https://github.com/websemantics/awesome-ant-design): CC BY
+- [wenhwu/awesome-remote-sensing-change-detection](https://github.com/wenhwu/awesome-remote-sensing-change-detection): MIT
+- [wernerkrauss/awesome-silverstripe-cms](https://github.com/wernerkrauss/awesome-silverstripe-cms): CC0 1.0
+- [writing-resources/awesome-scientific-writing](https://github.com/writing-resources/awesome-scientific-writing): CC0 1.0
+- [wsvincent/awesome-django](https://github.com/wsvincent/awesome-django): CC0 1.0
+- [xavidop/awesome-firebase-genkit](https://github.com/xavidop/awesome-firebase-genkit): CC0 1.0
+- [xen0l/awesome-dtrace](https://github.com/xen0l/awesome-dtrace): CC BY
+- [xwjdsh/awesome-go-extra](https://github.com/xwjdsh/awesome-go-extra): MIT
+- [xxczaki/awesome-calculators](https://github.com/xxczaki/awesome-calculators): CC0 1.0
+- [yangnianzu0515/awesome-molecular-docking](https://github.com/yangnianzu0515/awesome-molecular-docking): MIT
+- [ybayle/awesome-deep-learning-music](https://github.com/ybayle/awesome-deep-learning-music): MIT
+- [ybayle/awesome-music-listening](https://github.com/ybayle/awesome-music-listening): GPL
+- [yeaight7/awesome-ai-devtools](https://github.com/yeaight7/awesome-ai-devtools): MIT
+- [yenchenlin/awesome-NeRF](https://github.com/yenchenlin/awesome-NeRF): MIT
+- [yenchenlin/awesome-watchos](https://github.com/yenchenlin/awesome-watchos): CC0 1.0
+- [yissachar/awesome-dart](https://github.com/yissachar/awesome-dart): CC0 1.0
+- [yrgo/awesome-educational-games](https://github.com/yrgo/awesome-educational-games): MIT
+- [zenitysec/awesome-low-code](https://github.com/zenitysec/awesome-low-code): CC BY-SA
+- [zhaoxin94/awesome-domain-adaptation](https://github.com/zhaoxin94/awesome-domain-adaptation): MIT
+- [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php): WTFPL
+- [zingchart/awesome-charting](https://github.com/zingchart/awesome-charting): MIT
+- [zoejane/awesome-music-programming](https://github.com/zoejane/awesome-music-programming): CC0 1.0
+- [zudochkin/awesome-newsletters](https://github.com/zudochkin/awesome-newsletters): CC0 1.0
+
 ## Mods and add-ons
 
 Names, links and descriptions were collected from GitHub topic search and from the registries below; each keeps its own licence.

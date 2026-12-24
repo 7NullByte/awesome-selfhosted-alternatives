@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.0.0 (2026-12-24)
+
+- 59838 entries imported automatically from openly licensed awesome lists (see NOTICE.md).
+
 ## 4.0.0 (2026-12-24)
 
 - 15 new categories with 305 hand-picked entries, mostly about learning programming.

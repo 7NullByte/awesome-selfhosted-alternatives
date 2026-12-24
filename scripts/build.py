@@ -7,8 +7,7 @@ for path in sorted((ROOT / "categories").glob("*.md")):
     lines = path.read_text(encoding="utf-8").splitlines()
     files[path.name] = re.sub(r"^[^A-Za-z]+| \(part \d+\)$", "", lines[0])
     counts[path.name] = sum(1 for line in lines if ROW.match(line))
-
-# the search page reads this list, then fetches the category files
+    
 (ROOT / "docs" / "files.js").write_text(
     f"window.FILES={json.dumps(files, ensure_ascii=False, indent=1)};\n", encoding="utf-8")
 

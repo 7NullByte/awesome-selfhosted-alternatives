@@ -10,6 +10,7 @@ window.FILES={
  "entertainment.md": "Entertainment and games",
  "finance.md": "Business, finance and e-commerce",
  "health.md": "Health and fitness",
+ "learn-3d-modeling.md": "Learn: 3D modeling and Blender",
  "learn-algorithms.md": "Learn: Algorithms and practice",
  "learn-books-roadmaps.md": "Learn: Free books and cheat sheets",
  "learn-data-ai.md": "Learn: Data science and AI",

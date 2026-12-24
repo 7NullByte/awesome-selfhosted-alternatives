@@ -4,9 +4,9 @@
 
 <p align="center">50782 open and self-hosted alternatives, mods, plugins and themes.</p>
 
-📍 **New here? See [START-HERE.md](START-HERE.md) for learning paths.**
+<p align="center">📍 **New here? See [START-HERE.md](START-HERE.md) for learning paths.**</p>
 
-**🔎 [Search all programs](https://7nullbyte.github.io/awesome-selfhosted-alternatives/)** 
+<p align="center">**🔎 [Search all programs](https://7nullbyte.github.io/awesome-selfhosted-alternatives/)**</p>
 
 
 ## Learn and build

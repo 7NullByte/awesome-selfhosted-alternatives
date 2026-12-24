@@ -34,62 +34,23 @@
 
 | | Category | Entries |
 |---|---|---:|
-| 🤖 | [Artificial intelligence](categories/ai.md) | 352 |
-| 📦 | [Artificial intelligence (part 2)](categories/ai-2.md) | 2000 |
-| 📦 | [Artificial intelligence (part 3)](categories/ai-3.md) | 1671 |
-| ☁️ | [Cloud and files](categories/cloud-storage.md) | 380 |
-| 📦 | [Cloud and files (part 2)](categories/cloud-storage-2.md) | 246 |
-| 💬 | [Communication](categories/communication.md) | 573 |
-| 📦 | [Communication (part 2)](categories/communication-2.md) | 103 |
-| 🛠️ | [Programming and DevOps](categories/development.md) | 1899 |
-| 📦 | [Programming and DevOps (part 2)](categories/development-2.md) | 2000 |
-| 📦 | [Programming and DevOps (part 3)](categories/development-3.md) | 2000 |
-| 📦 | [Programming and DevOps (part 4)](categories/development-4.md) | 2000 |
-| 📦 | [Programming and DevOps (part 5)](categories/development-5.md) | 2000 |
-| 📦 | [Programming and DevOps (part 6)](categories/development-6.md) | 2000 |
-| 📦 | [Programming and DevOps (part 7)](categories/development-7.md) | 2000 |
-| 📦 | [Programming and DevOps (part 8)](categories/development-8.md) | 2000 |
-| 📦 | [Programming and DevOps (part 9)](categories/development-9.md) | 2000 |
-| 📦 | [Programming and DevOps (part 10)](categories/development-10.md) | 2000 |
-| 📦 | [Programming and DevOps (part 11)](categories/development-11.md) | 2000 |
-| 📦 | [Programming and DevOps (part 12)](categories/development-12.md) | 2000 |
-| 📦 | [Programming and DevOps (part 13)](categories/development-13.md) | 2000 |
-| 📦 | [Programming and DevOps (part 14)](categories/development-14.md) | 2000 |
-| 📦 | [Programming and DevOps (part 15)](categories/development-15.md) | 2000 |
-| 📦 | [Programming and DevOps (part 16)](categories/development-16.md) | 2000 |
-| 📦 | [Programming and DevOps (part 17)](categories/development-17.md) | 2000 |
-| 📦 | [Programming and DevOps (part 18)](categories/development-18.md) | 2000 |
-| 📦 | [Programming and DevOps (part 19)](categories/development-19.md) | 363 |
-| 🎮 | [Entertainment and games](categories/entertainment.md) | 1586 |
-| 📦 | [Entertainment and games (part 2)](categories/entertainment-2.md) | 2000 |
-| 📦 | [Entertainment and games (part 3)](categories/entertainment-3.md) | 2000 |
-| 📦 | [Entertainment and games (part 4)](categories/entertainment-4.md) | 779 |
-| 📋 | [Productivity](categories/productivity.md) | 1170 |
-| 📦 | [Productivity (part 2)](categories/productivity-2.md) | 400 |
-| 🔒 | [Privacy and security](categories/privacy.md) | 488 |
-| 📦 | [Privacy and security (part 2)](categories/privacy-2.md) | 1559 |
-| 🎬 | [Multimedia](categories/media.md) | 1011 |
-| 📦 | [Multimedia (part 2)](categories/media-2.md) | 1043 |
-| ⚙️ | [Automation](categories/automation.md) | 248 |
-| 📦 | [Automation (part 2)](categories/automation-2.md) | 41 |
-| 🩺 | [Health and fitness](categories/health.md) | 176 |
-| 📦 | [Health and fitness (part 2)](categories/health-2.md) | 707 |
-| 🎓 | [Education and learning](categories/education.md) | 289 |
-| 📦 | [Education and learning (part 2)](categories/education-2.md) | 1529 |
-| 🎨 | [Design and creative work](categories/design.md) | 391 |
-| 📦 | [Design and creative work (part 2)](categories/design-2.md) | 752 |
-| 📈 | [Monitoring and observability](categories/monitoring.md) | 298 |
-| 📦 | [Monitoring and observability (part 2)](categories/monitoring-2.md) | 63 |
-| 🌐 | [Networking and remote access](categories/networking.md) | 423 |
-| 📦 | [Networking and remote access (part 2)](categories/networking-2.md) | 1976 |
-| 🗺️ | [Maps and travel](categories/maps-travel.md) | 209 |
-| 📦 | [Maps and travel (part 2)](categories/maps-travel-2.md) | 1891 |
-| 💼 | [Business, finance and e-commerce](categories/finance.md) | 202 |
-| 📦 | [Business, finance and e-commerce (part 2)](categories/finance-2.md) | 254 |
-| 🧰 | [Utilities and other apps](categories/utilities.md) | 1342 |
-| 📦 | [Utilities and other apps (part 2)](categories/utilities-2.md) | 2000 |
-| 📦 | [Utilities and other apps (part 3)](categories/utilities-3.md) | 2000 |
-| 📦 | [Utilities and other apps (part 4)](categories/utilities-4.md) | 1105 |
+| 🤖 | [Artificial intelligence](categories/ai.md) | 4023 |
+| ☁️ | [Cloud and files](categories/cloud-storage.md) | 626 |
+| 💬 | [Communication](categories/communication.md) | 676 |
+| 🛠️ | [Programming and DevOps](categories/development.md) | 36262 |
+| 🎮 | [Entertainment and games](categories/entertainment.md) | 6365 |
+| 📋 | [Productivity](categories/productivity.md) | 1570 |
+| 🔒 | [Privacy and security](categories/privacy.md) | 2047 |
+| 🎬 | [Multimedia](categories/media.md) | 2054 |
+| ⚙️ | [Automation](categories/automation.md) | 289 |
+| 🩺 | [Health and fitness](categories/health.md) | 883 |
+| 🎓 | [Education and learning](categories/education.md) | 1818 |
+| 🎨 | [Design and creative work](categories/design.md) | 1143 |
+| 📈 | [Monitoring and observability](categories/monitoring.md) | 361 |
+| 🌐 | [Networking and remote access](categories/networking.md) | 2399 |
+| 🗺️ | [Maps and travel](categories/maps-travel.md) | 2100 |
+| 💼 | [Business, finance and e-commerce](categories/finance.md) | 456 |
+| 🧰 | [Utilities and other apps](categories/utilities.md) | 6447 |
 
 ## Mods and add-ons
 
@@ -99,21 +60,9 @@
 | 🎧 | [Spotify and Spicetify add-ons](categories/mods-spotify.md) | 526 |
 | 🕹️ | [Steam and Steam Deck add-ons](categories/mods-steam.md) | 350 |
 | 🧭 | [Browser userscripts and themes](categories/mods-browser.md) | 1801 |
-| ⌨️ | [Code editor plugins and themes (part 1)](categories/mods-editors-1.md) | 3500 |
-| ⌨️ | [Code editor plugins and themes (part 2)](categories/mods-editors-2.md) | 3418 |
-| ⌨️ | [Code editor plugins and themes (part 3)](categories/mods-editors-3.md) | 3242 |
-| 📦 | [Code editor plugins and themes (part 4)](categories/mods-editors-4.md) | 1069 |
-| 🗒️ | [Note app plugins and themes (part 1)](categories/mods-notes-1.md) | 2103 |
-| 🗒️ | [Note app plugins and themes (part 2)](categories/mods-notes-2.md) | 2092 |
-| 🗒️ | [Note app plugins and themes (part 3)](categories/mods-notes-3.md) | 2097 |
-| 🗒️ | [Note app plugins and themes (part 4)](categories/mods-notes-4.md) | 2119 |
-| 🗒️ | [Note app plugins and themes (part 5)](categories/mods-notes-5.md) | 2112 |
-| 🗒️ | [Note app plugins and themes (part 6)](categories/mods-notes-6.md) | 2093 |
-| 🗒️ | [Note app plugins and themes (part 7)](categories/mods-notes-7.md) | 1748 |
-| 🏠 | [Home Assistant add-ons (part 1)](categories/mods-home-assistant-1.md) | 3067 |
-| 🏠 | [Home Assistant add-ons (part 2)](categories/mods-home-assistant-2.md) | 2926 |
-| 🏠 | [Home Assistant add-ons (part 3)](categories/mods-home-assistant-3.md) | 2306 |
-| 📦 | [Home Assistant add-ons (part 4)](categories/mods-home-assistant-4.md) | 287 |
+| ⌨️ | [Code editor plugins and themes](categories/mods-editors.md) | 11229 |
+| 🗒️ | [Note app plugins and themes](categories/mods-notes.md) | 14364 |
+| 🏠 | [Home Assistant add-ons](categories/mods-home-assistant.md) | 8586 |
 | 🚀 | [Launcher plugins](categories/mods-launchers.md) | 259 |
 | 🧩 | [Other app mods and plugins](categories/mods-apps.md) | 663 |
 

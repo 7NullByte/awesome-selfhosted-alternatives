@@ -2,7 +2,7 @@
 
 <h1 align="center">Awesome Selfhosted Alternatives</h1>
 
-<p align="center">112917 open and self-hosted alternatives, mods, plugins and themes.</p>
+<p align="center">210911 open and self-hosted alternatives, mods, plugins and themes.</p>
 
 📍 **New here? See [START-HERE.md](START-HERE.md) for learning paths.**
 
@@ -13,67 +13,67 @@
 
 | | Category | Entries |
 |---|---|---:|
-| 🚀 | [Learn: Programming start here](categories/learn-programming.md) | 150 |
-| 🐍 | [Learn: Python](categories/learn-python.md) | 326 |
-| 🌐 | [Learn: Web development](categories/learn-web.md) | 490 |
-| ⚙️ | [Learn: C, C++, Rust and Go](categories/learn-systems.md) | 286 |
-| ☕ | [Learn: Java, Kotlin and C#](categories/learn-jvm-dotnet.md) | 243 |
-| 🧩 | [Learn: Algorithms and practice](categories/learn-algorithms.md) | 172 |
-| 🤖 | [Learn: Data science and AI](categories/learn-data-ai.md) | 394 |
-| 🐳 | [Learn: Linux, Docker and DevOps](categories/learn-devops.md) | 336 |
-| 🛡️ | [Learn: Cybersecurity (legal practice)](categories/learn-security.md) | 174 |
-| 🎮 | [Learn: Game development](categories/learn-gamedev.md) | 117 |
-| 🧊 | [Learn: 3D modeling and Blender](categories/learn-3d-modeling.md) | 150 |
-| 📚 | [Learn: Free books and cheat sheets](categories/learn-books-roadmaps.md) | 150 |
-| 🧮 | [Learn: Math and science](categories/learn-math-science.md) | 252 |
-| 📱 | [Learn: Android, iOS and cross-platform](categories/learn-mobile.md) | 94 |
-| 🗄️ | [Learn: Databases and SQL](categories/learn-databases.md) | 94 |
-| 🕸️ | [Learn: Computer networks](categories/learn-networking.md) | 30 |
-| 📝 | [Learn: Cheat sheets](categories/learn-cheatsheets.md) | 210 |
-| 🎙️ | [Learn: Programming podcasts and screencasts](categories/learn-podcasts.md) | 235 |
-| 🇵🇱 | [Learn: Materials in Polish](categories/learn-polish.md) | 99 |
-| 🎼 | [Learn: Music theory, instruments and production](categories/learn-music.md) | 48 |
-| 🎹 | [Music creation and audio tools](categories/music-creation.md) | 124 |
-| 🎨 | [Learn: Design, drawing, photo and video](categories/learn-design.md) | 27 |
-| 🧰 | [Best developer tools](categories/dev-essentials.md) | 21 |
-| 🔌 | [Learn: Electronics and 3D printing](categories/learn-hardware.md) | 161 |
-| 🗣️ | [Learn: Human languages](categories/learn-languages.md) | 150 |
+| 🚀 | [Learn: Programming start here](categories/learn-programming.md) | 2157 |
+| 🐍 | [Learn: Python](categories/learn-python.md) | 891 |
+| 🌐 | [Learn: Web development](categories/learn-web.md) | 1047 |
+| ⚙️ | [Learn: C, C++, Rust and Go](categories/learn-systems.md) | 756 |
+| ☕ | [Learn: Java, Kotlin and C#](categories/learn-jvm-dotnet.md) | 708 |
+| 🧩 | [Learn: Algorithms and practice](categories/learn-algorithms.md) | 2071 |
+| 🤖 | [Learn: Data science and AI](categories/learn-data-ai.md) | 1200 |
+| 🐳 | [Learn: Linux, Docker and DevOps](categories/learn-devops.md) | 812 |
+| 🛡️ | [Learn: Cybersecurity (legal practice)](categories/learn-security.md) | 1442 |
+| 🎮 | [Learn: Game development](categories/learn-gamedev.md) | 2497 |
+| 🧊 | [Learn: 3D modeling and Blender](categories/learn-3d-modeling.md) | 1396 |
+| 📚 | [Learn: Free books and cheat sheets](categories/learn-books-roadmaps.md) | 1515 |
+| 🧮 | [Learn: Math and science](categories/learn-math-science.md) | 3384 |
+| 📱 | [Learn: Android, iOS and cross-platform](categories/learn-mobile.md) | 2969 |
+| 🗄️ | [Learn: Databases and SQL](categories/learn-databases.md) | 3787 |
+| 🕸️ | [Learn: Computer networks](categories/learn-networking.md) | 1359 |
+| 📝 | [Learn: Cheat sheets](categories/learn-cheatsheets.md) | 2171 |
+| 🎙️ | [Learn: Programming podcasts and screencasts](categories/learn-podcasts.md) | 1084 |
+| 🇵🇱 | [Learn: Materials in Polish](categories/learn-polish.md) | 604 |
+| 🎼 | [Learn: Music theory, instruments and production](categories/learn-music.md) | 1341 |
+| 🎹 | [Music creation and audio tools](categories/music-creation.md) | 2141 |
+| 🎨 | [Learn: Design, drawing, photo and video](categories/learn-design.md) | 5195 |
+| 🧰 | [Best developer tools](categories/dev-essentials.md) | 53 |
+| 🔌 | [Learn: Electronics and 3D printing](categories/learn-hardware.md) | 2386 |
+| 🗣️ | [Learn: Human languages](categories/learn-languages.md) | 2822 |
 
 ## Alternatives
 
 | | Category | Entries |
 |---|---|---:|
-| 🤖 | [Artificial intelligence](categories/ai.md) | 4023 |
-| ☁️ | [Cloud and files](categories/cloud-storage.md) | 626 |
-| 💬 | [Communication](categories/communication.md) | 676 |
-| 🛠️ | [Programming and DevOps](categories/development.md) | 36262 |
-| 🎮 | [Entertainment and games](categories/entertainment.md) | 6365 |
-| 📋 | [Productivity](categories/productivity.md) | 1570 |
-| 🔒 | [Privacy and security](categories/privacy.md) | 2047 |
-| 🎬 | [Multimedia](categories/media.md) | 2054 |
-| ⚙️ | [Automation](categories/automation.md) | 289 |
-| 🩺 | [Health and fitness](categories/health.md) | 883 |
-| 🎓 | [Education and learning](categories/education.md) | 1818 |
-| 🎨 | [Design and creative work](categories/design.md) | 1143 |
-| 📈 | [Monitoring and observability](categories/monitoring.md) | 361 |
-| 🌐 | [Networking and remote access](categories/networking.md) | 2399 |
-| 🗺️ | [Maps and travel](categories/maps-travel.md) | 2100 |
-| 💼 | [Business, finance and e-commerce](categories/finance.md) | 456 |
-| 🧰 | [Utilities and other apps](categories/utilities.md) | 6447 |
+| 🤖 | [Artificial intelligence](categories/ai.md) | 7177 |
+| ☁️ | [Cloud and files](categories/cloud-storage.md) | 3704 |
+| 💬 | [Communication](categories/communication.md) | 3645 |
+| 🛠️ | [Programming and DevOps](categories/development.md) | 39114 |
+| 🎮 | [Entertainment and games](categories/entertainment.md) | 9391 |
+| 📋 | [Productivity](categories/productivity.md) | 4585 |
+| 🔒 | [Privacy and security](categories/privacy.md) | 5012 |
+| 🎬 | [Multimedia](categories/media.md) | 5027 |
+| ⚙️ | [Automation](categories/automation.md) | 3305 |
+| 🩺 | [Health and fitness](categories/health.md) | 3553 |
+| 🎓 | [Education and learning](categories/education.md) | 4839 |
+| 🎨 | [Design and creative work](categories/design.md) | 4156 |
+| 📈 | [Monitoring and observability](categories/monitoring.md) | 3425 |
+| 🌐 | [Networking and remote access](categories/networking.md) | 5384 |
+| 🗺️ | [Maps and travel](categories/maps-travel.md) | 5008 |
+| 💼 | [Business, finance and e-commerce](categories/finance.md) | 3499 |
+| 🧰 | [Utilities and other apps](categories/utilities.md) | 9417 |
 
 ## Mods and add-ons
 
 | | Category | Entries |
 |---|---|---:|
-| 💜 | [Discord mods, plugins and themes](categories/mods-discord.md) | 1087 |
-| 🎧 | [Spotify and Spicetify add-ons](categories/mods-spotify.md) | 526 |
-| 🕹️ | [Steam and Steam Deck add-ons](categories/mods-steam.md) | 350 |
-| 🧭 | [Browser userscripts and themes](categories/mods-browser.md) | 1801 |
-| ⌨️ | [Code editor plugins and themes](categories/mods-editors.md) | 11229 |
-| 🗒️ | [Note app plugins and themes](categories/mods-notes.md) | 14364 |
-| 🏠 | [Home Assistant add-ons](categories/mods-home-assistant.md) | 8586 |
-| 🚀 | [Launcher plugins](categories/mods-launchers.md) | 259 |
-| 🧩 | [Other app mods and plugins](categories/mods-apps.md) | 663 |
+| 💜 | [Discord mods, plugins and themes](categories/mods-discord.md) | 1257 |
+| 🎧 | [Spotify and Spicetify add-ons](categories/mods-spotify.md) | 560 |
+| 🕹️ | [Steam and Steam Deck add-ons](categories/mods-steam.md) | 644 |
+| 🧭 | [Browser userscripts and themes](categories/mods-browser.md) | 2166 |
+| ⌨️ | [Code editor plugins and themes](categories/mods-editors.md) | 11713 |
+| 🗒️ | [Note app plugins and themes](categories/mods-notes.md) | 17194 |
+| 🏠 | [Home Assistant add-ons](categories/mods-home-assistant.md) | 9047 |
+| 🚀 | [Launcher plugins](categories/mods-launchers.md) | 938 |
+| 🧩 | [Other app mods and plugins](categories/mods-apps.md) | 1363 |
 
 ## How to use
 
@@ -87,7 +87,7 @@ Open a category and search (`Ctrl+F`) for the name of the program you want to re
 - Not every project has an OSI-approved open-source licence (some are fair-code, source-available or open core). Check the licence before use.
 - Some games and engines require legally owned files of the original.
 - "≈" in *Alternative to* means an approximate suggestion based on the category of an imported entry.
-- GitHub links of earlier entries and of the learning categories were checked in December 2026. Links outside GitHub were not checked automatically.
+- Only part of the links were checked (December 2026). Entries imported from GitHub search, npm and crates.io were not reviewed by hand.
 - Imported entries were categorised automatically, so some may sit in the wrong category.
 
 ## Contributing

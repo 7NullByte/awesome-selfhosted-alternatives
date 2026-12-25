@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Awesome Selfhosted Alternatives">
-<rect width="200" height="200" rx="40" fill="#111827"/>
-<g fill="#1f2937" stroke="#34d399" stroke-width="5"><rect x="45" y="48" width="110" height="30" rx="8"/><rect x="45" y="86" width="110" height="30" rx="8"/><rect x="45" y="124" width="110" height="30" rx="8"/></g>
-<g fill="#34d399"><circle cx="63" cy="63" r="5"/><circle cx="63" cy="101" r="5"/><circle cx="63" cy="139" r="5"/></g>
-<path d="M95 63h42M95 101h42M95 139h42" stroke="#e5e7eb" stroke-width="5" stroke-linecap="round"/>
-</svg>

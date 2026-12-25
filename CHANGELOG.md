@@ -1,5 +1,14 @@
 # Changelog
 
+## 6.0.0 (2026-12-25)
+
+- 91169 entries imported automatically from GitHub search, npm and crates.io (not reviewed by hand).
+
+## 5.2.0 (2026-12-25)
+
+- More entries in developer tools, design, computer networks and music.
+- 6723 entries in learning categories imported from openly licensed lists (see NOTICE.md).
+
 ## 5.1.0 (2026-12-24)
 
 - Learning categories expanded from the open lists named in NOTICE.md.

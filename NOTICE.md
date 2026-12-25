@@ -745,3 +745,15 @@ Names, links and descriptions were collected from GitHub topic search and from t
 - https://github.com/joplin/plugins
 - https://github.com/Vendicated/Vencord
 - https://github.com/Equicord/Equicord
+- [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev): CC BY-SA 4.0
+- [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers): MIT
+- [facyber/awesome-networking](https://github.com/facyber/awesome-networking): CC0 1.0
+- [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools): MIT
+- [gztchan/awesome-design](https://github.com/gztchan/awesome-design): CC0 1.0
+- [networktocode/awesome-network-automation](https://github.com/networktocode/awesome-network-automation): CC BY 4.0
+- [nyquist/awesome-networking](https://github.com/nyquist/awesome-networking): CC0 1.0
+- [olilarkin/awesome-musicdsp](https://github.com/olilarkin/awesome-musicdsp): CC0 1.0
+
+## Search-based imports
+
+Entries collected from the GitHub search API, the npm registry and crates.io by topics, keywords and phrases. Names and shortened descriptions belong to the respective project authors.

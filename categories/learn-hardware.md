@@ -2133,258 +2133,257 @@
 | 2129 | [splitflap](https://github.com/scottbez1/splitflap) | Paid resources | DIY split-flap display |
 | 2130 | [spoddify-mopped-gpio](https://www.npmjs.com/package/spoddify-mopped-gpio) | Paid resources | A plugin to control Spoddify Mopped using GPIO. |
 | 2131 | [spotify-now](https://www.npmjs.com/package/spotify-now) | Paid resources | spotify, rgb and bob. |
-| 2132 | [SQ-Project-CSGO-Arduino](https://github.com/sn0wyQ/SQ-Project-CSGO-Arduino) | Paid resources | External CS:GO hack for Arduino written using modern C++ and WinAPI |
-| 2133 | [SSD1306-OLED-Emulator](https://github.com/sam-peach/SSD1306-OLED-Emulator) | Paid resources | An open-source emulator for small OLED displays that are often used for Arduino/IOT projects. |
-| 2134 | [stack-chan](https://github.com/stack-chan/stack-chan) | Paid resources | A JavaScript-driven M5Stack-embedded super-kawaii robot. |
-| 2135 | [Stackrate Viewer](https://stackrate.de/viewer/) | Commercial electronics tools | electronics resource: Online |
-| 2136 | [starrtc-android-demo](https://github.com/starrtc/starrtc-android-demo) | Paid resources | 🚀starRTC，即时通讯(IM)系统，免费IM系统（含单聊，群聊，聊天室，文件传输），免费一对一视频聊天，VOIP，语音对讲（回音消除），直播连麦，视频直播，RTSP拉流，RTMP推流，webRTC |
-| 2137 | [stemblock-link](https://www.npmjs.com/package/stemblock-link) | Paid resources | Porvide local hardware function to stemblock |
-| 2138 | [stepper.ino](https://www.npmjs.com/package/stepper.ino) | Paid resources | Drives a unipolar or bipolar stepper motor using 2 wires or 4 wires Packaged for the leo build |
-| 2139 | [stk500](https://www.npmjs.com/package/stk500) | Paid resources | Fully javascript stk500v1 programmer. Allows you to program Arduinos straight from node (or browser |
-| 2140 | [stk500-esm](https://www.npmjs.com/package/stk500-esm) | Paid resources | A modern, ESM-compatible, TypeScript implementation of the STK500v1 protocol for programming |
-| 2141 | [stk500-v2](https://www.npmjs.com/package/stk500-v2) | Paid resources | STK500 v2 programmer in javascript |
-| 2142 | [stl-analyzer](https://www.npmjs.com/package/stl-analyzer) | Paid resources | Advanced STL file analyzer with slicing, support detection and cost estimation. Perfect for 3D |
-| 2143 | [stl-mesh-audit](https://www.npmjs.com/package/stl-mesh-audit) | Paid resources | Zero-dependency Node.js CLI for STL topology diagnostics (non-manifold edges, open holes, inverted |
-| 2144 | [stl-metrics](https://www.npmjs.com/package/stl-metrics) | Paid resources | Modern, zero-dependency STL metrics: volume, area, bounding box, center of mass and watertightness. |
-| 2145 | [stl-oracle](https://www.npmjs.com/package/stl-oracle) | Paid resources | Parse, analyze, and compute geometric metrics for STL files (volume, surface area, bounding box, |
-| 2146 | [STM32duino](https://github.com/Serasidis/STM32duino) | Paid resources | Ported Arduino libraries ready for STM32duino project. |
-| 2147 | [stm32f1-emu](https://www.npmjs.com/package/stm32f1-emu) | Paid resources | Full-system WASM emulator for the STM32F1 family (STM32F103 Blue Pill, F105, etc.) - run |
-| 2148 | [Strange Parts](https://strangeparts.com) | Paid resources | resource: Videos |
-| 2149 | [strata-mcp-server](https://www.npmjs.com/package/strata-mcp-server) | Paid resources | Self-hosted AI memory server. Persistent memory on your hardware, not the cloud. |
-| 2150 | [stream-video-esp32](https://github.com/GetStream/stream-video-esp32) | Paid resources | SDK for realtime video and audio features for ESP32 projects |
-| 2151 | [streams.js](https://www.npmjs.com/package/streams.js) | Paid resources | Browser SDK for nikki Streams |
-| 2152 | [summonmade](https://www.npmjs.com/package/summonmade) | Paid resources | Order custom PCBs, PCB assembly, 3D prints, CNC and sheet-metal parts from the terminal, check |
-| 2153 | [sun-panel](https://github.com/hslr-s/sun-panel) | Paid resources | A server, NAS navigation panel, Homepage, browser homepage. 一个服务器、NAS导航面板、Homepage、浏览器首页。 |
-| 2154 | [suny-link](https://www.npmjs.com/package/suny-link) | Paid resources | Porvide local hardware function to Suny |
-| 2155 | [svelteesp32](https://www.npmjs.com/package/svelteesp32) | Paid resources | Convert Svelte (or any frontend) JS application to serve it from an ESP32/ESP8266 web server |
-| 2156 | [svg-to-3d](https://www.npmjs.com/package/svg-to-3d) | Paid resources | Turn an SVG into watertight, multi-color 3D-printable solids, or a word into a stained-glass sign |
-| 2157 | [svg3dprint](https://www.npmjs.com/package/svg3dprint) | Paid resources | Turn SVGs into multicolour 3D prints: one part per colour, with a printability check |
-| 2158 | [sybot](https://crates.io/crates/sybot) | Paid resources | Rust library for coordinating components, defining robotic systems and their communication |
-| 2159 | [sychev-lab-mcp-server](https://www.npmjs.com/package/sychev-lab-mcp-server) | Paid resources | MCP Server for Sychev Lab - Products, Articles, Tutorials, and Commerce |
-| 2160 | [symeos-mqtt](https://www.npmjs.com/package/symeos-mqtt) | Paid resources | Symeos MQTT client API |
-| 2161 | [synacl-gateway](https://www.npmjs.com/package/synacl-gateway) | Paid resources | Reference gateway for the Synacl IoT platform: turn any machine with Node.js into a Synacl gateway |
-| 2162 | [syncserialport](https://www.npmjs.com/package/syncserialport) | Paid resources | NodeJS package that wraps some SerialPort package functions from async to sync calls. |
-| 2163 | [syno-photo-frame](https://crates.io/crates/syno-photo-frame) | Paid resources | Full-screen slideshow for Synology Photos and Immich albums |
-| 2164 | [SystemVerilog](https://systemverilog.dev) | Paid books | free book: Verilog |
-| 2165 | [SystemVerilog - Learn basics of SystemVerilog for Hardware Verification](https://verificationexcellence.teachable.com/p/learn-systemverilog) | Paid courses | free course: Verilog / VHDL / SystemVerilog |
-| 2166 | [SystemVerilog based UVM Methodology - Learn to build UVM based Testbenches in SystemVerilog](https://verificationexcellence.teachable.com/p/learn-ovm-uvm) | Paid courses | free course: Verilog / VHDL / SystemVerilog |
-| 2167 | [T-Display-S3](https://github.com/KamranAghlami/T-Display-S3) | Paid resources | A boilerplate project for LILYGO's T-Display-S3 using the PlatfomIO IDE, Arduino framework and LVGL. |
-| 2168 | [tagger](https://github.com/open-laser-tag/tagger) | Paid resources | A open source / open hardware laser tag project built on esp32. |
-| 2169 | [taller-nodebots](https://www.npmjs.com/package/taller-nodebots) | Paid resources | Un taller de nodebots que pondrá tu ardunio en marcha con johnny-five |
-| 2170 | [TamaFi](https://github.com/cifertech/TamaFi) | Paid resources | TamaFi is an open-source, WiFi-enabled virtual pet project built with an ESP32-s3 |
-| 2171 | [TankRobotProject](https://github.com/nikgens/TankRobotProject) | Paid resources | Repository for my mobile robot project with Computer Vision on Raspberry Pi and Arduino |
-| 2172 | [tarangam](https://crates.io/crates/tarangam) | Paid resources | A simple serial plotter. एक सरल सीरीय्ल पलौटर। |
-| 2173 | [TaskScheduler](https://github.com/arkhipenko/TaskScheduler) | Paid resources | Cooperative multitasking for Arduino, ESPx, STM32, nRF and other microcontrollers |
-| 2174 | [Tasmota](https://github.com/arendst/Tasmota) | Vendor firmware | open firmware for smart devices |
-| 2175 | [tc66-serial](https://www.npmjs.com/package/tc66-serial) | Paid resources | A library for reading live measurements (voltage, current, power, resistance, D+/D- voltage, |
-| 2176 | [TCAD Central](https://tcadcentral.com/Software.html) | Paid resources | resource: Other Lists |
-| 2177 | [tcc-riscv32](https://github.com/sellicott/tcc-riscv32) | Paid resources | Port TCC (Tiny C Compiler) to support Risc-V 32 targets (specifically for the ESP32-C3). This |
-| 2178 | [Teaching Tech Calibration](https://teachingtechyt.github.io/calibration.html) | Paid guides | 3D printer calibration |
-| 2179 | [telemetryprotocolclient](https://www.npmjs.com/package/telemetryprotocolclient) | Paid resources | js client for the arduino sensor data telemetry protocol |
-| 2180 | [temboo.ino](https://www.npmjs.com/package/temboo.ino) | Paid resources | This library enables calls to Temboo, a platform that connects the Yun to 100+ APIs. Packaged for |
-| 2181 | [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) | Paid resources | TensorFlow for Raspberry Pi |
-| 2182 | [tentacle-server](https://www.npmjs.com/package/tentacle-server) | Paid resources | Connect microcontrollers to the Internet of Things via Meshblu |
-| 2183 | [tesla-rpi-plugin](https://www.npmjs.com/package/tesla-rpi-plugin) | Paid resources | Complete Tesla vehicle control plugin for Raspberry Pi. Manage Sentry Mode, Dashcam, HVAC, |
-| 2184 | [teslamate](https://github.com/teslamate-org/teslamate) | Paid resources | A self-hosted data logger for your Tesla 🚘 main maintainer=@JakobLichterfeld |
-| 2185 | [text-to-step](https://www.npmjs.com/package/text-to-step) | Paid resources | Convert text (including Japanese/CJK) to extruded 3D STEP/STL solids |
-| 2186 | [textrude](https://www.npmjs.com/package/textrude) | Paid resources | Turn text and color emoji into multi-color 3MF models (and SVGs) for 3D printing |
-| 2187 | [tft.ino](https://www.npmjs.com/package/tft.ino) | Paid resources | Write, draw and display images on TFT displays Packaged for the leo build system. |
-| 2188 | [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) | Paid resources | Arduino and PlatformIO IDE compatible TFT library optimised for the Raspberry Pi Pico (RP2040), |
-| 2189 | [ThatProject](https://github.com/0015/ThatProject) | Paid resources | That Project's project repository |
-| 2190 | [The Amp Hour](https://theamphour.com/) | Commercial electronics tools | electronics resource: Podcasts |
-| 2191 | [The Official Raspberry Pi Handbook 2023](https://magpi.raspberrypi.com/books/handbook-2023) | Paid books | free book: Raspberry Pi |
-| 2192 | [The Official Raspberry Pi Project Book 1 (2015)](https://magpi.raspberrypi.com/books/projects-1) | Paid books | free book: Raspberry Pi |
-| 2193 | [The Official Raspberry Pi Project Book 2 (2016)](https://magpi.raspberrypi.com/books/projects-2) | Paid books | free book: Raspberry Pi |
-| 2194 | [The Signal Path](https://www.youtube.com/user/TheSignalPathBlog) | Paid resources | resource: Videos |
-| 2195 | [the-blender](https://www.npmjs.com/package/the-blender) | Paid resources | An automatic and connected cocktail dispenser |
-| 2196 | [The603-200](https://github.com/ccadic/The603-200) | Paid resources | One of the most strange Vintage Connected Watch project - 192 LED and ESP32 |
-| 2197 | [thing-js](https://www.npmjs.com/package/thing-js) | Paid resources | A framework provides easiest and fastiest way to build devices. |
-| 2198 | [thingfinder](https://www.npmjs.com/package/thingfinder) | Paid resources | CLI, library, and MCP server for searching and downloading 3D printing files across multiple |
-| 2199 | [thingflash](https://www.npmjs.com/package/thingflash) | Paid resources | CLI that scaffolds an ESP32 + AWS IoT Core project with signed OTA and auto-rollback. Runs in your |
-| 2200 | [thingiverse-mcp-v2](https://www.npmjs.com/package/thingiverse-mcp-v2) | Paid resources | Model Context Protocol server for Thingiverse (MCP spec v2) |
-| 2201 | [thingjs-air-quality-station](https://www.npmjs.com/package/thingjs-air-quality-station) | Paid resources | A Thing.js extension builds an air quality station. |
-| 2202 | [thingjs-blink](https://www.npmjs.com/package/thingjs-blink) | Paid resources | A Thing.js extension blinks an LED. |
-| 2203 | [thingjs-io](https://www.npmjs.com/package/thingjs-io) | Paid resources | Read and write pins on a dev board. |
-| 2204 | [thingwire](https://www.npmjs.com/package/thingwire) | Paid resources | AI-to-hardware gateway. WoT Thing Description → MCP tools. Let AI agents safely control sensors and |
-| 2205 | [three-bvh-csg](https://www.npmjs.com/package/three-bvh-csg) | Paid resources | A fast, flexible, dynamic CSG implementation on top of three-mesh-bvh |
-| 2206 | [three-map-terrain](https://www.npmjs.com/package/three-map-terrain) | Paid resources | Real-world 3D terrain for three.js from any map tiles: elevation, imagery, OpenStreetMap buildings, |
-| 2207 | [three-mf](https://www.npmjs.com/package/three-mf) | Paid resources | A comprehensive TypeScript library for parsing and working with 3D Manufacturing Format (3MF) files. |
-| 2208 | [three-slicer](https://www.npmjs.com/package/three-slicer) | Paid resources | Browser/WASM 3D-printing slicer reverse-engineered from OrcaSlicer: slicing engine (Arachne walls, |
-| 2209 | [three-slicer-viewer](https://www.npmjs.com/package/three-slicer-viewer) | Paid resources | The three-slicer viewer without the slicer — model loading, G-code parsing, GPU toolpath rendering |
-| 2210 | [threejs-exporter-pc](https://www.npmjs.com/package/threejs-exporter-pc) | Paid resources | Enhanced Three.js 3MF exporter with multi-color support for Bambu Slicer |
-| 2211 | [threemf-to-glb](https://www.npmjs.com/package/threemf-to-glb) | Paid resources | Bake a Bambu Lab 3MF (geometry, paint_color RLE, plate layout) into a glTF binary (.glb): a pure |
-| 2212 | [tidybom](https://www.npmjs.com/package/tidybom) | Paid resources | Turn any messy electronics BOM into clean, normalized, machine-readable data. CSV/TSV/XLSX in, |
-| 2213 | [tigertag](https://www.npmjs.com/package/tigertag) | Paid resources | JavaScript SDK for TigerTag RFID material identification |
-| 2214 | [tin2stl](https://crates.io/crates/tin2stl) | Paid resources | Zero-dependency TIN (Triangulated Irregular Network) to Binary/ASCII STL converter with f64 GIS |
-| 2215 | [Tindie](https://www.tindie.com) | Commercial electronics tools | electronics resource: Development Board Retailers |
-| 2216 | [tinkercad-circuits-mcp](https://www.npmjs.com/package/tinkercad-circuits-mcp) | Paid resources | MCP server that builds and simulates Arduino breadboard circuits in Autodesk Tinkercad Circuits. |
-| 2217 | [tinyCore](https://github.com/Mister-Industries/tinyCore) | Paid resources | This is the official repo of the tinyCore ESP32-S3 project |
-| 2218 | [tinydesk](https://github.com/tinydesk-project/tinydesk) | Paid resources | A mouse-operated, windowed desktop for microcontrollers, drawn in your terminal: Files, Editor, |
-| 2219 | [tinyeda](https://www.npmjs.com/package/tinyeda) | Paid resources | Tiny headless electronics design engine (WebAssembly): circuit script to ERC, schematic, |
-| 2220 | [tinygo](https://github.com/tinygo-org/tinygo) | Paid resources | Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. |
-| 2221 | [TinyGSM](https://github.com/vshymanskyy/TinyGSM) | Paid resources | A small Arduino library for GSM modules, that just works |
-| 2222 | [tinypilot](https://github.com/tiny-pilot/tinypilot) | Paid resources | Use your Raspberry Pi as a browser-based KVM. |
-| 2223 | [tirtc-device-builder](https://www.npmjs.com/package/tirtc-device-builder) | Paid resources | 已永久停止维护，请升级到 xiaotai-device-builder。 Permanently retired. Upgrade to xiaotai-device-builder. |
-| 2224 | [tk4100-rfid-reader](https://www.npmjs.com/package/tk4100-rfid-reader) | Paid resources | Read cards from a USB TK4100 / EM4100 card reader |
-| 2225 | [tloop-config](https://crates.io/crates/tloop-config) | Paid resources | Configuration parser for tloop — reads loop.config.toml for Tauri + Arduino projects |
-| 2226 | [tloop-preprocess](https://crates.io/crates/tloop-preprocess) | Paid resources | Arduino sketch preprocessor for tloop — injects env var values into .ino source at compile time |
-| 2227 | [TM90/awesome-hwd-tools](https://github.com/TM90/awesome-hwd-tools) | Paid resources | resource: Other Lists |
-| 2228 | [toit](https://github.com/toitlang/toit) | Paid resources | Program your microcontrollers in a fast and robust high-level language. |
-| 2229 | [tokpet](https://www.npmjs.com/package/tokpet) | Paid resources | Desktop pet that surfaces your real-time AI usage / quota / balance across providers. |
-| 2230 | [Top 50 General Commands for Raspberry Pi cheatsheet](https://projects-raspberry.com/wp-content/uploads/2018/05/Top-50-Raspberry-pi-commands-List-cheat-sheet.pdf) | Paid cheat sheets | cheat sheet: Raspberry Pi |
-| 2231 | [topsail](https://www.npmjs.com/package/topsail) | Paid resources | An MCP server for Klipper printers through Moonraker: live status, files and print control. |
-| 2232 | [Tracespace Viewer](https://tracespace.io/) | Commercial electronics tools | electronics resource: Online |
-| 2233 | [trashbin-scheduler-bot-tg](https://www.npmjs.com/package/trashbin-scheduler-bot-tg) | Paid resources | Telegram bot that sends daily waste-collection reminders from a municipal pickup calendar. |
-| 2234 | [trbr](https://www.npmjs.com/package/trbr) | Paid resources | TraceBreaker is a simple tool to decode and analyze ESP backtraces |
-| 2235 | [tree-sitter-arduino](https://www.npmjs.com/package/tree-sitter-arduino) | Paid resources | Arduino grammar for tree-sitter |
-| 2236 | [tripo-dsh](https://www.npmjs.com/package/tripo-dsh) | Paid resources | Tripo 3D skills for DeepSeek Harness — generate engine-ready 3D assets from a text prompt or a |
-| 2237 | [tscircuit](https://tscircuit.com) | Commercial electronics tools | electronics resource: Documentation |
-| 2238 | [tsculpt](https://www.npmjs.com/package/tsculpt) | Paid resources | TypeScript 3D mesh generation library with a dev server and CLI for .sculpt.ts sculpt files |
-| 2239 | [TURBIDITY_METER_BY_USING_ARDIUNO_UNO](https://github.com/ReenaS25/TURBIDITY_METER_BY_USING_ARDIUNO_UNO) | Paid resources | In this Project, the LDR sensor is connected to an Arduino analog pin. In the design of this tool |
-| 2240 | [turnery-mcp](https://www.npmjs.com/package/turnery-mcp) | Paid resources | Launcher for the MCP server that ships inside the Turnery desktop app (parametric CAD for coding |
-| 2241 | [Two-Axis-Camera-Tracking](https://github.com/jtmorris/Two-Axis-Camera-Tracking) | Paid resources | A computer vision project tracking an object in space with a camera actuated by two stepper motors. |
-| 2242 | [twoody](https://www.npmjs.com/package/twoody) | Paid resources | Twoody from the command line: run local models (twoody run, pull, list), an OpenAI-compatible local |
-| 2243 | [twoody-server](https://www.npmjs.com/package/twoody-server) | Paid resources | Twoody Server: the self-hosted, local-first Twoody backend for a Raspberry Pi, a NAS or a server, |
-| 2244 | [typmax](https://www.npmjs.com/package/typmax) | Paid resources | Typmax — AI that engineers a circuit, not AI that draws one. Name reservation; the engine lands |
-| 2245 | [u8g2](https://github.com/olikraus/u8g2) | Paid resources | U8glib library for monochrome displays, version 2 |
-| 2246 | [ubidots](https://www.npmjs.com/package/ubidots) | Paid resources | Ubidots Node.js API Client |
-| 2247 | [udatatable](https://crates.io/crates/udatatable) | Paid resources | A library for creating data tables in an embedded no_std environment without an allocator. |
-| 2248 | [Udemy courses related to Electronics](https://www.udemy.com/topic/electronics/) | Commercial electronics tools | electronics resource: Courses |
-| 2249 | [udoo](https://www.npmjs.com/package/udoo) | Paid resources | UDOO GPIO abstraction library for Node.js & command line tool. (callback, promise, and synchronous |
-| 2250 | [ufmt-stdio](https://crates.io/crates/ufmt-stdio) | Paid resources | C stdio writer for ufmt |
-| 2251 | [Ultimate Electronics: Practical Circuit Design and Analysis](https://ultimateelectronicsbook.com/) | Commercial electronics tools | electronics resource: Theory |
-| 2252 | [umbrel](https://github.com/getumbrel/umbrel) | Paid resources | An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with |
-| 2253 | [unirpi-io](https://www.npmjs.com/package/unirpi-io) | Paid resources | A mock implementation of RPI-IO (by gdorbes) to use a fake instance of Raspberry Pi GPIO's on any |
-| 2254 | [Universal-Arduino-Telegram-Bot](https://github.com/witnessmenow/Universal-Arduino-Telegram-Bot) | Paid resources | Use Telegram on your Arduino (ESP8266 or Wifi-101 boards) |
-| 2255 | [upb-lea/awesome-open-source-power-electronics](https://github.com/upb-lea/awesome-open-source-power-electronics) | Paid resources | resource: Other Lists |
-| 2256 | [usb-c-cable-rating](https://www.npmjs.com/package/usb-c-cable-rating) | Paid resources | Compute the safe maximum wattage a USB-C cable can carry given its current rating, e-marker |
-| 2257 | [usb-trackpoint](https://github.com/feklee/usb-trackpoint) | Paid resources | Electronics Arduino project, to connect an IBM TrackPoint as an external pointing device via USB. |
-| 2258 | [UsbAsp-flash](https://github.com/nofeletru/UsbAsp-flash) | Paid resources | Program allow you to program flash memory on the protocols spi, I2C, MicroWire. Supports CH341a, |
-| 2259 | [usbhost.ino](https://www.npmjs.com/package/usbhost.ino) | Paid resources | Allows an Arduino Due board to appear as a USB host Packaged for the leo build system. |
-| 2260 | [USBKeyboard](https://github.com/julianschuler/USBKeyboard) | Paid resources | Arduino library to add HID USB keyboard functionality to your projects |
-| 2261 | [use-board](https://crates.io/crates/use-board) | Paid resources | Primitive board-level vocabulary for RustUse electronics crates |
-| 2262 | [use-capacitor](https://crates.io/crates/use-capacitor) | Paid resources | Primitive capacitor vocabulary for RustUse electronics crates |
-| 2263 | [use-circuit](https://crates.io/crates/use-circuit) | Paid resources | Primitive circuit relationship vocabulary for RustUse electronics crates |
-| 2264 | [use-component](https://crates.io/crates/use-component) | Paid resources | Primitive electronic component identity and classification for RustUse |
-| 2265 | [use-diode](https://crates.io/crates/use-diode) | Paid resources | Primitive diode vocabulary for RustUse electronics crates |
-| 2266 | [use-net-label](https://crates.io/crates/use-net-label) | Paid resources | Primitive electronic net label vocabulary for RustUse |
-| 2267 | [use-package](https://crates.io/crates/use-package) | Paid resources | Primitive electronic package vocabulary for RustUse |
-| 2268 | [use-pin](https://crates.io/crates/use-pin) | Paid resources | Primitive electronic pin vocabulary for RustUse |
-| 2269 | [use-rating](https://crates.io/crates/use-rating) | Paid resources | Primitive electronic rating wrappers for RustUse |
-| 2270 | [use-resistor](https://crates.io/crates/use-resistor) | Paid resources | Primitive resistor vocabulary for RustUse electronics crates |
-| 2271 | [use-transistor](https://crates.io/crates/use-transistor) | Paid resources | Primitive transistor vocabulary for RustUse electronics crates |
-| 2272 | [Uses of Different Soldering Iron Tips](https://www.instructables.com/id/Uses-of-Different-Soldering-Iron-Tips/) | Commercial electronics tools | electronics resource: Technical Tutorials |
-| 2273 | [ustreamer](https://github.com/pikvm/ustreamer) | Paid resources | µStreamer - Lightweight and fast MJPEG-HTTP streamer |
-| 2274 | [velxio](https://github.com/davidmonterocrespo24/velxio) | Paid resources | Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real |
-| 2275 | [Verilator](https://www.veripool.org/wiki/verilator) | Commercial electronics tools | electronics resource: Verilog HDL Simulators |
-| 2276 | [Verilog, Formal Verification and Verilator Beginner's Tutorial](https://zipcpu.com/tutorial/) | Paid books | free book: Verilog |
-| 2277 | [VESC-UART-Arduino](https://github.com/R0b0shack/VESC-UART-Arduino) | Paid resources | In this project, I want to read out telemetry data of the "VESC" speed controller by Benjamin |
-| 2278 | [via-core](https://crates.io/crates/via-core) | Paid resources | Core Rust circuit model for via. |
-| 2279 | [via-footprint-ir](https://crates.io/crates/via-footprint-ir) | Paid resources | Low-level footprint intermediate representation for via. |
-| 2280 | [via-kicad-sexp](https://crates.io/crates/via-kicad-sexp) | Paid resources | Small KiCad S-expression parser and renderer for via. |
-| 2281 | [virtual-serialport](https://www.npmjs.com/package/virtual-serialport) | Paid resources | A drop-in virtual replacement for node-serialport's SerialPort object |
-| 2282 | [vision-electronic-indexing-pi](https://www.npmjs.com/package/vision-electronic-indexing-pi) | Paid resources | Pi package for agent-assisted electronics/PCB image inventory with Cloudflare Workers AI vision and |
-| 2283 | [vite-plugin-c](https://www.npmjs.com/package/vite-plugin-c) | Paid resources | Convert vite powered static websites to a header file. |
-| 2284 | [vite-plugin-tiny-spa](https://www.npmjs.com/package/vite-plugin-tiny-spa) | Paid resources | Vite plugin for shipping tiny single-file SPAs with CDN-hosted ESM dependencies. |
-| 2285 | [Vitorian/awesome-fpga](https://github.com/Vitorian/awesome-fpga) | Paid resources | resource: Other Lists |
-| 2286 | [vknplayer](https://www.npmjs.com/package/vknplayer) | Paid resources | console audio player for listen music from vk.com and on-line radio |
-| 2287 | [VolvoDIM](https://github.com/vgab7/VolvoDIM) | Paid resources | Arduino project to power a volvo DIM outside of the car |
-| 2288 | [vosk-api](https://github.com/alphacep/vosk-api) | Paid resources | Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and |
-| 2289 | [vovk-serial](https://www.npmjs.com/package/vovk-serial) | Paid resources | Serial wrapper for Node.JS |
-| 2290 | [vpd-esp-simulator-v02](https://www.npmjs.com/package/vpd-esp-simulator-v02) | Paid resources | Deterministik ESP32 8-Röle VPD & İklim Simülatörü - Angular ile oluşturukdu (NOKTA.link Sera |
-| 2291 | [vrpc](https://www.npmjs.com/package/vrpc) | Paid resources | Remote objects over MQTT: call classes in other programs as if they were local - Node.js, browser, |
-| 2292 | [VSC-Guide-for-esp32](https://github.com/Deous/VSC-Guide-for-esp32) | Paid resources | This is a guide showing how to setup esp32 freeRTOS project on Windows |
-| 2293 | [vscode-arduino-api](https://www.npmjs.com/package/vscode-arduino-api) | Paid resources | Type-only Arduino API contract for Arduino IDE 2.x and BoardLab extensions |
-| 2294 | [vue-smith-chart](https://www.npmjs.com/package/vue-smith-chart) | Paid resources | Smith Chart SVG components for Vue 3 |
-| 2295 | [vuesp-create](https://www.npmjs.com/package/vuesp-create) | Paid resources | Create a new Vuesp project from the official template |
-| 2296 | [vusb-for-arduino](https://github.com/gloob/vusb-for-arduino) | Paid resources | V-usb for Arduino with latest versions - Based on old project code.google.com/p/vusb-for-arduino |
-| 2297 | [vyxlm](https://www.npmjs.com/package/vyxlm) | Paid resources | Tiny terminal AI agent for Raspberry Pi cyberdecks: shell, files, GPIO, voice, web UI, Discord bot, |
-| 2298 | [w2aew](https://www.youtube.com/channel/UCiqd3GLTluk2s_IBt7p_LjA) | Paid resources | resource: Videos |
-| 2299 | [walkey-talkey-mcp](https://www.npmjs.com/package/walkey-talkey-mcp) | Paid resources | MCP server for Walkey-Talkey ESP32-S3 device configuration |
-| 2300 | [Watchy](https://github.com/sqfmi/Watchy) | Paid resources | Watchy - An Open Source E-Ink Smartwatch |
-| 2301 | [waterman](https://crates.io/crates/waterman) | Paid resources | A CLI tool to easily flash code onto AVR microcontrollers using avrdude, enhancing the development |
-| 2302 | [WaveDrom](https://wavedrom.com/) | Commercial electronics tools | electronics resource: Documentation |
-| 2303 | [waveshare](https://www.npmjs.com/package/waveshare) | Paid resources | Library for Waveshare ePaper display |
-| 2304 | [waveshare-epaper](https://www.npmjs.com/package/waveshare-epaper) | Paid resources | A modular Node.js driver for Waveshare E-Paper displays that supports multiple display models with |
-| 2305 | [Weather-monitor-BIM32](https://github.com/himikat123/Weather-monitor-BIM32) | Paid resources | Weather monitor based on ESP32 (Arduino Project) |
-| 2306 | [weather_landscape](https://github.com/lds133/weather_landscape) | Paid resources | Visualizing Weather Forecasts Through Landscape Imagery |
-| 2307 | [web-arduino](https://www.npmjs.com/package/web-arduino) | Paid resources | A Web Component to control an Arduino device. |
-| 2308 | [web-serial-plotter](https://github.com/atomic14/web-serial-plotter) | Paid resources | A nice web serial plotter for Arduino/ESP32/Microcontroller projects |
-| 2309 | [webasto](https://github.com/H4jen/webasto) | Paid resources | Arduino project to control webasto heater via W-bus |
-| 2310 | [webduino](https://www.npmjs.com/package/webduino) | Paid resources | Johnny-five based Web API for Aduino Programming |
-| 2311 | [webduino-bit-module-button](https://www.npmjs.com/package/webduino-bit-module-button) | Paid resources | Button Module for Webduino:bit |
-| 2312 | [webduino-bit-module-dht](https://www.npmjs.com/package/webduino-bit-module-dht) | Paid resources | DHT Module for Webduino |
-| 2313 | [webduino-bit-module-led-matrix](https://www.npmjs.com/package/webduino-bit-module-led-matrix) | Paid resources | LED Matrix Module for Webduino:bit |
-| 2314 | [webduino-bit-module-thermistor](https://www.npmjs.com/package/webduino-bit-module-thermistor) | Paid resources | Thermistor Module for Webduino Bit |
-| 2315 | [webduino-bit-modules](https://www.npmjs.com/package/webduino-bit-modules) | Paid resources | Module for Webduino:bit. |
-| 2316 | [webduino-blockly](https://www.npmjs.com/package/webduino-blockly) | Paid resources | The Visual Programming Editor for Webduino |
-| 2317 | [webduino-bluetooth-transport](https://www.npmjs.com/package/webduino-bluetooth-transport) | Paid resources | Bluetooth Transport Plugin for webduino-js |
-| 2318 | [webduino-js](https://www.npmjs.com/package/webduino-js) | Paid resources | The Webduino Javascript Core, for Browser and Node.js |
-| 2319 | [webduino-serial-transport](https://www.npmjs.com/package/webduino-serial-transport) | Paid resources | Serial Transport Plugin for webduino-js |
-| 2320 | [webjack](https://www.npmjs.com/package/webjack) | Paid resources | A library to connect to an Arduino microcontroller from a website via serial over the audio jack, |
-| 2321 | [webjackport](https://www.npmjs.com/package/webjackport) | Paid resources | A transport layer for firmata.js that makes use of WebJack. |
-| 2322 | [webpagetoccode](https://www.npmjs.com/package/webpagetoccode) | Paid resources | Converts an output folder containing a website to C-Code. Creates a header- and a source file, |
-| 2323 | [WebPlotDigitizer](https://automeris.io/WebPlotDigitizer/) | Commercial electronics tools | electronics resource: Documentation |
-| 2324 | [webserial-core](https://www.npmjs.com/package/webserial-core) | Paid resources | A strongly-typed, event-driven, abstract TypeScript library for the Web Serial API with custom |
-| 2325 | [webserial-flasher](https://www.npmjs.com/package/webserial-flasher) | Paid resources | Multi-protocol firmware flasher — STK500v1, STK500v2, AVR109, UPDI, PICOBOOT (RP2040) — ESM, |
-| 2326 | [WebSockets-on-the-ESP32](https://github.com/ThomasBarth/WebSockets-on-the-ESP32) | Paid resources | WebSocket example project for the Espressif ESP32 |
-| 2327 | [webusb-dmx512-controller](https://www.npmjs.com/package/webusb-dmx512-controller) | Paid resources | Manage a DMX512 universe with an Arduino-based controller directly from the browser by leveraging |
-| 2328 | [webusb-neopixel-controller](https://www.npmjs.com/package/webusb-neopixel-controller) | Paid resources | Manage NeoPixels with an Arduino-based controller directly from the browser by leveraging WebUSB. |
-| 2329 | [whats-that-gerber](https://www.npmjs.com/package/whats-that-gerber) | Paid resources | Identify Gerber and drill files by filenamee |
-| 2330 | [white-vest](https://github.com/johnjones4/white-vest) | Paid resources | White Vest is a project for collecting, logging, emitting, and visualizing telemetry from a model |
-| 2331 | [whosthere](https://github.com/rdachere/whosthere) | Paid resources | arduino/rpi project |
-| 2332 | [Wi-PWN](https://github.com/samdenty/Wi-PWN) | Paid resources | ESP8266 firmware for performing deauthentication attacks, with ease. |
-| 2333 | [wifi-coprocessor](https://github.com/nimaltd/wifi-coprocessor) | Paid resources | ESP32 WiFi Co-Processor, the complete ESP-IDF project |
-| 2334 | [wifi-densepose-hardware](https://crates.io/crates/wifi-densepose-hardware) | Paid resources | Hardware interface abstractions for WiFi CSI sensors (ESP32, Intel 5300, Atheros) |
-| 2335 | [wifi-nina](https://crates.io/crates/wifi-nina) | Paid resources | An embedded driver for ublox NINA-W10-based WiFi boards (using ESP32), present on some Arduinos, or |
-| 2336 | [wifi.ino](https://www.npmjs.com/package/wifi.ino) | Paid resources | Libary for the Arduino WiFi shield. Packaged for the leo build system. |
-| 2337 | [wifi_ducky](https://github.com/spacehuhn/wifi_ducky) | Paid resources | Upload, save and run keystroke injection payloads with an ESP8266 + ATMEGA32U4 |
-| 2338 | [WiFiDuck](https://github.com/SpacehuhnTech/WiFiDuck) | Paid resources | Wireless keystroke injection attack platform |
-| 2339 | [WiFiManager](https://github.com/tzapu/WiFiManager) | Paid resources | ESP8266 WiFi Connection manager with web captive portal |
-| 2340 | [WikiFactory](https://wikifactory.com/) | Paid resources | resource: Project Sharing Platforms |
-| 2341 | [willow](https://github.com/HeyWillow/willow) | Paid resources | Open source, local, and self-hosted Amazon Echo/Google Home competitive Voice Assistant alternative |
-| 2342 | [win-duino](https://www.npmjs.com/package/win-duino) | Paid resources | Arduino framework for use node.js on Windows based on duino |
-| 2343 | [windows-com-port](https://www.npmjs.com/package/windows-com-port) | Paid resources | Node js Library to read and write in windows port using socket. Good for Arduino projects. |
-| 2344 | [wio](https://www.npmjs.com/package/wio) | Paid resources | An IOT Development Environment |
-| 2345 | [wio-framework-avr-arduino](https://www.npmjs.com/package/wio-framework-avr-arduino) | Paid resources | AVR Arduino framework for Wio |
-| 2346 | [wio-module-arduino-cmake](https://www.npmjs.com/package/wio-module-arduino-cmake) | Paid resources | CMake-based build tool-chain for Arduino |
-| 2347 | [wio_lite_mg126](https://crates.io/crates/wio_lite_mg126) | Paid resources | Board Support crate for the Wio Lite MG126 |
-| 2348 | [wio_lite_w600](https://crates.io/crates/wio_lite_w600) | Paid resources | Board Support crate for the Wio Lite W600 |
-| 2349 | [wire-lang](https://www.npmjs.com/package/wire-lang) | Paid resources | Text-first electronic schematics rendered to SVG. Aggregate package and wire CLI. |
-| 2350 | [wire.ino](https://www.npmjs.com/package/wire.ino) | Paid resources | Wire library for Arduino. Packaged for the leo build system. |
-| 2351 | [wireguard-install](https://github.com/hwdsl2/wireguard-install) | Paid resources | WireGuard VPN server installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS, Fedora, openSUSE |
-| 2352 | [wiringpi](https://www.npmjs.com/package/wiringpi) | Paid resources | nodejs wrapper for the wiringPi |
-| 2353 | [WLED](https://github.com/wled/WLED) | Vendor LED controllers | control LED strips |
-| 2354 | [wodgit-gridfinity](https://www.npmjs.com/package/wodgit-gridfinity) | Paid resources | Gridfinity base plates and bins sized to a measured space, as printable STLs. The geometry behind |
-| 2355 | [Wokwi](https://wokwi.com) | Tinkercad Circuits | simulate Arduino and ESP32 |
-| 2356 | [wokwi-autoroute](https://www.npmjs.com/package/wokwi-autoroute) | Paid resources | Auto-place and auto-route Wokwi diagrams from a simple parts+wires spec — no manual wire dragging. |
-| 2357 | [wordclock](https://github.com/t0mg/wordclock) | Paid resources | ESP32 based DIY word clock project |
-| 2358 | [woter](https://www.npmjs.com/package/woter) | Paid resources | Hack with Arduino for Web developers. |
-| 2359 | [wpi-node](https://www.npmjs.com/package/wpi-node) | Paid resources | Node.js Addons wpi for wiringpi 2.6 |
-| 2360 | [ws2812-esp32-rmt-driver](https://crates.io/crates/ws2812-esp32-rmt-driver) | Paid resources | WS2812 driver using ESP32 RMT |
-| 2361 | [ws2812-rmt](https://crates.io/crates/ws2812-rmt) | Paid resources | Minimal WS2812/NeoPixel driver over esp-hal's RMT peripheral -- no third-party smart-leds |
-| 2362 | [ws2812draw](https://www.npmjs.com/package/ws2812draw) | Paid resources | Draw to a ws2812 LED matrix with a Raspberry Pi |
-| 2363 | [WS2812FX](https://github.com/kitesurfer1404/WS2812FX) | Paid resources | WS2812 FX Library for Arduino and ESP8266 |
-| 2364 | [x402-lite](https://www.npmjs.com/package/x402-lite) | Paid resources | Lightweight x402 payment middleware for Express. Zero crypto dependencies — delegates verification |
-| 2365 | [xboxdrvr](https://www.npmjs.com/package/xboxdrvr) | Paid resources | An Xbox-driver for Linux-based machines, originally created for the npm Milana application |
-| 2366 | [Xesscorp's list of KiCad 3rd party tools](https://github.com/xesscorp/kicad-3rd-party-tools) | Commercial electronics tools | electronics resource: KiCad |
-| 2367 | [xgoduck_hardware](https://github.com/LuwuDynamics/xgoduck_hardware) | Paid resources | Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, |
-| 2368 | [XIAO-PowerBread](https://github.com/nicho810/XIAO-PowerBread) | Paid resources | An open-source hardware project designed to offer a reliable and efficient power solution for |
-| 2369 | [xiaotai-device-builder](https://www.npmjs.com/package/xiaotai-device-builder) | Paid resources | Install and run XiaoTai device-development Agent Skills across popular coding clients. |
-| 2370 | [xiaozhi-dsh](https://www.npmjs.com/package/xiaozhi-dsh) | Paid resources | Expose DeepSeek Harness (DSH) Web capabilities to the Xiaozhi voice assistant over MCP: |
-| 2371 | [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | Paid resources | An MCP-based chatbot 一个基于MCP的聊天机器人 |
-| 2372 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | Paid resources | 本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly |
-| 2373 | [xonsh](https://github.com/xonsh/xonsh) | Paid resources | 🐚 Python-powered shell. Full-featured, cross-platform and AI-friendly. |
-| 2374 | [xplr](https://github.com/sayanarijit/xplr) | Paid resources | A hackable, minimal, fast TUI file explorer |
-| 2375 | [xtensa-lx-rt-proc-macros](https://crates.io/crates/xtensa-lx-rt-proc-macros) | Paid resources | Attributes re-exported in xtensa-lx-rt |
-| 2376 | [xtensa-lx6-rt-proc-macros](https://crates.io/crates/xtensa-lx6-rt-proc-macros) | Paid resources | Attributes re-exported in xtensa-lx6-rt |
-| 2377 | [xvc-esp32](https://github.com/kholia/xvc-esp32) | Paid resources | Wireless JTAG 'cable' for Xilinx FPGAs. This is an 'English fork' of project. |
-| 2378 | [Yoo Need One - SMD Marking Database](https://smd.yooneed.one/) | Paid resources | resource: Part Search Engines |
-| 2379 | [yuanshen-esp32-agent](https://www.npmjs.com/package/yuanshen-esp32-agent) | Paid resources | Yuanshen — ESP32 MicroPython 闭环开发 Agent，带现代化终端 UI |
-| 2380 | [yun-programmer](https://www.npmjs.com/package/yun-programmer) | Paid resources | Program Arduino Yun through Node.js |
-| 2381 | [zenterm-gateway](https://www.npmjs.com/package/zenterm-gateway) | Paid resources | Mobile terminal gateway — access your server from the ZenTerm app |
-| 2382 | [Zephyr](https://github.com/zephyrproject-rtos/zephyr) | Commercial RTOS | real-time operating system |
-| 2383 | [zeropi](https://www.npmjs.com/package/zeropi) | Paid resources | A node 5.0.0+ module for running a zeropi |
-| 2384 | [ZofZPCB](https://www.zofzpcb.com/) | Commercial electronics tools | electronics resource: Installable |
-| 2385 | [zolid-mcp](https://www.npmjs.com/package/zolid-mcp) | Paid resources | Your AI agent's 3D studio: free, local, no sign-up. An MCP server that builds real 3D models on |
-| 2386 | [zoomino](https://www.npmjs.com/package/zoomino) | Paid resources | macOS side of Zoomino, controls Zoom.us via Apple Script |
+| 2132 | [SSD1306-OLED-Emulator](https://github.com/sam-peach/SSD1306-OLED-Emulator) | Paid resources | An open-source emulator for small OLED displays that are often used for Arduino/IOT projects. |
+| 2133 | [stack-chan](https://github.com/stack-chan/stack-chan) | Paid resources | A JavaScript-driven M5Stack-embedded super-kawaii robot. |
+| 2134 | [Stackrate Viewer](https://stackrate.de/viewer/) | Commercial electronics tools | electronics resource: Online |
+| 2135 | [starrtc-android-demo](https://github.com/starrtc/starrtc-android-demo) | Paid resources | 🚀starRTC，即时通讯(IM)系统，免费IM系统（含单聊，群聊，聊天室，文件传输），免费一对一视频聊天，VOIP，语音对讲（回音消除），直播连麦，视频直播，RTSP拉流，RTMP推流，webRTC |
+| 2136 | [stemblock-link](https://www.npmjs.com/package/stemblock-link) | Paid resources | Porvide local hardware function to stemblock |
+| 2137 | [stepper.ino](https://www.npmjs.com/package/stepper.ino) | Paid resources | Drives a unipolar or bipolar stepper motor using 2 wires or 4 wires Packaged for the leo build |
+| 2138 | [stk500](https://www.npmjs.com/package/stk500) | Paid resources | Fully javascript stk500v1 programmer. Allows you to program Arduinos straight from node (or browser |
+| 2139 | [stk500-esm](https://www.npmjs.com/package/stk500-esm) | Paid resources | A modern, ESM-compatible, TypeScript implementation of the STK500v1 protocol for programming |
+| 2140 | [stk500-v2](https://www.npmjs.com/package/stk500-v2) | Paid resources | STK500 v2 programmer in javascript |
+| 2141 | [stl-analyzer](https://www.npmjs.com/package/stl-analyzer) | Paid resources | Advanced STL file analyzer with slicing, support detection and cost estimation. Perfect for 3D |
+| 2142 | [stl-mesh-audit](https://www.npmjs.com/package/stl-mesh-audit) | Paid resources | Zero-dependency Node.js CLI for STL topology diagnostics (non-manifold edges, open holes, inverted |
+| 2143 | [stl-metrics](https://www.npmjs.com/package/stl-metrics) | Paid resources | Modern, zero-dependency STL metrics: volume, area, bounding box, center of mass and watertightness. |
+| 2144 | [stl-oracle](https://www.npmjs.com/package/stl-oracle) | Paid resources | Parse, analyze, and compute geometric metrics for STL files (volume, surface area, bounding box, |
+| 2145 | [STM32duino](https://github.com/Serasidis/STM32duino) | Paid resources | Ported Arduino libraries ready for STM32duino project. |
+| 2146 | [stm32f1-emu](https://www.npmjs.com/package/stm32f1-emu) | Paid resources | Full-system WASM emulator for the STM32F1 family (STM32F103 Blue Pill, F105, etc.) - run |
+| 2147 | [Strange Parts](https://strangeparts.com) | Paid resources | resource: Videos |
+| 2148 | [strata-mcp-server](https://www.npmjs.com/package/strata-mcp-server) | Paid resources | Self-hosted AI memory server. Persistent memory on your hardware, not the cloud. |
+| 2149 | [stream-video-esp32](https://github.com/GetStream/stream-video-esp32) | Paid resources | SDK for realtime video and audio features for ESP32 projects |
+| 2150 | [streams.js](https://www.npmjs.com/package/streams.js) | Paid resources | Browser SDK for nikki Streams |
+| 2151 | [summonmade](https://www.npmjs.com/package/summonmade) | Paid resources | Order custom PCBs, PCB assembly, 3D prints, CNC and sheet-metal parts from the terminal, check |
+| 2152 | [sun-panel](https://github.com/hslr-s/sun-panel) | Paid resources | A server, NAS navigation panel, Homepage, browser homepage. 一个服务器、NAS导航面板、Homepage、浏览器首页。 |
+| 2153 | [suny-link](https://www.npmjs.com/package/suny-link) | Paid resources | Porvide local hardware function to Suny |
+| 2154 | [svelteesp32](https://www.npmjs.com/package/svelteesp32) | Paid resources | Convert Svelte (or any frontend) JS application to serve it from an ESP32/ESP8266 web server |
+| 2155 | [svg-to-3d](https://www.npmjs.com/package/svg-to-3d) | Paid resources | Turn an SVG into watertight, multi-color 3D-printable solids, or a word into a stained-glass sign |
+| 2156 | [svg3dprint](https://www.npmjs.com/package/svg3dprint) | Paid resources | Turn SVGs into multicolour 3D prints: one part per colour, with a printability check |
+| 2157 | [sybot](https://crates.io/crates/sybot) | Paid resources | Rust library for coordinating components, defining robotic systems and their communication |
+| 2158 | [sychev-lab-mcp-server](https://www.npmjs.com/package/sychev-lab-mcp-server) | Paid resources | MCP Server for Sychev Lab - Products, Articles, Tutorials, and Commerce |
+| 2159 | [symeos-mqtt](https://www.npmjs.com/package/symeos-mqtt) | Paid resources | Symeos MQTT client API |
+| 2160 | [synacl-gateway](https://www.npmjs.com/package/synacl-gateway) | Paid resources | Reference gateway for the Synacl IoT platform: turn any machine with Node.js into a Synacl gateway |
+| 2161 | [syncserialport](https://www.npmjs.com/package/syncserialport) | Paid resources | NodeJS package that wraps some SerialPort package functions from async to sync calls. |
+| 2162 | [syno-photo-frame](https://crates.io/crates/syno-photo-frame) | Paid resources | Full-screen slideshow for Synology Photos and Immich albums |
+| 2163 | [SystemVerilog](https://systemverilog.dev) | Paid books | free book: Verilog |
+| 2164 | [SystemVerilog - Learn basics of SystemVerilog for Hardware Verification](https://verificationexcellence.teachable.com/p/learn-systemverilog) | Paid courses | free course: Verilog / VHDL / SystemVerilog |
+| 2165 | [SystemVerilog based UVM Methodology - Learn to build UVM based Testbenches in SystemVerilog](https://verificationexcellence.teachable.com/p/learn-ovm-uvm) | Paid courses | free course: Verilog / VHDL / SystemVerilog |
+| 2166 | [T-Display-S3](https://github.com/KamranAghlami/T-Display-S3) | Paid resources | A boilerplate project for LILYGO's T-Display-S3 using the PlatfomIO IDE, Arduino framework and LVGL. |
+| 2167 | [tagger](https://github.com/open-laser-tag/tagger) | Paid resources | A open source / open hardware laser tag project built on esp32. |
+| 2168 | [taller-nodebots](https://www.npmjs.com/package/taller-nodebots) | Paid resources | Un taller de nodebots que pondrá tu ardunio en marcha con johnny-five |
+| 2169 | [TamaFi](https://github.com/cifertech/TamaFi) | Paid resources | TamaFi is an open-source, WiFi-enabled virtual pet project built with an ESP32-s3 |
+| 2170 | [TankRobotProject](https://github.com/nikgens/TankRobotProject) | Paid resources | Repository for my mobile robot project with Computer Vision on Raspberry Pi and Arduino |
+| 2171 | [tarangam](https://crates.io/crates/tarangam) | Paid resources | A simple serial plotter. एक सरल सीरीय्ल पलौटर। |
+| 2172 | [TaskScheduler](https://github.com/arkhipenko/TaskScheduler) | Paid resources | Cooperative multitasking for Arduino, ESPx, STM32, nRF and other microcontrollers |
+| 2173 | [Tasmota](https://github.com/arendst/Tasmota) | Vendor firmware | open firmware for smart devices |
+| 2174 | [tc66-serial](https://www.npmjs.com/package/tc66-serial) | Paid resources | A library for reading live measurements (voltage, current, power, resistance, D+/D- voltage, |
+| 2175 | [TCAD Central](https://tcadcentral.com/Software.html) | Paid resources | resource: Other Lists |
+| 2176 | [tcc-riscv32](https://github.com/sellicott/tcc-riscv32) | Paid resources | Port TCC (Tiny C Compiler) to support Risc-V 32 targets (specifically for the ESP32-C3). This |
+| 2177 | [Teaching Tech Calibration](https://teachingtechyt.github.io/calibration.html) | Paid guides | 3D printer calibration |
+| 2178 | [telemetryprotocolclient](https://www.npmjs.com/package/telemetryprotocolclient) | Paid resources | js client for the arduino sensor data telemetry protocol |
+| 2179 | [temboo.ino](https://www.npmjs.com/package/temboo.ino) | Paid resources | This library enables calls to Temboo, a platform that connects the Yun to 100+ APIs. Packaged for |
+| 2180 | [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) | Paid resources | TensorFlow for Raspberry Pi |
+| 2181 | [tentacle-server](https://www.npmjs.com/package/tentacle-server) | Paid resources | Connect microcontrollers to the Internet of Things via Meshblu |
+| 2182 | [tesla-rpi-plugin](https://www.npmjs.com/package/tesla-rpi-plugin) | Paid resources | Complete Tesla vehicle control plugin for Raspberry Pi. Manage Sentry Mode, Dashcam, HVAC, |
+| 2183 | [teslamate](https://github.com/teslamate-org/teslamate) | Paid resources | A self-hosted data logger for your Tesla 🚘 main maintainer=@JakobLichterfeld |
+| 2184 | [text-to-step](https://www.npmjs.com/package/text-to-step) | Paid resources | Convert text (including Japanese/CJK) to extruded 3D STEP/STL solids |
+| 2185 | [textrude](https://www.npmjs.com/package/textrude) | Paid resources | Turn text and color emoji into multi-color 3MF models (and SVGs) for 3D printing |
+| 2186 | [tft.ino](https://www.npmjs.com/package/tft.ino) | Paid resources | Write, draw and display images on TFT displays Packaged for the leo build system. |
+| 2187 | [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) | Paid resources | Arduino and PlatformIO IDE compatible TFT library optimised for the Raspberry Pi Pico (RP2040), |
+| 2188 | [ThatProject](https://github.com/0015/ThatProject) | Paid resources | That Project's project repository |
+| 2189 | [The Amp Hour](https://theamphour.com/) | Commercial electronics tools | electronics resource: Podcasts |
+| 2190 | [The Official Raspberry Pi Handbook 2023](https://magpi.raspberrypi.com/books/handbook-2023) | Paid books | free book: Raspberry Pi |
+| 2191 | [The Official Raspberry Pi Project Book 1 (2015)](https://magpi.raspberrypi.com/books/projects-1) | Paid books | free book: Raspberry Pi |
+| 2192 | [The Official Raspberry Pi Project Book 2 (2016)](https://magpi.raspberrypi.com/books/projects-2) | Paid books | free book: Raspberry Pi |
+| 2193 | [The Signal Path](https://www.youtube.com/user/TheSignalPathBlog) | Paid resources | resource: Videos |
+| 2194 | [the-blender](https://www.npmjs.com/package/the-blender) | Paid resources | An automatic and connected cocktail dispenser |
+| 2195 | [The603-200](https://github.com/ccadic/The603-200) | Paid resources | One of the most strange Vintage Connected Watch project - 192 LED and ESP32 |
+| 2196 | [thing-js](https://www.npmjs.com/package/thing-js) | Paid resources | A framework provides easiest and fastiest way to build devices. |
+| 2197 | [thingfinder](https://www.npmjs.com/package/thingfinder) | Paid resources | CLI, library, and MCP server for searching and downloading 3D printing files across multiple |
+| 2198 | [thingflash](https://www.npmjs.com/package/thingflash) | Paid resources | CLI that scaffolds an ESP32 + AWS IoT Core project with signed OTA and auto-rollback. Runs in your |
+| 2199 | [thingiverse-mcp-v2](https://www.npmjs.com/package/thingiverse-mcp-v2) | Paid resources | Model Context Protocol server for Thingiverse (MCP spec v2) |
+| 2200 | [thingjs-air-quality-station](https://www.npmjs.com/package/thingjs-air-quality-station) | Paid resources | A Thing.js extension builds an air quality station. |
+| 2201 | [thingjs-blink](https://www.npmjs.com/package/thingjs-blink) | Paid resources | A Thing.js extension blinks an LED. |
+| 2202 | [thingjs-io](https://www.npmjs.com/package/thingjs-io) | Paid resources | Read and write pins on a dev board. |
+| 2203 | [thingwire](https://www.npmjs.com/package/thingwire) | Paid resources | AI-to-hardware gateway. WoT Thing Description → MCP tools. Let AI agents safely control sensors and |
+| 2204 | [three-bvh-csg](https://www.npmjs.com/package/three-bvh-csg) | Paid resources | A fast, flexible, dynamic CSG implementation on top of three-mesh-bvh |
+| 2205 | [three-map-terrain](https://www.npmjs.com/package/three-map-terrain) | Paid resources | Real-world 3D terrain for three.js from any map tiles: elevation, imagery, OpenStreetMap buildings, |
+| 2206 | [three-mf](https://www.npmjs.com/package/three-mf) | Paid resources | A comprehensive TypeScript library for parsing and working with 3D Manufacturing Format (3MF) files. |
+| 2207 | [three-slicer](https://www.npmjs.com/package/three-slicer) | Paid resources | Browser/WASM 3D-printing slicer reverse-engineered from OrcaSlicer: slicing engine (Arachne walls, |
+| 2208 | [three-slicer-viewer](https://www.npmjs.com/package/three-slicer-viewer) | Paid resources | The three-slicer viewer without the slicer — model loading, G-code parsing, GPU toolpath rendering |
+| 2209 | [threejs-exporter-pc](https://www.npmjs.com/package/threejs-exporter-pc) | Paid resources | Enhanced Three.js 3MF exporter with multi-color support for Bambu Slicer |
+| 2210 | [threemf-to-glb](https://www.npmjs.com/package/threemf-to-glb) | Paid resources | Bake a Bambu Lab 3MF (geometry, paint_color RLE, plate layout) into a glTF binary (.glb): a pure |
+| 2211 | [tidybom](https://www.npmjs.com/package/tidybom) | Paid resources | Turn any messy electronics BOM into clean, normalized, machine-readable data. CSV/TSV/XLSX in, |
+| 2212 | [tigertag](https://www.npmjs.com/package/tigertag) | Paid resources | JavaScript SDK for TigerTag RFID material identification |
+| 2213 | [tin2stl](https://crates.io/crates/tin2stl) | Paid resources | Zero-dependency TIN (Triangulated Irregular Network) to Binary/ASCII STL converter with f64 GIS |
+| 2214 | [Tindie](https://www.tindie.com) | Commercial electronics tools | electronics resource: Development Board Retailers |
+| 2215 | [tinkercad-circuits-mcp](https://www.npmjs.com/package/tinkercad-circuits-mcp) | Paid resources | MCP server that builds and simulates Arduino breadboard circuits in Autodesk Tinkercad Circuits. |
+| 2216 | [tinyCore](https://github.com/Mister-Industries/tinyCore) | Paid resources | This is the official repo of the tinyCore ESP32-S3 project |
+| 2217 | [tinydesk](https://github.com/tinydesk-project/tinydesk) | Paid resources | A mouse-operated, windowed desktop for microcontrollers, drawn in your terminal: Files, Editor, |
+| 2218 | [tinyeda](https://www.npmjs.com/package/tinyeda) | Paid resources | Tiny headless electronics design engine (WebAssembly): circuit script to ERC, schematic, |
+| 2219 | [tinygo](https://github.com/tinygo-org/tinygo) | Paid resources | Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. |
+| 2220 | [TinyGSM](https://github.com/vshymanskyy/TinyGSM) | Paid resources | A small Arduino library for GSM modules, that just works |
+| 2221 | [tinypilot](https://github.com/tiny-pilot/tinypilot) | Paid resources | Use your Raspberry Pi as a browser-based KVM. |
+| 2222 | [tirtc-device-builder](https://www.npmjs.com/package/tirtc-device-builder) | Paid resources | 已永久停止维护，请升级到 xiaotai-device-builder。 Permanently retired. Upgrade to xiaotai-device-builder. |
+| 2223 | [tk4100-rfid-reader](https://www.npmjs.com/package/tk4100-rfid-reader) | Paid resources | Read cards from a USB TK4100 / EM4100 card reader |
+| 2224 | [tloop-config](https://crates.io/crates/tloop-config) | Paid resources | Configuration parser for tloop — reads loop.config.toml for Tauri + Arduino projects |
+| 2225 | [tloop-preprocess](https://crates.io/crates/tloop-preprocess) | Paid resources | Arduino sketch preprocessor for tloop — injects env var values into .ino source at compile time |
+| 2226 | [TM90/awesome-hwd-tools](https://github.com/TM90/awesome-hwd-tools) | Paid resources | resource: Other Lists |
+| 2227 | [toit](https://github.com/toitlang/toit) | Paid resources | Program your microcontrollers in a fast and robust high-level language. |
+| 2228 | [tokpet](https://www.npmjs.com/package/tokpet) | Paid resources | Desktop pet that surfaces your real-time AI usage / quota / balance across providers. |
+| 2229 | [Top 50 General Commands for Raspberry Pi cheatsheet](https://projects-raspberry.com/wp-content/uploads/2018/05/Top-50-Raspberry-pi-commands-List-cheat-sheet.pdf) | Paid cheat sheets | cheat sheet: Raspberry Pi |
+| 2230 | [topsail](https://www.npmjs.com/package/topsail) | Paid resources | An MCP server for Klipper printers through Moonraker: live status, files and print control. |
+| 2231 | [Tracespace Viewer](https://tracespace.io/) | Commercial electronics tools | electronics resource: Online |
+| 2232 | [trashbin-scheduler-bot-tg](https://www.npmjs.com/package/trashbin-scheduler-bot-tg) | Paid resources | Telegram bot that sends daily waste-collection reminders from a municipal pickup calendar. |
+| 2233 | [trbr](https://www.npmjs.com/package/trbr) | Paid resources | TraceBreaker is a simple tool to decode and analyze ESP backtraces |
+| 2234 | [tree-sitter-arduino](https://www.npmjs.com/package/tree-sitter-arduino) | Paid resources | Arduino grammar for tree-sitter |
+| 2235 | [tripo-dsh](https://www.npmjs.com/package/tripo-dsh) | Paid resources | Tripo 3D skills for DeepSeek Harness — generate engine-ready 3D assets from a text prompt or a |
+| 2236 | [tscircuit](https://tscircuit.com) | Commercial electronics tools | electronics resource: Documentation |
+| 2237 | [tsculpt](https://www.npmjs.com/package/tsculpt) | Paid resources | TypeScript 3D mesh generation library with a dev server and CLI for .sculpt.ts sculpt files |
+| 2238 | [TURBIDITY_METER_BY_USING_ARDIUNO_UNO](https://github.com/ReenaS25/TURBIDITY_METER_BY_USING_ARDIUNO_UNO) | Paid resources | In this Project, the LDR sensor is connected to an Arduino analog pin. In the design of this tool |
+| 2239 | [turnery-mcp](https://www.npmjs.com/package/turnery-mcp) | Paid resources | Launcher for the MCP server that ships inside the Turnery desktop app (parametric CAD for coding |
+| 2240 | [Two-Axis-Camera-Tracking](https://github.com/jtmorris/Two-Axis-Camera-Tracking) | Paid resources | A computer vision project tracking an object in space with a camera actuated by two stepper motors. |
+| 2241 | [twoody](https://www.npmjs.com/package/twoody) | Paid resources | Twoody from the command line: run local models (twoody run, pull, list), an OpenAI-compatible local |
+| 2242 | [twoody-server](https://www.npmjs.com/package/twoody-server) | Paid resources | Twoody Server: the self-hosted, local-first Twoody backend for a Raspberry Pi, a NAS or a server, |
+| 2243 | [typmax](https://www.npmjs.com/package/typmax) | Paid resources | Typmax — AI that engineers a circuit, not AI that draws one. Name reservation; the engine lands |
+| 2244 | [u8g2](https://github.com/olikraus/u8g2) | Paid resources | U8glib library for monochrome displays, version 2 |
+| 2245 | [ubidots](https://www.npmjs.com/package/ubidots) | Paid resources | Ubidots Node.js API Client |
+| 2246 | [udatatable](https://crates.io/crates/udatatable) | Paid resources | A library for creating data tables in an embedded no_std environment without an allocator. |
+| 2247 | [Udemy courses related to Electronics](https://www.udemy.com/topic/electronics/) | Commercial electronics tools | electronics resource: Courses |
+| 2248 | [udoo](https://www.npmjs.com/package/udoo) | Paid resources | UDOO GPIO abstraction library for Node.js & command line tool. (callback, promise, and synchronous |
+| 2249 | [ufmt-stdio](https://crates.io/crates/ufmt-stdio) | Paid resources | C stdio writer for ufmt |
+| 2250 | [Ultimate Electronics: Practical Circuit Design and Analysis](https://ultimateelectronicsbook.com/) | Commercial electronics tools | electronics resource: Theory |
+| 2251 | [umbrel](https://github.com/getumbrel/umbrel) | Paid resources | An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with |
+| 2252 | [unirpi-io](https://www.npmjs.com/package/unirpi-io) | Paid resources | A mock implementation of RPI-IO (by gdorbes) to use a fake instance of Raspberry Pi GPIO's on any |
+| 2253 | [Universal-Arduino-Telegram-Bot](https://github.com/witnessmenow/Universal-Arduino-Telegram-Bot) | Paid resources | Use Telegram on your Arduino (ESP8266 or Wifi-101 boards) |
+| 2254 | [upb-lea/awesome-open-source-power-electronics](https://github.com/upb-lea/awesome-open-source-power-electronics) | Paid resources | resource: Other Lists |
+| 2255 | [usb-c-cable-rating](https://www.npmjs.com/package/usb-c-cable-rating) | Paid resources | Compute the safe maximum wattage a USB-C cable can carry given its current rating, e-marker |
+| 2256 | [usb-trackpoint](https://github.com/feklee/usb-trackpoint) | Paid resources | Electronics Arduino project, to connect an IBM TrackPoint as an external pointing device via USB. |
+| 2257 | [UsbAsp-flash](https://github.com/nofeletru/UsbAsp-flash) | Paid resources | Program allow you to program flash memory on the protocols spi, I2C, MicroWire. Supports CH341a, |
+| 2258 | [usbhost.ino](https://www.npmjs.com/package/usbhost.ino) | Paid resources | Allows an Arduino Due board to appear as a USB host Packaged for the leo build system. |
+| 2259 | [USBKeyboard](https://github.com/julianschuler/USBKeyboard) | Paid resources | Arduino library to add HID USB keyboard functionality to your projects |
+| 2260 | [use-board](https://crates.io/crates/use-board) | Paid resources | Primitive board-level vocabulary for RustUse electronics crates |
+| 2261 | [use-capacitor](https://crates.io/crates/use-capacitor) | Paid resources | Primitive capacitor vocabulary for RustUse electronics crates |
+| 2262 | [use-circuit](https://crates.io/crates/use-circuit) | Paid resources | Primitive circuit relationship vocabulary for RustUse electronics crates |
+| 2263 | [use-component](https://crates.io/crates/use-component) | Paid resources | Primitive electronic component identity and classification for RustUse |
+| 2264 | [use-diode](https://crates.io/crates/use-diode) | Paid resources | Primitive diode vocabulary for RustUse electronics crates |
+| 2265 | [use-net-label](https://crates.io/crates/use-net-label) | Paid resources | Primitive electronic net label vocabulary for RustUse |
+| 2266 | [use-package](https://crates.io/crates/use-package) | Paid resources | Primitive electronic package vocabulary for RustUse |
+| 2267 | [use-pin](https://crates.io/crates/use-pin) | Paid resources | Primitive electronic pin vocabulary for RustUse |
+| 2268 | [use-rating](https://crates.io/crates/use-rating) | Paid resources | Primitive electronic rating wrappers for RustUse |
+| 2269 | [use-resistor](https://crates.io/crates/use-resistor) | Paid resources | Primitive resistor vocabulary for RustUse electronics crates |
+| 2270 | [use-transistor](https://crates.io/crates/use-transistor) | Paid resources | Primitive transistor vocabulary for RustUse electronics crates |
+| 2271 | [Uses of Different Soldering Iron Tips](https://www.instructables.com/id/Uses-of-Different-Soldering-Iron-Tips/) | Commercial electronics tools | electronics resource: Technical Tutorials |
+| 2272 | [ustreamer](https://github.com/pikvm/ustreamer) | Paid resources | µStreamer - Lightweight and fast MJPEG-HTTP streamer |
+| 2273 | [velxio](https://github.com/davidmonterocrespo24/velxio) | Paid resources | Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real |
+| 2274 | [Verilator](https://www.veripool.org/wiki/verilator) | Commercial electronics tools | electronics resource: Verilog HDL Simulators |
+| 2275 | [Verilog, Formal Verification and Verilator Beginner's Tutorial](https://zipcpu.com/tutorial/) | Paid books | free book: Verilog |
+| 2276 | [VESC-UART-Arduino](https://github.com/R0b0shack/VESC-UART-Arduino) | Paid resources | In this project, I want to read out telemetry data of the "VESC" speed controller by Benjamin |
+| 2277 | [via-core](https://crates.io/crates/via-core) | Paid resources | Core Rust circuit model for via. |
+| 2278 | [via-footprint-ir](https://crates.io/crates/via-footprint-ir) | Paid resources | Low-level footprint intermediate representation for via. |
+| 2279 | [via-kicad-sexp](https://crates.io/crates/via-kicad-sexp) | Paid resources | Small KiCad S-expression parser and renderer for via. |
+| 2280 | [virtual-serialport](https://www.npmjs.com/package/virtual-serialport) | Paid resources | A drop-in virtual replacement for node-serialport's SerialPort object |
+| 2281 | [vision-electronic-indexing-pi](https://www.npmjs.com/package/vision-electronic-indexing-pi) | Paid resources | Pi package for agent-assisted electronics/PCB image inventory with Cloudflare Workers AI vision and |
+| 2282 | [vite-plugin-c](https://www.npmjs.com/package/vite-plugin-c) | Paid resources | Convert vite powered static websites to a header file. |
+| 2283 | [vite-plugin-tiny-spa](https://www.npmjs.com/package/vite-plugin-tiny-spa) | Paid resources | Vite plugin for shipping tiny single-file SPAs with CDN-hosted ESM dependencies. |
+| 2284 | [Vitorian/awesome-fpga](https://github.com/Vitorian/awesome-fpga) | Paid resources | resource: Other Lists |
+| 2285 | [vknplayer](https://www.npmjs.com/package/vknplayer) | Paid resources | console audio player for listen music from vk.com and on-line radio |
+| 2286 | [VolvoDIM](https://github.com/vgab7/VolvoDIM) | Paid resources | Arduino project to power a volvo DIM outside of the car |
+| 2287 | [vosk-api](https://github.com/alphacep/vosk-api) | Paid resources | Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and |
+| 2288 | [vovk-serial](https://www.npmjs.com/package/vovk-serial) | Paid resources | Serial wrapper for Node.JS |
+| 2289 | [vpd-esp-simulator-v02](https://www.npmjs.com/package/vpd-esp-simulator-v02) | Paid resources | Deterministik ESP32 8-Röle VPD & İklim Simülatörü - Angular ile oluşturukdu (NOKTA.link Sera |
+| 2290 | [vrpc](https://www.npmjs.com/package/vrpc) | Paid resources | Remote objects over MQTT: call classes in other programs as if they were local - Node.js, browser, |
+| 2291 | [VSC-Guide-for-esp32](https://github.com/Deous/VSC-Guide-for-esp32) | Paid resources | This is a guide showing how to setup esp32 freeRTOS project on Windows |
+| 2292 | [vscode-arduino-api](https://www.npmjs.com/package/vscode-arduino-api) | Paid resources | Type-only Arduino API contract for Arduino IDE 2.x and BoardLab extensions |
+| 2293 | [vue-smith-chart](https://www.npmjs.com/package/vue-smith-chart) | Paid resources | Smith Chart SVG components for Vue 3 |
+| 2294 | [vuesp-create](https://www.npmjs.com/package/vuesp-create) | Paid resources | Create a new Vuesp project from the official template |
+| 2295 | [vusb-for-arduino](https://github.com/gloob/vusb-for-arduino) | Paid resources | V-usb for Arduino with latest versions - Based on old project code.google.com/p/vusb-for-arduino |
+| 2296 | [vyxlm](https://www.npmjs.com/package/vyxlm) | Paid resources | Tiny terminal AI agent for Raspberry Pi cyberdecks: shell, files, GPIO, voice, web UI, Discord bot, |
+| 2297 | [w2aew](https://www.youtube.com/channel/UCiqd3GLTluk2s_IBt7p_LjA) | Paid resources | resource: Videos |
+| 2298 | [walkey-talkey-mcp](https://www.npmjs.com/package/walkey-talkey-mcp) | Paid resources | MCP server for Walkey-Talkey ESP32-S3 device configuration |
+| 2299 | [Watchy](https://github.com/sqfmi/Watchy) | Paid resources | Watchy - An Open Source E-Ink Smartwatch |
+| 2300 | [waterman](https://crates.io/crates/waterman) | Paid resources | A CLI tool to easily flash code onto AVR microcontrollers using avrdude, enhancing the development |
+| 2301 | [WaveDrom](https://wavedrom.com/) | Commercial electronics tools | electronics resource: Documentation |
+| 2302 | [waveshare](https://www.npmjs.com/package/waveshare) | Paid resources | Library for Waveshare ePaper display |
+| 2303 | [waveshare-epaper](https://www.npmjs.com/package/waveshare-epaper) | Paid resources | A modular Node.js driver for Waveshare E-Paper displays that supports multiple display models with |
+| 2304 | [Weather-monitor-BIM32](https://github.com/himikat123/Weather-monitor-BIM32) | Paid resources | Weather monitor based on ESP32 (Arduino Project) |
+| 2305 | [weather_landscape](https://github.com/lds133/weather_landscape) | Paid resources | Visualizing Weather Forecasts Through Landscape Imagery |
+| 2306 | [web-arduino](https://www.npmjs.com/package/web-arduino) | Paid resources | A Web Component to control an Arduino device. |
+| 2307 | [web-serial-plotter](https://github.com/atomic14/web-serial-plotter) | Paid resources | A nice web serial plotter for Arduino/ESP32/Microcontroller projects |
+| 2308 | [webasto](https://github.com/H4jen/webasto) | Paid resources | Arduino project to control webasto heater via W-bus |
+| 2309 | [webduino](https://www.npmjs.com/package/webduino) | Paid resources | Johnny-five based Web API for Aduino Programming |
+| 2310 | [webduino-bit-module-button](https://www.npmjs.com/package/webduino-bit-module-button) | Paid resources | Button Module for Webduino:bit |
+| 2311 | [webduino-bit-module-dht](https://www.npmjs.com/package/webduino-bit-module-dht) | Paid resources | DHT Module for Webduino |
+| 2312 | [webduino-bit-module-led-matrix](https://www.npmjs.com/package/webduino-bit-module-led-matrix) | Paid resources | LED Matrix Module for Webduino:bit |
+| 2313 | [webduino-bit-module-thermistor](https://www.npmjs.com/package/webduino-bit-module-thermistor) | Paid resources | Thermistor Module for Webduino Bit |
+| 2314 | [webduino-bit-modules](https://www.npmjs.com/package/webduino-bit-modules) | Paid resources | Module for Webduino:bit. |
+| 2315 | [webduino-blockly](https://www.npmjs.com/package/webduino-blockly) | Paid resources | The Visual Programming Editor for Webduino |
+| 2316 | [webduino-bluetooth-transport](https://www.npmjs.com/package/webduino-bluetooth-transport) | Paid resources | Bluetooth Transport Plugin for webduino-js |
+| 2317 | [webduino-js](https://www.npmjs.com/package/webduino-js) | Paid resources | The Webduino Javascript Core, for Browser and Node.js |
+| 2318 | [webduino-serial-transport](https://www.npmjs.com/package/webduino-serial-transport) | Paid resources | Serial Transport Plugin for webduino-js |
+| 2319 | [webjack](https://www.npmjs.com/package/webjack) | Paid resources | A library to connect to an Arduino microcontroller from a website via serial over the audio jack, |
+| 2320 | [webjackport](https://www.npmjs.com/package/webjackport) | Paid resources | A transport layer for firmata.js that makes use of WebJack. |
+| 2321 | [webpagetoccode](https://www.npmjs.com/package/webpagetoccode) | Paid resources | Converts an output folder containing a website to C-Code. Creates a header- and a source file, |
+| 2322 | [WebPlotDigitizer](https://automeris.io/WebPlotDigitizer/) | Commercial electronics tools | electronics resource: Documentation |
+| 2323 | [webserial-core](https://www.npmjs.com/package/webserial-core) | Paid resources | A strongly-typed, event-driven, abstract TypeScript library for the Web Serial API with custom |
+| 2324 | [webserial-flasher](https://www.npmjs.com/package/webserial-flasher) | Paid resources | Multi-protocol firmware flasher — STK500v1, STK500v2, AVR109, UPDI, PICOBOOT (RP2040) — ESM, |
+| 2325 | [WebSockets-on-the-ESP32](https://github.com/ThomasBarth/WebSockets-on-the-ESP32) | Paid resources | WebSocket example project for the Espressif ESP32 |
+| 2326 | [webusb-dmx512-controller](https://www.npmjs.com/package/webusb-dmx512-controller) | Paid resources | Manage a DMX512 universe with an Arduino-based controller directly from the browser by leveraging |
+| 2327 | [webusb-neopixel-controller](https://www.npmjs.com/package/webusb-neopixel-controller) | Paid resources | Manage NeoPixels with an Arduino-based controller directly from the browser by leveraging WebUSB. |
+| 2328 | [whats-that-gerber](https://www.npmjs.com/package/whats-that-gerber) | Paid resources | Identify Gerber and drill files by filenamee |
+| 2329 | [white-vest](https://github.com/johnjones4/white-vest) | Paid resources | White Vest is a project for collecting, logging, emitting, and visualizing telemetry from a model |
+| 2330 | [whosthere](https://github.com/rdachere/whosthere) | Paid resources | arduino/rpi project |
+| 2331 | [Wi-PWN](https://github.com/samdenty/Wi-PWN) | Paid resources | ESP8266 firmware for performing deauthentication attacks, with ease. |
+| 2332 | [wifi-coprocessor](https://github.com/nimaltd/wifi-coprocessor) | Paid resources | ESP32 WiFi Co-Processor, the complete ESP-IDF project |
+| 2333 | [wifi-densepose-hardware](https://crates.io/crates/wifi-densepose-hardware) | Paid resources | Hardware interface abstractions for WiFi CSI sensors (ESP32, Intel 5300, Atheros) |
+| 2334 | [wifi-nina](https://crates.io/crates/wifi-nina) | Paid resources | An embedded driver for ublox NINA-W10-based WiFi boards (using ESP32), present on some Arduinos, or |
+| 2335 | [wifi.ino](https://www.npmjs.com/package/wifi.ino) | Paid resources | Libary for the Arduino WiFi shield. Packaged for the leo build system. |
+| 2336 | [wifi_ducky](https://github.com/spacehuhn/wifi_ducky) | Paid resources | Upload, save and run keystroke injection payloads with an ESP8266 + ATMEGA32U4 |
+| 2337 | [WiFiDuck](https://github.com/SpacehuhnTech/WiFiDuck) | Paid resources | Wireless keystroke injection attack platform |
+| 2338 | [WiFiManager](https://github.com/tzapu/WiFiManager) | Paid resources | ESP8266 WiFi Connection manager with web captive portal |
+| 2339 | [WikiFactory](https://wikifactory.com/) | Paid resources | resource: Project Sharing Platforms |
+| 2340 | [willow](https://github.com/HeyWillow/willow) | Paid resources | Open source, local, and self-hosted Amazon Echo/Google Home competitive Voice Assistant alternative |
+| 2341 | [win-duino](https://www.npmjs.com/package/win-duino) | Paid resources | Arduino framework for use node.js on Windows based on duino |
+| 2342 | [windows-com-port](https://www.npmjs.com/package/windows-com-port) | Paid resources | Node js Library to read and write in windows port using socket. Good for Arduino projects. |
+| 2343 | [wio](https://www.npmjs.com/package/wio) | Paid resources | An IOT Development Environment |
+| 2344 | [wio-framework-avr-arduino](https://www.npmjs.com/package/wio-framework-avr-arduino) | Paid resources | AVR Arduino framework for Wio |
+| 2345 | [wio-module-arduino-cmake](https://www.npmjs.com/package/wio-module-arduino-cmake) | Paid resources | CMake-based build tool-chain for Arduino |
+| 2346 | [wio_lite_mg126](https://crates.io/crates/wio_lite_mg126) | Paid resources | Board Support crate for the Wio Lite MG126 |
+| 2347 | [wio_lite_w600](https://crates.io/crates/wio_lite_w600) | Paid resources | Board Support crate for the Wio Lite W600 |
+| 2348 | [wire-lang](https://www.npmjs.com/package/wire-lang) | Paid resources | Text-first electronic schematics rendered to SVG. Aggregate package and wire CLI. |
+| 2349 | [wire.ino](https://www.npmjs.com/package/wire.ino) | Paid resources | Wire library for Arduino. Packaged for the leo build system. |
+| 2350 | [wireguard-install](https://github.com/hwdsl2/wireguard-install) | Paid resources | WireGuard VPN server installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS, Fedora, openSUSE |
+| 2351 | [wiringpi](https://www.npmjs.com/package/wiringpi) | Paid resources | nodejs wrapper for the wiringPi |
+| 2352 | [WLED](https://github.com/wled/WLED) | Vendor LED controllers | control LED strips |
+| 2353 | [wodgit-gridfinity](https://www.npmjs.com/package/wodgit-gridfinity) | Paid resources | Gridfinity base plates and bins sized to a measured space, as printable STLs. The geometry behind |
+| 2354 | [Wokwi](https://wokwi.com) | Tinkercad Circuits | simulate Arduino and ESP32 |
+| 2355 | [wokwi-autoroute](https://www.npmjs.com/package/wokwi-autoroute) | Paid resources | Auto-place and auto-route Wokwi diagrams from a simple parts+wires spec — no manual wire dragging. |
+| 2356 | [wordclock](https://github.com/t0mg/wordclock) | Paid resources | ESP32 based DIY word clock project |
+| 2357 | [woter](https://www.npmjs.com/package/woter) | Paid resources | Hack with Arduino for Web developers. |
+| 2358 | [wpi-node](https://www.npmjs.com/package/wpi-node) | Paid resources | Node.js Addons wpi for wiringpi 2.6 |
+| 2359 | [ws2812-esp32-rmt-driver](https://crates.io/crates/ws2812-esp32-rmt-driver) | Paid resources | WS2812 driver using ESP32 RMT |
+| 2360 | [ws2812-rmt](https://crates.io/crates/ws2812-rmt) | Paid resources | Minimal WS2812/NeoPixel driver over esp-hal's RMT peripheral -- no third-party smart-leds |
+| 2361 | [ws2812draw](https://www.npmjs.com/package/ws2812draw) | Paid resources | Draw to a ws2812 LED matrix with a Raspberry Pi |
+| 2362 | [WS2812FX](https://github.com/kitesurfer1404/WS2812FX) | Paid resources | WS2812 FX Library for Arduino and ESP8266 |
+| 2363 | [x402-lite](https://www.npmjs.com/package/x402-lite) | Paid resources | Lightweight x402 payment middleware for Express. Zero crypto dependencies — delegates verification |
+| 2364 | [xboxdrvr](https://www.npmjs.com/package/xboxdrvr) | Paid resources | An Xbox-driver for Linux-based machines, originally created for the npm Milana application |
+| 2365 | [Xesscorp's list of KiCad 3rd party tools](https://github.com/xesscorp/kicad-3rd-party-tools) | Commercial electronics tools | electronics resource: KiCad |
+| 2366 | [xgoduck_hardware](https://github.com/LuwuDynamics/xgoduck_hardware) | Paid resources | Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, |
+| 2367 | [XIAO-PowerBread](https://github.com/nicho810/XIAO-PowerBread) | Paid resources | An open-source hardware project designed to offer a reliable and efficient power solution for |
+| 2368 | [xiaotai-device-builder](https://www.npmjs.com/package/xiaotai-device-builder) | Paid resources | Install and run XiaoTai device-development Agent Skills across popular coding clients. |
+| 2369 | [xiaozhi-dsh](https://www.npmjs.com/package/xiaozhi-dsh) | Paid resources | Expose DeepSeek Harness (DSH) Web capabilities to the Xiaozhi voice assistant over MCP: |
+| 2370 | [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | Paid resources | An MCP-based chatbot 一个基于MCP的聊天机器人 |
+| 2371 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | Paid resources | 本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly |
+| 2372 | [xonsh](https://github.com/xonsh/xonsh) | Paid resources | 🐚 Python-powered shell. Full-featured, cross-platform and AI-friendly. |
+| 2373 | [xplr](https://github.com/sayanarijit/xplr) | Paid resources | A hackable, minimal, fast TUI file explorer |
+| 2374 | [xtensa-lx-rt-proc-macros](https://crates.io/crates/xtensa-lx-rt-proc-macros) | Paid resources | Attributes re-exported in xtensa-lx-rt |
+| 2375 | [xtensa-lx6-rt-proc-macros](https://crates.io/crates/xtensa-lx6-rt-proc-macros) | Paid resources | Attributes re-exported in xtensa-lx6-rt |
+| 2376 | [xvc-esp32](https://github.com/kholia/xvc-esp32) | Paid resources | Wireless JTAG 'cable' for Xilinx FPGAs. This is an 'English fork' of project. |
+| 2377 | [Yoo Need One - SMD Marking Database](https://smd.yooneed.one/) | Paid resources | resource: Part Search Engines |
+| 2378 | [yuanshen-esp32-agent](https://www.npmjs.com/package/yuanshen-esp32-agent) | Paid resources | Yuanshen — ESP32 MicroPython 闭环开发 Agent，带现代化终端 UI |
+| 2379 | [yun-programmer](https://www.npmjs.com/package/yun-programmer) | Paid resources | Program Arduino Yun through Node.js |
+| 2380 | [zenterm-gateway](https://www.npmjs.com/package/zenterm-gateway) | Paid resources | Mobile terminal gateway — access your server from the ZenTerm app |
+| 2381 | [Zephyr](https://github.com/zephyrproject-rtos/zephyr) | Commercial RTOS | real-time operating system |
+| 2382 | [zeropi](https://www.npmjs.com/package/zeropi) | Paid resources | A node 5.0.0+ module for running a zeropi |
+| 2383 | [ZofZPCB](https://www.zofzpcb.com/) | Commercial electronics tools | electronics resource: Installable |
+| 2384 | [zolid-mcp](https://www.npmjs.com/package/zolid-mcp) | Paid resources | Your AI agent's 3D studio: free, local, no sign-up. An MCP server that builds real 3D models on |
+| 2385 | [zoomino](https://www.npmjs.com/package/zoomino) | Paid resources | macOS side of Zoomino, controls Zoom.us via Apple Script |

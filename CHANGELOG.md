@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.0.1 (2026-12-25)
+
+- Removed 16 entries for game cheats, paywall or ad bypassing and attack tools.
+- Search page loads categories progressively.
+
 ## 6.0.0 (2026-12-25)
 
 - 91169 entries imported automatically from GitHub search, npm and crates.io (not reviewed by hand).

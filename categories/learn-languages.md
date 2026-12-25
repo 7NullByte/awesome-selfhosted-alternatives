@@ -2618,209 +2618,208 @@
 | 2614 | [v-dict](https://www.npmjs.com/package/v-dict) | Paid resources | Vue3 & React Dict Manager |
 | 2615 | [vazhaju-web-extensions](https://www.npmjs.com/package/vazhaju-web-extensions) | Paid resources | 1. Clone the repo bash git clone ... |
 | 2616 | [vector-python-sdk](https://github.com/anki/vector-python-sdk) | Paid resources | Anki Vector Python SDK |
-| 2617 | [veldora](https://crates.io/crates/veldora) | Paid resources | A command-line program to bruteforce zips, pdfs and some popular hashes. |
-| 2618 | [velipsam](https://www.npmjs.com/package/velipsam) | Paid resources | TypeScript Core Library |
-| 2619 | [Veloren](https://veloren.net/) | Paid language apps | language learning resource: Open Source Games (with a lot of text and translations) |
-| 2620 | [verbix.com/languages/danish.html](https://www.verbix.com/languages/danish.html) | Paid language apps | Danish verb conjugation |
-| 2621 | [verbix.com/languages/portuguese.html](https://www.verbix.com/languages/portuguese.html) | Paid language apps | Portuguese verb conjugation |
-| 2622 | [verbix.com/languages/swedish.html](https://www.verbix.com/languages/swedish.html) | Paid language apps | Swedish verb conjugation |
-| 2623 | [vernacular](https://www.npmjs.com/package/vernacular) | Paid resources | Industry-specific vocabulary customization for JS/TS apps — i18n, but for industry verticals. |
-| 2624 | [vibe-learning](https://www.npmjs.com/package/vibe-learning) | Paid resources | Learn while vibe coding - Spaced repetition learning for AI coding agents |
-| 2625 | [vibe-learning-mcp](https://www.npmjs.com/package/vibe-learning-mcp) | Paid resources | Learning MCP server for AI coding agents - Learn while vibe coding |
-| 2626 | [vibe-learning-opencode](https://www.npmjs.com/package/vibe-learning-opencode) | Paid resources | VibeLearning plugin for OpenCode - spaced repetition learning while coding |
-| 2627 | [vibelearn](https://www.npmjs.com/package/vibelearn) | Paid resources | Developer learning tool — analyze coding sessions, extract concepts, generate quiz questions |
-| 2628 | [VLog](https://github.com/showlab/VLog) | Paid resources | CVPR 2025 Video Narration as Vocabulary & Video as Long Document |
-| 2629 | [voc-api](https://github.com/th0rgall/voc-api) | Paid resources | Unofficial API for vocabulary.com. Manage lists and get definitions. |
-| 2630 | [voc-cli](https://www.npmjs.com/package/voc-cli) | Paid resources | download and play English vocabularies' audio via command line |
-| 2631 | [voca-engine](https://www.npmjs.com/package/voca-engine) | Paid resources | A vocabulary enhancement assistant that helps users collect, manage, and reuse vocabulary |
-| 2632 | [vocab](https://crates.io/crates/vocab) | Paid resources | A command line tool for learning vocabulary in a new language |
-| 2633 | [vocab-fetcher](https://www.npmjs.com/package/vocab-fetcher) | Paid resources | Fetch Vocabulary |
-| 2634 | [vocabcli](https://www.npmjs.com/package/vocabcli) | Paid resources | Simple CLI app for learning anything |
-| 2635 | [vocabhub](https://github.com/maheshj01/vocabhub) | Paid resources | An app to help you build your vocabulary. This app contains 800+ curated GRE words |
-| 2636 | [VocabHunter](https://github.com/VocabHunter/VocabHunter) | Paid resources | VocabHunter helps learners of foreign languages find vital new vocabulary to study. |
-| 2637 | [vocabit-mcp](https://www.npmjs.com/package/vocabit-mcp) | Paid resources | MCP server for Vocabit — let an AI assistant build flashcard sets inside a real language-learning |
-| 2638 | [VocableTrainer-Android](https://github.com/0xpr03/VocableTrainer-Android) | Paid resources | Vocabulary Trainer for Android - not lang specific |
-| 2639 | [vocably-cli](https://www.npmjs.com/package/vocably-cli) | Paid resources | Vocabulary management CLI for Hindi speakers learning English |
-| 2640 | [vocabs](https://github.com/bchao1/vocabs) | Paid resources | 📚 A lightweight online dictionary integration to the command line. No browsers. No paperbacks. |
-| 2641 | [vocabsieve](https://github.com/FreeLanguageTools/vocabsieve) | Paid language apps | language learning resource: Anki (Flashcards) |
-| 2642 | [vocabul](https://www.npmjs.com/package/vocabul) | Paid resources | Improve your vocabulary from command-line! |
-| 2643 | [vocabulary-cli](https://www.npmjs.com/package/vocabulary-cli) | Paid resources | Command line tool for vocabulary |
-| 2644 | [vocabulary-js](https://www.npmjs.com/package/vocabulary-js) | Paid resources | Everybody and everything has a vocabulary. Users, actions, websites, ads, memes, etc. This tool can |
-| 2645 | [vocabulary-level-grader](https://www.npmjs.com/package/vocabulary-level-grader) | Paid resources | Analyzes the given text and determine what's the vocabulary level based on CEFR levels |
-| 2646 | [vocabulary-list-statistics](https://www.npmjs.com/package/vocabulary-list-statistics) | Paid resources | Gives some statistics about english language vocabulary. the base vocabulary list is gain using |
-| 2647 | [vocabulary-recommender](https://www.npmjs.com/package/vocabulary-recommender) | Paid resources | A generic linked data vocabulary recommender library that provides recommendation functions for |
-| 2648 | [vocabulary-to-anki](https://www.npmjs.com/package/vocabulary-to-anki) | Paid resources | Library that creates Anki cards for language learning |
-| 2649 | [vocage](https://github.com/proycon/vocage) | Paid language apps | language learning resource: Anki (Flashcards) |
-| 2650 | [vocascan-frontend](https://github.com/vocascan/vocascan-frontend) | Paid resources | A highly configurable vocabulary trainer |
-| 2651 | [vocascan-hub](https://github.com/Sfmkian/vocascan-hub) | Paid resources | Open Source Vocabulary Server Alternative 2026: Self-Hosted Language Learning API |
-| 2652 | [vocascan-pocket](https://github.com/dasha168/vocascan-pocket) | Paid resources | Open Source Vocabulary Learning Mobile App for Android and iOS 2026 |
-| 2653 | [vocol](https://github.com/vocol/vocol) | Paid resources | An integrated environment to support collaborative ontology / vocabulary development in distributed |
-| 2654 | [voracious](https://github.com/rsimmons/voracious) | Paid language apps | language learning resource: Video Players (or extensions) |
-| 2655 | [vsm-autocomplete](https://www.npmjs.com/package/vsm-autocomplete) | Paid resources | Vue-component for term+ID lookup based on a vsm-dictionary |
-| 2656 | [vsm-dictionary](https://www.npmjs.com/package/vsm-dictionary) | Paid resources | VSM-dictionary interface specification, and parent class, having shared code for subclass |
-| 2657 | [vsm-dictionary-bioportal](https://www.npmjs.com/package/vsm-dictionary-bioportal) | Paid resources | Implementation of a VSM-dictionary that interfaces with the BioPortal REST API |
-| 2658 | [vsm-dictionary-cacher](https://www.npmjs.com/package/vsm-dictionary-cacher) | Paid resources | Wrapper around a VSM-dictionary, that manages a cache of string-match results |
-| 2659 | [vsm-dictionary-combiner](https://www.npmjs.com/package/vsm-dictionary-combiner) | Paid resources | Implementation of a VSM-dictionary combiner package which merges results from different |
-| 2660 | [vsm-dictionary-complex-portal](https://www.npmjs.com/package/vsm-dictionary-complex-portal) | Paid resources | Implementation of a VSM-dictionary that uses the EBI search RESTful Web Services to interact with |
-| 2661 | [vsm-dictionary-ensembl](https://www.npmjs.com/package/vsm-dictionary-ensembl) | Paid resources | Implementation of a VSM-dictionary that uses the EBI search RESTful Web Services to interact with |
-| 2662 | [vsm-dictionary-ensembl-genomes](https://www.npmjs.com/package/vsm-dictionary-ensembl-genomes) | Paid resources | Implementation of a VSM-dictionary that uses the EBI search RESTful Web Services to interact with |
-| 2663 | [vsm-dictionary-local](https://www.npmjs.com/package/vsm-dictionary-local) | Paid resources | Local (in-memory), full implementation of a VSM-dictionary |
-| 2664 | [vsm-dictionary-neo](https://www.npmjs.com/package/vsm-dictionary-neo) | Paid resources | Implementation of a VSM-dictionary that uses the Noctua Entity Ontology's (NEO) Solr Web Service to |
-| 2665 | [vsm-dictionary-pubmed](https://www.npmjs.com/package/vsm-dictionary-pubmed) | Paid resources | Implementation of a VSM-dictionary that uses NCBI's E-utilities API to retrieve records from the |
-| 2666 | [vsm-dictionary-rnacentral](https://www.npmjs.com/package/vsm-dictionary-rnacentral) | Paid resources | Implementation of a VSM-dictionary that uses the EBI search RESTful Web Services to interact with |
-| 2667 | [vsm-dictionary-uniprot](https://www.npmjs.com/package/vsm-dictionary-uniprot) | Paid resources | Implementation of a VSM-dictionary that interfaces with the UniProt REST API |
-| 2668 | [vsm-pubdictionaries](https://www.npmjs.com/package/vsm-pubdictionaries) | Paid resources | Implementation of a VSM-dictionary that interfaces with the PubDictionaries REST API |
-| 2669 | [vue-search-trie](https://www.npmjs.com/package/vue-search-trie) | Paid resources | Advanced keyword-based search plugin |
-| 2670 | [vue-translator-component](https://www.npmjs.com/package/vue-translator-component) | Paid resources | Translation support for vue-js applications |
-| 2671 | [vyna-dcm-core](https://crates.io/crates/vyna-dcm-core) | Paid resources | VynaDCM core: tags, value representations, datasets, dictionary, UIDs |
-| 2672 | [w1913](https://www.npmjs.com/package/w1913) | Paid resources | Look words up in the 1913 Webster's offline or from the command line (npx w1913 saunter), with the |
-| 2673 | [wanglu-dictation-app](https://github.com/PipiTang233/wanglu-dictation-app) | Paid resources | 王陆语料库雅思听力单词听写练习工具（内置发音 + 乱序测试） IELTS listening vocabulary dictation practice with built-in TTS |
-| 2674 | [WantWords](https://github.com/thunlp/WantWords) | Paid language apps | language learning resource: Other Great Projects |
-| 2675 | [wasabi-jpn.com (Japanese grammar)](https://www.wasabi-jpn.com/japanese-grammar/japanese-word-order/) | Paid language apps | Japanese grammar |
-| 2676 | [watchandlearn](https://www.npmjs.com/package/watchandlearn) | Paid resources | Companion TUI for Claude Code: spaced-repetition micro-practice generated from the code Claude just |
-| 2677 | [wdym](https://crates.io/crates/wdym) | Paid resources | What Do You Mean: Look up definitions and translations online. Has a library and TUI interface |
-| 2678 | [weakhash](https://www.npmjs.com/package/weakhash) | Paid resources | Weak-referenced hashmap |
-| 2679 | [webdic](https://www.npmjs.com/package/webdic) | Paid resources | a web dictionary |
-| 2680 | [webdict](https://www.npmjs.com/package/webdict) | Paid resources | Fetch definition/meaning of words from dictionary.com and urbandictionary |
-| 2681 | [webdict-cli](https://www.npmjs.com/package/webdict-cli) | Paid resources | Search dictionary.com and urbandictionary from CLI |
-| 2682 | [webster](https://crates.io/crates/webster) | Paid resources | An offline version of webster's dictionary |
-| 2683 | [websters-english-dictionary](https://www.npmjs.com/package/websters-english-dictionary) | Paid resources | A Node module wrapper for the Webster's English Dictionary in JSON form |
-| 2684 | [weeb-index](https://github.com/eliuditau001ch/weeb-index) | Paid resources | Best Otaku Anime & Manga Directory 2026 |
-| 2685 | [wejsv2old-plugin-vocabulary](https://www.npmjs.com/package/wejsv2old-plugin-vocabulary) | Paid resources | We.js v2 Old - Vocabulary Plugin |
-| 2686 | [werd](https://www.npmjs.com/package/werd) | Paid resources | Words API for JavaScript |
-| 2687 | [weread-dsh](https://www.npmjs.com/package/weread-dsh) | Paid resources | 微信读书：笔记同步、Markdown 导出、笔记搜索、阅读洞察与笔记漫游（由 weread-vscode 0.1.2 VSIX 改造） |
-| 2688 | [wertyu-ext-data-dictionary](https://www.npmjs.com/package/wertyu-ext-data-dictionary) | Paid resources | Visualize and export the data dictionary extracted from the knowledge built by Wertyu. |
-| 2689 | [what-is-word-cli](https://www.npmjs.com/package/what-is-word-cli) | Paid resources | CLI game where your task is to unscramble words by given definition |
-| 2690 | [whatyoumean](https://crates.io/crates/whatyoumean) | Paid resources | A CLI dictionary |
-| 2691 | [which-dialect](https://www.npmjs.com/package/which-dialect) | Paid resources | Translate words between languages and dialects, meaning by meaning, starting with Vietnamese |
-| 2692 | [which-dialect-en](https://www.npmjs.com/package/which-dialect-en) | Paid resources | English dictionary data with regional usage (US, UK, Australia, India, …) plus parts of speech and |
-| 2693 | [which-dialect-es](https://www.npmjs.com/package/which-dialect-es) | Paid resources | Spanish dictionary data with country and regional usage (Spain, Mexico, Argentina, the Caribbean, |
-| 2694 | [which-dialect-vi](https://www.npmjs.com/package/which-dialect-vi) | Paid resources | Vietnamese dictionary data with Northern, Central and Southern dialect regions, from Wiktionary via |
-| 2695 | [whileaway-mcp](https://www.npmjs.com/package/whileaway-mcp) | Paid resources | MCP server that turns any agent into a whileaway producer — push cards to your idle-moment feed in |
-| 2696 | [Whisper](https://github.com/openai/whisper) | Paid language apps | language learning resource: Speech To Text |
-| 2697 | [whisper.cpp](https://github.com/ggerganov/whisper.cpp) | Paid language apps | language learning resource: Speech To Text |
-| 2698 | [whitakerlib](https://www.npmjs.com/package/whitakerlib) | Paid resources | Whitaker's WORDS as an offline Latin dictionary and morphological analyzer. A whole book in a |
-| 2699 | [whitakers-words](https://www.npmjs.com/package/whitakers-words) | Paid resources | !License( !NPM Package( !NPM Downloads |
-| 2700 | [wid](https://www.npmjs.com/package/wid) | Paid resources | Generate random word concatenations to match a specific length. Sub 1ms creation time. |
-| 2701 | [Widelands](https://github.com/widelands/widelands) | Paid language apps | language learning resource: Open Source Games (with a lot of text and translations) |
-| 2702 | [wikdict-gen](https://github.com/karlb/wikdict-gen) | Paid language apps | language learning resource: Dictionaries |
-| 2703 | [Wikibooks Languages](https://en.wikibooks.org/wiki/Subject:Languages) | Textbooks | free language books |
-| 2704 | [wikiglot](https://www.npmjs.com/package/wikiglot) | Paid resources | Simple, fast translation library using English Wiktionary with support for 15 languages including |
-| 2705 | [wikipedia-color-names](https://www.npmjs.com/package/wikipedia-color-names) | Paid resources | somewhat up to date list of wikipedia color names |
-| 2706 | [wiktextract](https://github.com/tatuylonen/wiktextract) | Paid language apps | language learning resource: Dictionary Data |
-| 2707 | [Wiktionary](https://www.wiktionary.org) | Paid dictionaries | free dictionary |
-| 2708 | [Wiktionary-Dictionaries](https://github.com/Vuizur/Wiktionary-Dictionaries) | Paid language apps | language learning resource: Dictionaries |
-| 2709 | [wiktionary-mcp](https://www.npmjs.com/package/wiktionary-mcp) | Paid resources | Look up word definitions and etymology from Wiktionary. No key required. |
-| 2710 | [wiktionary-schema](https://www.npmjs.com/package/wiktionary-schema) | Paid resources | TypeScript structures to describe the Wiktionary schema, with ArkTS compatibility. |
-| 2711 | [wiktionary-scraper](https://www.npmjs.com/package/wiktionary-scraper) | Paid resources | A lightweight scraper to fetch information about words in various languages from Wiktionary. |
-| 2712 | [wiktionary-sound](https://www.npmjs.com/package/wiktionary-sound) | Paid resources | Retrieve pronunciation audio files from Wiktionary |
-| 2713 | [wiktionary-to-yomitan](https://github.com/yomidevs/wiktionary-to-yomitan) | Paid resources | Yomitan-compatible dictionaries from wikitionary data |
-| 2714 | [wiktionary_crawler](https://crates.io/crates/wiktionary_crawler) | Paid resources | Crawl Wiktionary Courteously yet Correctly and Persistently |
-| 2715 | [wn](https://crates.io/crates/wn) | Paid resources | A library to work with WordNet data. |
-| 2716 | [wn-serverless-dict](https://www.npmjs.com/package/wn-serverless-dict) | Paid resources | Serverless-optimized dictionary generation and runtime utilities for WordNet |
-| 2717 | [woordenboek](https://www.npmjs.com/package/woordenboek) | Paid resources | Alfred workflow dutch dictionary |
-| 2718 | [word-atlas](https://github.com/designfuchen/word-atlas) | Paid resources | 词光 · Word Atlas — Illustrated IELTS vocabulary with 7,298 words, UK/US audio and FSRS review. |
-| 2719 | [word-cookie](https://www.npmjs.com/package/word-cookie) | Paid resources | This software generates all valid words of different lengths for given set of letters |
-| 2720 | [word-def](https://www.npmjs.com/package/word-def) | Paid resources | CLI tool to find definitions of any English word |
-| 2721 | [word-definition](https://www.npmjs.com/package/word-definition) | Paid resources | Grabs the definition of a word from the wiktionary - supported languages: english, french and german |
-| 2722 | [word-dict](https://www.npmjs.com/package/word-dict) | Paid resources | A command-line tool for getting word definitions from a dictionary API |
-| 2723 | [word-dictionary](https://crates.io/crates/word-dictionary) | Paid resources | This crate provides a data structure for word mapping. It can be used for language translation. |
-| 2724 | [word-discoverer](https://github.com/mechatroner/word-discoverer) | Paid language apps | language learning resource: Chrome Extensions |
-| 2725 | [word-encoder-nlp](https://www.npmjs.com/package/word-encoder-nlp) | Paid resources | Encodes every word into integer. |
-| 2726 | [word-exists](https://www.npmjs.com/package/word-exists) | Paid resources | Check if a word exists or not in English |
-| 2727 | [word-finder](https://www.npmjs.com/package/word-finder) | Paid resources | find words in English dictionary with autosuggestion! |
-| 2728 | [word-hunt](https://www.npmjs.com/package/word-hunt) | Paid resources | helps you look up a word from command line |
-| 2729 | [word-hunter](https://github.com/word-hunter/word-hunter) | Paid resources | lookup and highlight english words on any web page |
-| 2730 | [word-lib](https://www.npmjs.com/package/word-lib) | Paid resources | Check if a word exists in English, or retrieve a random word. |
-| 2731 | [word-list](https://www.npmjs.com/package/word-list) | Paid resources | List of English words |
-| 2732 | [word-list-fa](https://www.npmjs.com/package/word-list-fa) | Paid resources | List of Persian words |
-| 2733 | [word-list-fr](https://www.npmjs.com/package/word-list-fr) | Paid resources | List of french words |
-| 2734 | [word-list-json](https://www.npmjs.com/package/word-list-json) | Paid resources | List of English words |
-| 2735 | [word-lookup](https://www.npmjs.com/package/word-lookup) | Paid resources | Look up dictionary words straight in the terminal |
-| 2736 | [word-meaning-plugin](https://www.npmjs.com/package/word-meaning-plugin) | Paid resources | Click or select any word to get its English/Hindi meaning, synonyms, antonyms and TTS — powered by |
-| 2737 | [word-of-the-day](https://www.npmjs.com/package/word-of-the-day) | Paid resources | Show a word of the day from a local database |
-| 2738 | [word-pictionary-list](https://www.npmjs.com/package/word-pictionary-list) | Paid resources | List of English words that can be used in word game like pictionary. |
-| 2739 | [word-quiz-generator](https://www.npmjs.com/package/word-quiz-generator) | Paid resources | Easy-to-use Word Quiz Generator |
-| 2740 | [word-snatchers-cli](https://www.npmjs.com/package/word-snatchers-cli) | Paid resources | A console game which target is unscramble the letters to spell out a word fitting the given |
-| 2741 | [word-snatchers-cli-is-he-living-or-is-he-dead-by-twain-words-plugin](https://www.npmjs.com/package/word-snatchers-cli-is-he-living-or-is-he-dead-by-twain-words-plugin) | Paid resources | Words from 'Is he living or is he dead' by M. Twain - word-snatchers-cli plugin |
-| 2742 | [word-snatchers-cli-sports-vocabulary-plugin](https://www.npmjs.com/package/word-snatchers-cli-sports-vocabulary-plugin) | Paid resources | Sports vocabulary plugin for word-snatchers-cli |
-| 2743 | [word-stream](https://www.npmjs.com/package/word-stream) | Paid resources | Returns a stream of English words |
-| 2744 | [word-transformer](https://www.npmjs.com/package/word-transformer) | Paid resources | Solution to word transformation problem. Given a dictionary of words, transform one word to another |
-| 2745 | [word-unscrambler](https://www.npmjs.com/package/word-unscrambler) | Paid resources | This package helps to unscramble any word as long as the word exists in the dictionary |
-| 2746 | [word-vault](https://www.npmjs.com/package/word-vault) | Paid resources | A lightweight JavaScript package for English word definitions and collections. |
-| 2747 | [word-vault-audio](https://www.npmjs.com/package/word-vault-audio) | Paid resources | A lightweight JavaScript package for English word pronunciations. |
-| 2748 | [word_replace](https://crates.io/crates/word_replace) | Paid resources | word replacement tool for a text file with toml-based dictionary |
-| 2749 | [worday](https://www.npmjs.com/package/worday) | Paid resources | Daily dose of awesome words from command line. |
-| 2750 | [wordbreaker](https://crates.io/crates/wordbreaker) | Paid resources | A Unicode-aware no_std crate (requires alloc) that rapidly finds all sequences of dictionary words |
-| 2751 | [worddive.com/grammar/sv/svensk-grammatik](https://www.worddive.com/grammar/sv/svensk-grammatik/) | Paid language apps | Swedish grammar |
-| 2752 | [WordDumb](https://github.com/xxyzz/WordDumb) | Paid language apps | language learning resource: Reader Programs or extensions |
-| 2753 | [wordfreq](https://github.com/rspeer/wordfreq) | Paid language apps | language learning resource: Frequency Lists |
-| 2754 | [WordHunter](https://github.com/Ironship/WordHunter) | Paid resources | Easy spaced repetition learning tool with books and texts. |
-| 2755 | [wordie](https://www.npmjs.com/package/wordie) | Paid resources | CLI dictionary and thesaurus using Datamuse |
-| 2756 | [wordler](https://crates.io/crates/wordler) | Paid resources | Library and cli for Wordle |
-| 2757 | [wordlist-with-phrases](https://www.npmjs.com/package/wordlist-with-phrases) | Paid resources | list of 182,447 words and phrases from OpenThesaurus |
-| 2758 | [wordloom](https://www.npmjs.com/package/wordloom) | Paid resources | Find short, pronounceable names for brands, products, and projects. |
-| 2759 | [wordnet](https://www.npmjs.com/package/wordnet) | Paid resources | English-English dictionary with 140k+ words from WordNet. |
-| 2760 | [wordnet-as-a-service](https://github.com/jacopofar/wordnet-as-a-service) | Paid language apps | language learning resource: Dictionary Data |
-| 2761 | [wordnet-hi](https://www.npmjs.com/package/wordnet-hi) | Paid resources | Hindi-Hindi dictionary with 80k+ words from WordNet. |
-| 2762 | [wordnet-lmf](https://crates.io/crates/wordnet-lmf) | Paid resources | A WordNet LMF (Lexical Markup Framework) file parser. |
-| 2763 | [wordnet-sqlite](https://www.npmjs.com/package/wordnet-sqlite) | Paid resources | A node package exposing an SQLite database of the Princeton University WordNet database |
-| 2764 | [wordnetdictionary](https://www.npmjs.com/package/wordnetdictionary) | Paid resources | In memory WordNet dictionary. |
-| 2765 | [wordnetdictionary.nogloss](https://www.npmjs.com/package/wordnetdictionary.nogloss) | Paid resources | In memory WordNet dictionary (without gloss). |
-| 2766 | [wordorb](https://www.npmjs.com/package/wordorb) | Paid resources | Official SDK for the Word Orb vocabulary intelligence API |
-| 2767 | [wordpolis](https://www.npmjs.com/package/wordpolis) | Paid resources | Wordlist generator using social engineering |
-| 2768 | [wordpow](https://www.npmjs.com/package/wordpow) | Paid resources | Learn English vocabulary with AI-powered flashcards. CLI for WordPow — add words, review with |
-| 2769 | [WordQuery](https://github.com/finalion/WordQuery) | Paid resources | word fast-querying addon for anki |
-| 2770 | [wordreference](https://www.npmjs.com/package/wordreference) | Paid resources | A Node solution for retrieving wordreference translations |
-| 2771 | [wordrush](https://github.com/yuankui/wordrush) | Paid resources | 单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers |
-| 2772 | [words-en](https://www.npmjs.com/package/words-en) | Paid resources | List of English words |
-| 2773 | [words-hk-parse](https://www.npmjs.com/package/words-hk-parse) | Paid resources | Standalone TypeScript library for downloading and parsing Words.hk Cantonese dictionary data |
-| 2774 | [words2deck](https://www.npmjs.com/package/words2deck) | Paid resources | Adds words to Anki from the terminal, with translations, examples, and pronunciation |
-| 2775 | [wordset-dictionary](https://www.npmjs.com/package/wordset-dictionary) | Paid resources | A comprehensive open source English dictionary |
-| 2776 | [wordshk_tools](https://crates.io/crates/wordshk_tools) | Paid resources | A combination of parsers and other tools for words.hk (粵典) |
-| 2777 | [wordslash-mcp](https://www.npmjs.com/package/wordslash-mcp) | Paid resources | MCP Server for WordSlash vocabulary data management |
-| 2778 | [wordstream](https://www.npmjs.com/package/wordstream) | Paid resources | Streams words from a stream, and provides utility streams for filtering through them. |
-| 2779 | [wordswasm](https://www.npmjs.com/package/wordswasm) | Paid resources | Latin morphological analysis for browsers, Workers, bundlers, and Node.js |
-| 2780 | [wordsworth](https://www.npmjs.com/package/wordsworth) | Paid resources | Spell-checker / spelling correcter module. |
-| 2781 | [wordtap.cn](https://github.com/hawkhai/wordtap.cn) | Paid resources | WordTap｜英语点读为学习而生。点词查义、音标与发音、句子听读、词汇积累和文章跟打。无需注册，学习记录保存在浏览器。Open-source English learning with |
-| 2782 | [wordwise.koplugin](https://github.com/asxelot/wordwise.koplugin) | Paid resources | Word Wise for KOReader — short definitions above difficult words, drawn as a per-page overlay on |
-| 2783 | [wordwright](https://www.npmjs.com/package/wordwright) | Paid resources | A terminal typing trainer that also teaches grammar, vocabulary and intent. |
-| 2784 | [workpill-chat](https://www.npmjs.com/package/workpill-chat) | Paid resources | 打工药丸英语陪练，安装到 Dot 云电脑或桌面 Codex 并初始化学习档案 |
-| 2785 | [world-speace](https://www.npmjs.com/package/world-speace) | Paid resources | Windows offline vocabulary study app with FSRS-6 spaced review |
-| 2786 | [wotaku](https://github.com/wotakumoe/wotaku) | Paid resources | An otaku index for everything! ⭐ Star the project if you like it! |
-| 2787 | [wotd](https://www.npmjs.com/package/wotd) | Paid resources | get the word of the day from the Merriam-Webster website |
-| 2788 | [wow-lexicon](https://www.npmjs.com/package/wow-lexicon) | Paid resources | World of Warcraft languages translator |
-| 2789 | [wurda-lexicon](https://crates.io/crates/wurda-lexicon) | Paid resources | Lexicon pack format and pure Rust reader for Wurda |
-| 2790 | [wurda-lexicon-builder](https://crates.io/crates/wurda-lexicon-builder) | Paid resources | Lexicon pack builder, importer, and exporter for Wurda |
-| 2791 | [wvocabulary](https://www.npmjs.com/package/wvocabulary) | Paid resources | Vocabulary of phrases, primarily for CLI. |
-| 2792 | [xanima](https://www.npmjs.com/package/xanima) | Paid resources | Xanima: a portable agent continuity layer. An MCP server that remembers across sessions, tracks |
-| 2793 | [xanima-openclaw](https://www.npmjs.com/package/xanima-openclaw) | Paid resources | Xanima for OpenClaw (formerly openwave): autonomic long-term memory and agent continuity. Injects |
-| 2794 | [xdict](https://www.npmjs.com/package/xdict) | Paid resources | A concise and convenient CLI dictionary |
-| 2795 | [xiaolv-vocab-convert](https://www.npmjs.com/package/xiaolv-vocab-convert) | Paid resources | 小驴刷词（Xiaolv Vocab）的 AI Agent 词书转换 CLI。将两列 Excel 或 AI 从 PDF、Word 整理的单词、短语和整句转成 TXT，导入 App 按 21 |
-| 2796 | [xydata-dictionary](https://www.npmjs.com/package/xydata-dictionary) | Paid resources | dictionary component front |
-| 2797 | [yandex-dictionary](https://www.npmjs.com/package/yandex-dictionary) | Paid resources | Node.js library for Yandex.Dictionary API. |
-| 2798 | [yanki](https://www.npmjs.com/package/yanki) | Paid resources | CLI tool and TypeScript library to turn Markdown into Anki flashcards. |
-| 2799 | [yanki-connect](https://www.npmjs.com/package/yanki-connect) | Paid resources | Fully-typed AnkiConnect API client. |
-| 2800 | [yanki-mcp-server](https://www.npmjs.com/package/yanki-mcp-server) | Paid resources | A Model Context Protocol server for interacting with Anki flashcards |
-| 2801 | [yanki-obsidian](https://github.com/kitschpatrol/yanki-obsidian) | Paid resources | Obsidian plugin to sync flashcards from a folder in your vault to Anki. Pure Markdown syntax. No |
-| 2802 | [yawm](https://www.npmjs.com/package/yawm) | Paid resources | Yet Another Wordnik Module. |
-| 2803 | [ydd](https://www.npmjs.com/package/ydd) | Paid resources | Explain English word in Chinese. 查询英文单词的中文释义。 |
-| 2804 | [yingyuqiao-assets](https://www.npmjs.com/package/yingyuqiao-assets) | Paid resources | CDN assets for yingyuqiao — English learning app content (word database, audio, CEFR word lists) |
-| 2805 | [yomichan-dict-reader](https://www.npmjs.com/package/yomichan-dict-reader) | Paid resources | Reads Japanese dictionaries in a .zip format compatible with Yomichan. |
-| 2806 | [YomiNinja](https://github.com/matt-m-o/YomiNinja) | Paid resources | Open-source OCR and dictionary tool. |
-| 2807 | [Yomitan](https://github.com/yomidevs/yomitan) | Paid popup dictionaries | popup dictionary for reading |
-| 2808 | [yomitan-mcp-server](https://www.npmjs.com/package/yomitan-mcp-server) | Paid resources | MCP server for Yomitan dictionary lookup |
-| 2809 | [yomitan-tools](https://www.npmjs.com/package/yomitan-tools) | Paid resources | Universal Node.js toolkit for AI agents to search, read, edit, add, delete, validate and render |
-| 2810 | [youdao-dict](https://www.npmjs.com/package/youdao-dict) | Paid resources | Youdao dictionary command-line tool |
-| 2811 | [youdict](https://www.npmjs.com/package/youdict) | Paid resources | Youdao dictionary in terminal |
-| 2812 | [YouGlish](https://youglish.com) | Pronunciation courses | hear words used in videos |
-| 2813 | [youtube-caption-timestamp](https://www.npmjs.com/package/youtube-caption-timestamp) | Paid resources | Parse WebVTT/SRT caption files and build deep-linkable YouTube URLs anchored at specific timestamps |
-| 2814 | [Yulia-Lingo](https://github.com/Sunagatov/Yulia-Lingo) | Paid resources | Learn English in Telegram. Practise irregular verbs, translate words, and build a personal |
-| 2815 | [zam-core](https://www.npmjs.com/package/zam-core) | Paid resources | The Symbiotic Learning Kernel: Elevating Human Intelligence through AI Collaboration. |
-| 2816 | [zazu-firefox-bookmarks](https://www.npmjs.com/package/zazu-firefox-bookmarks) | Paid resources | Firefox bookmark searcher for Zazu. |
-| 2817 | [zazu-translation](https://www.npmjs.com/package/zazu-translation) | Paid resources | Translate and optionally add to anki |
-| 2818 | [zhaozheng-harness](https://www.npmjs.com/package/zhaozheng-harness) | Paid resources | 学习型 Claude Code Harness — 交互式CLI + Hook上下文注入 + 遗忘曲线复习 |
-| 2819 | [zhongwen-engine](https://www.npmjs.com/package/zhongwen-engine) | Paid resources | Database-agnostic learning engine for Chinese: FSRS spaced repetition, mastery tracking and a |
-| 2820 | [zkanji](https://github.com/z1dev/zkanji) | Paid resources | Japanese language study suite and dictionary |
-| 2821 | [zstd-codec](https://crates.io/crates/zstd-codec) | Paid resources | Dependency-free, safe Rust Zstandard encoder and decoder with deterministic output and dictionary |
-| 2822 | [zstd-wasm-decoder](https://www.npmjs.com/package/zstd-wasm-decoder) | Paid resources | Tiny & performant decoder-only implementation of Zstandard |
+| 2617 | [velipsam](https://www.npmjs.com/package/velipsam) | Paid resources | TypeScript Core Library |
+| 2618 | [Veloren](https://veloren.net/) | Paid language apps | language learning resource: Open Source Games (with a lot of text and translations) |
+| 2619 | [verbix.com/languages/danish.html](https://www.verbix.com/languages/danish.html) | Paid language apps | Danish verb conjugation |
+| 2620 | [verbix.com/languages/portuguese.html](https://www.verbix.com/languages/portuguese.html) | Paid language apps | Portuguese verb conjugation |
+| 2621 | [verbix.com/languages/swedish.html](https://www.verbix.com/languages/swedish.html) | Paid language apps | Swedish verb conjugation |
+| 2622 | [vernacular](https://www.npmjs.com/package/vernacular) | Paid resources | Industry-specific vocabulary customization for JS/TS apps — i18n, but for industry verticals. |
+| 2623 | [vibe-learning](https://www.npmjs.com/package/vibe-learning) | Paid resources | Learn while vibe coding - Spaced repetition learning for AI coding agents |
+| 2624 | [vibe-learning-mcp](https://www.npmjs.com/package/vibe-learning-mcp) | Paid resources | Learning MCP server for AI coding agents - Learn while vibe coding |
+| 2625 | [vibe-learning-opencode](https://www.npmjs.com/package/vibe-learning-opencode) | Paid resources | VibeLearning plugin for OpenCode - spaced repetition learning while coding |
+| 2626 | [vibelearn](https://www.npmjs.com/package/vibelearn) | Paid resources | Developer learning tool — analyze coding sessions, extract concepts, generate quiz questions |
+| 2627 | [VLog](https://github.com/showlab/VLog) | Paid resources | CVPR 2025 Video Narration as Vocabulary & Video as Long Document |
+| 2628 | [voc-api](https://github.com/th0rgall/voc-api) | Paid resources | Unofficial API for vocabulary.com. Manage lists and get definitions. |
+| 2629 | [voc-cli](https://www.npmjs.com/package/voc-cli) | Paid resources | download and play English vocabularies' audio via command line |
+| 2630 | [voca-engine](https://www.npmjs.com/package/voca-engine) | Paid resources | A vocabulary enhancement assistant that helps users collect, manage, and reuse vocabulary |
+| 2631 | [vocab](https://crates.io/crates/vocab) | Paid resources | A command line tool for learning vocabulary in a new language |
+| 2632 | [vocab-fetcher](https://www.npmjs.com/package/vocab-fetcher) | Paid resources | Fetch Vocabulary |
+| 2633 | [vocabcli](https://www.npmjs.com/package/vocabcli) | Paid resources | Simple CLI app for learning anything |
+| 2634 | [vocabhub](https://github.com/maheshj01/vocabhub) | Paid resources | An app to help you build your vocabulary. This app contains 800+ curated GRE words |
+| 2635 | [VocabHunter](https://github.com/VocabHunter/VocabHunter) | Paid resources | VocabHunter helps learners of foreign languages find vital new vocabulary to study. |
+| 2636 | [vocabit-mcp](https://www.npmjs.com/package/vocabit-mcp) | Paid resources | MCP server for Vocabit — let an AI assistant build flashcard sets inside a real language-learning |
+| 2637 | [VocableTrainer-Android](https://github.com/0xpr03/VocableTrainer-Android) | Paid resources | Vocabulary Trainer for Android - not lang specific |
+| 2638 | [vocably-cli](https://www.npmjs.com/package/vocably-cli) | Paid resources | Vocabulary management CLI for Hindi speakers learning English |
+| 2639 | [vocabs](https://github.com/bchao1/vocabs) | Paid resources | 📚 A lightweight online dictionary integration to the command line. No browsers. No paperbacks. |
+| 2640 | [vocabsieve](https://github.com/FreeLanguageTools/vocabsieve) | Paid language apps | language learning resource: Anki (Flashcards) |
+| 2641 | [vocabul](https://www.npmjs.com/package/vocabul) | Paid resources | Improve your vocabulary from command-line! |
+| 2642 | [vocabulary-cli](https://www.npmjs.com/package/vocabulary-cli) | Paid resources | Command line tool for vocabulary |
+| 2643 | [vocabulary-js](https://www.npmjs.com/package/vocabulary-js) | Paid resources | Everybody and everything has a vocabulary. Users, actions, websites, ads, memes, etc. This tool can |
+| 2644 | [vocabulary-level-grader](https://www.npmjs.com/package/vocabulary-level-grader) | Paid resources | Analyzes the given text and determine what's the vocabulary level based on CEFR levels |
+| 2645 | [vocabulary-list-statistics](https://www.npmjs.com/package/vocabulary-list-statistics) | Paid resources | Gives some statistics about english language vocabulary. the base vocabulary list is gain using |
+| 2646 | [vocabulary-recommender](https://www.npmjs.com/package/vocabulary-recommender) | Paid resources | A generic linked data vocabulary recommender library that provides recommendation functions for |
+| 2647 | [vocabulary-to-anki](https://www.npmjs.com/package/vocabulary-to-anki) | Paid resources | Library that creates Anki cards for language learning |
+| 2648 | [vocage](https://github.com/proycon/vocage) | Paid language apps | language learning resource: Anki (Flashcards) |
+| 2649 | [vocascan-frontend](https://github.com/vocascan/vocascan-frontend) | Paid resources | A highly configurable vocabulary trainer |
+| 2650 | [vocascan-hub](https://github.com/Sfmkian/vocascan-hub) | Paid resources | Open Source Vocabulary Server Alternative 2026: Self-Hosted Language Learning API |
+| 2651 | [vocascan-pocket](https://github.com/dasha168/vocascan-pocket) | Paid resources | Open Source Vocabulary Learning Mobile App for Android and iOS 2026 |
+| 2652 | [vocol](https://github.com/vocol/vocol) | Paid resources | An integrated environment to support collaborative ontology / vocabulary development in distributed |
+| 2653 | [voracious](https://github.com/rsimmons/voracious) | Paid language apps | language learning resource: Video Players (or extensions) |
+| 2654 | [vsm-autocomplete](https://www.npmjs.com/package/vsm-autocomplete) | Paid resources | Vue-component for term+ID lookup based on a vsm-dictionary |
+| 2655 | [vsm-dictionary](https://www.npmjs.com/package/vsm-dictionary) | Paid resources | VSM-dictionary interface specification, and parent class, having shared code for subclass |
+| 2656 | [vsm-dictionary-bioportal](https://www.npmjs.com/package/vsm-dictionary-bioportal) | Paid resources | Implementation of a VSM-dictionary that interfaces with the BioPortal REST API |
+| 2657 | [vsm-dictionary-cacher](https://www.npmjs.com/package/vsm-dictionary-cacher) | Paid resources | Wrapper around a VSM-dictionary, that manages a cache of string-match results |
+| 2658 | [vsm-dictionary-combiner](https://www.npmjs.com/package/vsm-dictionary-combiner) | Paid resources | Implementation of a VSM-dictionary combiner package which merges results from different |
+| 2659 | [vsm-dictionary-complex-portal](https://www.npmjs.com/package/vsm-dictionary-complex-portal) | Paid resources | Implementation of a VSM-dictionary that uses the EBI search RESTful Web Services to interact with |
+| 2660 | [vsm-dictionary-ensembl](https://www.npmjs.com/package/vsm-dictionary-ensembl) | Paid resources | Implementation of a VSM-dictionary that uses the EBI search RESTful Web Services to interact with |
+| 2661 | [vsm-dictionary-ensembl-genomes](https://www.npmjs.com/package/vsm-dictionary-ensembl-genomes) | Paid resources | Implementation of a VSM-dictionary that uses the EBI search RESTful Web Services to interact with |
+| 2662 | [vsm-dictionary-local](https://www.npmjs.com/package/vsm-dictionary-local) | Paid resources | Local (in-memory), full implementation of a VSM-dictionary |
+| 2663 | [vsm-dictionary-neo](https://www.npmjs.com/package/vsm-dictionary-neo) | Paid resources | Implementation of a VSM-dictionary that uses the Noctua Entity Ontology's (NEO) Solr Web Service to |
+| 2664 | [vsm-dictionary-pubmed](https://www.npmjs.com/package/vsm-dictionary-pubmed) | Paid resources | Implementation of a VSM-dictionary that uses NCBI's E-utilities API to retrieve records from the |
+| 2665 | [vsm-dictionary-rnacentral](https://www.npmjs.com/package/vsm-dictionary-rnacentral) | Paid resources | Implementation of a VSM-dictionary that uses the EBI search RESTful Web Services to interact with |
+| 2666 | [vsm-dictionary-uniprot](https://www.npmjs.com/package/vsm-dictionary-uniprot) | Paid resources | Implementation of a VSM-dictionary that interfaces with the UniProt REST API |
+| 2667 | [vsm-pubdictionaries](https://www.npmjs.com/package/vsm-pubdictionaries) | Paid resources | Implementation of a VSM-dictionary that interfaces with the PubDictionaries REST API |
+| 2668 | [vue-search-trie](https://www.npmjs.com/package/vue-search-trie) | Paid resources | Advanced keyword-based search plugin |
+| 2669 | [vue-translator-component](https://www.npmjs.com/package/vue-translator-component) | Paid resources | Translation support for vue-js applications |
+| 2670 | [vyna-dcm-core](https://crates.io/crates/vyna-dcm-core) | Paid resources | VynaDCM core: tags, value representations, datasets, dictionary, UIDs |
+| 2671 | [w1913](https://www.npmjs.com/package/w1913) | Paid resources | Look words up in the 1913 Webster's offline or from the command line (npx w1913 saunter), with the |
+| 2672 | [wanglu-dictation-app](https://github.com/PipiTang233/wanglu-dictation-app) | Paid resources | 王陆语料库雅思听力单词听写练习工具（内置发音 + 乱序测试） IELTS listening vocabulary dictation practice with built-in TTS |
+| 2673 | [WantWords](https://github.com/thunlp/WantWords) | Paid language apps | language learning resource: Other Great Projects |
+| 2674 | [wasabi-jpn.com (Japanese grammar)](https://www.wasabi-jpn.com/japanese-grammar/japanese-word-order/) | Paid language apps | Japanese grammar |
+| 2675 | [watchandlearn](https://www.npmjs.com/package/watchandlearn) | Paid resources | Companion TUI for Claude Code: spaced-repetition micro-practice generated from the code Claude just |
+| 2676 | [wdym](https://crates.io/crates/wdym) | Paid resources | What Do You Mean: Look up definitions and translations online. Has a library and TUI interface |
+| 2677 | [weakhash](https://www.npmjs.com/package/weakhash) | Paid resources | Weak-referenced hashmap |
+| 2678 | [webdic](https://www.npmjs.com/package/webdic) | Paid resources | a web dictionary |
+| 2679 | [webdict](https://www.npmjs.com/package/webdict) | Paid resources | Fetch definition/meaning of words from dictionary.com and urbandictionary |
+| 2680 | [webdict-cli](https://www.npmjs.com/package/webdict-cli) | Paid resources | Search dictionary.com and urbandictionary from CLI |
+| 2681 | [webster](https://crates.io/crates/webster) | Paid resources | An offline version of webster's dictionary |
+| 2682 | [websters-english-dictionary](https://www.npmjs.com/package/websters-english-dictionary) | Paid resources | A Node module wrapper for the Webster's English Dictionary in JSON form |
+| 2683 | [weeb-index](https://github.com/eliuditau001ch/weeb-index) | Paid resources | Best Otaku Anime & Manga Directory 2026 |
+| 2684 | [wejsv2old-plugin-vocabulary](https://www.npmjs.com/package/wejsv2old-plugin-vocabulary) | Paid resources | We.js v2 Old - Vocabulary Plugin |
+| 2685 | [werd](https://www.npmjs.com/package/werd) | Paid resources | Words API for JavaScript |
+| 2686 | [weread-dsh](https://www.npmjs.com/package/weread-dsh) | Paid resources | 微信读书：笔记同步、Markdown 导出、笔记搜索、阅读洞察与笔记漫游（由 weread-vscode 0.1.2 VSIX 改造） |
+| 2687 | [wertyu-ext-data-dictionary](https://www.npmjs.com/package/wertyu-ext-data-dictionary) | Paid resources | Visualize and export the data dictionary extracted from the knowledge built by Wertyu. |
+| 2688 | [what-is-word-cli](https://www.npmjs.com/package/what-is-word-cli) | Paid resources | CLI game where your task is to unscramble words by given definition |
+| 2689 | [whatyoumean](https://crates.io/crates/whatyoumean) | Paid resources | A CLI dictionary |
+| 2690 | [which-dialect](https://www.npmjs.com/package/which-dialect) | Paid resources | Translate words between languages and dialects, meaning by meaning, starting with Vietnamese |
+| 2691 | [which-dialect-en](https://www.npmjs.com/package/which-dialect-en) | Paid resources | English dictionary data with regional usage (US, UK, Australia, India, …) plus parts of speech and |
+| 2692 | [which-dialect-es](https://www.npmjs.com/package/which-dialect-es) | Paid resources | Spanish dictionary data with country and regional usage (Spain, Mexico, Argentina, the Caribbean, |
+| 2693 | [which-dialect-vi](https://www.npmjs.com/package/which-dialect-vi) | Paid resources | Vietnamese dictionary data with Northern, Central and Southern dialect regions, from Wiktionary via |
+| 2694 | [whileaway-mcp](https://www.npmjs.com/package/whileaway-mcp) | Paid resources | MCP server that turns any agent into a whileaway producer — push cards to your idle-moment feed in |
+| 2695 | [Whisper](https://github.com/openai/whisper) | Paid language apps | language learning resource: Speech To Text |
+| 2696 | [whisper.cpp](https://github.com/ggerganov/whisper.cpp) | Paid language apps | language learning resource: Speech To Text |
+| 2697 | [whitakerlib](https://www.npmjs.com/package/whitakerlib) | Paid resources | Whitaker's WORDS as an offline Latin dictionary and morphological analyzer. A whole book in a |
+| 2698 | [whitakers-words](https://www.npmjs.com/package/whitakers-words) | Paid resources | !License( !NPM Package( !NPM Downloads |
+| 2699 | [wid](https://www.npmjs.com/package/wid) | Paid resources | Generate random word concatenations to match a specific length. Sub 1ms creation time. |
+| 2700 | [Widelands](https://github.com/widelands/widelands) | Paid language apps | language learning resource: Open Source Games (with a lot of text and translations) |
+| 2701 | [wikdict-gen](https://github.com/karlb/wikdict-gen) | Paid language apps | language learning resource: Dictionaries |
+| 2702 | [Wikibooks Languages](https://en.wikibooks.org/wiki/Subject:Languages) | Textbooks | free language books |
+| 2703 | [wikiglot](https://www.npmjs.com/package/wikiglot) | Paid resources | Simple, fast translation library using English Wiktionary with support for 15 languages including |
+| 2704 | [wikipedia-color-names](https://www.npmjs.com/package/wikipedia-color-names) | Paid resources | somewhat up to date list of wikipedia color names |
+| 2705 | [wiktextract](https://github.com/tatuylonen/wiktextract) | Paid language apps | language learning resource: Dictionary Data |
+| 2706 | [Wiktionary](https://www.wiktionary.org) | Paid dictionaries | free dictionary |
+| 2707 | [Wiktionary-Dictionaries](https://github.com/Vuizur/Wiktionary-Dictionaries) | Paid language apps | language learning resource: Dictionaries |
+| 2708 | [wiktionary-mcp](https://www.npmjs.com/package/wiktionary-mcp) | Paid resources | Look up word definitions and etymology from Wiktionary. No key required. |
+| 2709 | [wiktionary-schema](https://www.npmjs.com/package/wiktionary-schema) | Paid resources | TypeScript structures to describe the Wiktionary schema, with ArkTS compatibility. |
+| 2710 | [wiktionary-scraper](https://www.npmjs.com/package/wiktionary-scraper) | Paid resources | A lightweight scraper to fetch information about words in various languages from Wiktionary. |
+| 2711 | [wiktionary-sound](https://www.npmjs.com/package/wiktionary-sound) | Paid resources | Retrieve pronunciation audio files from Wiktionary |
+| 2712 | [wiktionary-to-yomitan](https://github.com/yomidevs/wiktionary-to-yomitan) | Paid resources | Yomitan-compatible dictionaries from wikitionary data |
+| 2713 | [wiktionary_crawler](https://crates.io/crates/wiktionary_crawler) | Paid resources | Crawl Wiktionary Courteously yet Correctly and Persistently |
+| 2714 | [wn](https://crates.io/crates/wn) | Paid resources | A library to work with WordNet data. |
+| 2715 | [wn-serverless-dict](https://www.npmjs.com/package/wn-serverless-dict) | Paid resources | Serverless-optimized dictionary generation and runtime utilities for WordNet |
+| 2716 | [woordenboek](https://www.npmjs.com/package/woordenboek) | Paid resources | Alfred workflow dutch dictionary |
+| 2717 | [word-atlas](https://github.com/designfuchen/word-atlas) | Paid resources | 词光 · Word Atlas — Illustrated IELTS vocabulary with 7,298 words, UK/US audio and FSRS review. |
+| 2718 | [word-cookie](https://www.npmjs.com/package/word-cookie) | Paid resources | This software generates all valid words of different lengths for given set of letters |
+| 2719 | [word-def](https://www.npmjs.com/package/word-def) | Paid resources | CLI tool to find definitions of any English word |
+| 2720 | [word-definition](https://www.npmjs.com/package/word-definition) | Paid resources | Grabs the definition of a word from the wiktionary - supported languages: english, french and german |
+| 2721 | [word-dict](https://www.npmjs.com/package/word-dict) | Paid resources | A command-line tool for getting word definitions from a dictionary API |
+| 2722 | [word-dictionary](https://crates.io/crates/word-dictionary) | Paid resources | This crate provides a data structure for word mapping. It can be used for language translation. |
+| 2723 | [word-discoverer](https://github.com/mechatroner/word-discoverer) | Paid language apps | language learning resource: Chrome Extensions |
+| 2724 | [word-encoder-nlp](https://www.npmjs.com/package/word-encoder-nlp) | Paid resources | Encodes every word into integer. |
+| 2725 | [word-exists](https://www.npmjs.com/package/word-exists) | Paid resources | Check if a word exists or not in English |
+| 2726 | [word-finder](https://www.npmjs.com/package/word-finder) | Paid resources | find words in English dictionary with autosuggestion! |
+| 2727 | [word-hunt](https://www.npmjs.com/package/word-hunt) | Paid resources | helps you look up a word from command line |
+| 2728 | [word-hunter](https://github.com/word-hunter/word-hunter) | Paid resources | lookup and highlight english words on any web page |
+| 2729 | [word-lib](https://www.npmjs.com/package/word-lib) | Paid resources | Check if a word exists in English, or retrieve a random word. |
+| 2730 | [word-list](https://www.npmjs.com/package/word-list) | Paid resources | List of English words |
+| 2731 | [word-list-fa](https://www.npmjs.com/package/word-list-fa) | Paid resources | List of Persian words |
+| 2732 | [word-list-fr](https://www.npmjs.com/package/word-list-fr) | Paid resources | List of french words |
+| 2733 | [word-list-json](https://www.npmjs.com/package/word-list-json) | Paid resources | List of English words |
+| 2734 | [word-lookup](https://www.npmjs.com/package/word-lookup) | Paid resources | Look up dictionary words straight in the terminal |
+| 2735 | [word-meaning-plugin](https://www.npmjs.com/package/word-meaning-plugin) | Paid resources | Click or select any word to get its English/Hindi meaning, synonyms, antonyms and TTS — powered by |
+| 2736 | [word-of-the-day](https://www.npmjs.com/package/word-of-the-day) | Paid resources | Show a word of the day from a local database |
+| 2737 | [word-pictionary-list](https://www.npmjs.com/package/word-pictionary-list) | Paid resources | List of English words that can be used in word game like pictionary. |
+| 2738 | [word-quiz-generator](https://www.npmjs.com/package/word-quiz-generator) | Paid resources | Easy-to-use Word Quiz Generator |
+| 2739 | [word-snatchers-cli](https://www.npmjs.com/package/word-snatchers-cli) | Paid resources | A console game which target is unscramble the letters to spell out a word fitting the given |
+| 2740 | [word-snatchers-cli-is-he-living-or-is-he-dead-by-twain-words-plugin](https://www.npmjs.com/package/word-snatchers-cli-is-he-living-or-is-he-dead-by-twain-words-plugin) | Paid resources | Words from 'Is he living or is he dead' by M. Twain - word-snatchers-cli plugin |
+| 2741 | [word-snatchers-cli-sports-vocabulary-plugin](https://www.npmjs.com/package/word-snatchers-cli-sports-vocabulary-plugin) | Paid resources | Sports vocabulary plugin for word-snatchers-cli |
+| 2742 | [word-stream](https://www.npmjs.com/package/word-stream) | Paid resources | Returns a stream of English words |
+| 2743 | [word-transformer](https://www.npmjs.com/package/word-transformer) | Paid resources | Solution to word transformation problem. Given a dictionary of words, transform one word to another |
+| 2744 | [word-unscrambler](https://www.npmjs.com/package/word-unscrambler) | Paid resources | This package helps to unscramble any word as long as the word exists in the dictionary |
+| 2745 | [word-vault](https://www.npmjs.com/package/word-vault) | Paid resources | A lightweight JavaScript package for English word definitions and collections. |
+| 2746 | [word-vault-audio](https://www.npmjs.com/package/word-vault-audio) | Paid resources | A lightweight JavaScript package for English word pronunciations. |
+| 2747 | [word_replace](https://crates.io/crates/word_replace) | Paid resources | word replacement tool for a text file with toml-based dictionary |
+| 2748 | [worday](https://www.npmjs.com/package/worday) | Paid resources | Daily dose of awesome words from command line. |
+| 2749 | [wordbreaker](https://crates.io/crates/wordbreaker) | Paid resources | A Unicode-aware no_std crate (requires alloc) that rapidly finds all sequences of dictionary words |
+| 2750 | [worddive.com/grammar/sv/svensk-grammatik](https://www.worddive.com/grammar/sv/svensk-grammatik/) | Paid language apps | Swedish grammar |
+| 2751 | [WordDumb](https://github.com/xxyzz/WordDumb) | Paid language apps | language learning resource: Reader Programs or extensions |
+| 2752 | [wordfreq](https://github.com/rspeer/wordfreq) | Paid language apps | language learning resource: Frequency Lists |
+| 2753 | [WordHunter](https://github.com/Ironship/WordHunter) | Paid resources | Easy spaced repetition learning tool with books and texts. |
+| 2754 | [wordie](https://www.npmjs.com/package/wordie) | Paid resources | CLI dictionary and thesaurus using Datamuse |
+| 2755 | [wordler](https://crates.io/crates/wordler) | Paid resources | Library and cli for Wordle |
+| 2756 | [wordlist-with-phrases](https://www.npmjs.com/package/wordlist-with-phrases) | Paid resources | list of 182,447 words and phrases from OpenThesaurus |
+| 2757 | [wordloom](https://www.npmjs.com/package/wordloom) | Paid resources | Find short, pronounceable names for brands, products, and projects. |
+| 2758 | [wordnet](https://www.npmjs.com/package/wordnet) | Paid resources | English-English dictionary with 140k+ words from WordNet. |
+| 2759 | [wordnet-as-a-service](https://github.com/jacopofar/wordnet-as-a-service) | Paid language apps | language learning resource: Dictionary Data |
+| 2760 | [wordnet-hi](https://www.npmjs.com/package/wordnet-hi) | Paid resources | Hindi-Hindi dictionary with 80k+ words from WordNet. |
+| 2761 | [wordnet-lmf](https://crates.io/crates/wordnet-lmf) | Paid resources | A WordNet LMF (Lexical Markup Framework) file parser. |
+| 2762 | [wordnet-sqlite](https://www.npmjs.com/package/wordnet-sqlite) | Paid resources | A node package exposing an SQLite database of the Princeton University WordNet database |
+| 2763 | [wordnetdictionary](https://www.npmjs.com/package/wordnetdictionary) | Paid resources | In memory WordNet dictionary. |
+| 2764 | [wordnetdictionary.nogloss](https://www.npmjs.com/package/wordnetdictionary.nogloss) | Paid resources | In memory WordNet dictionary (without gloss). |
+| 2765 | [wordorb](https://www.npmjs.com/package/wordorb) | Paid resources | Official SDK for the Word Orb vocabulary intelligence API |
+| 2766 | [wordpolis](https://www.npmjs.com/package/wordpolis) | Paid resources | Wordlist generator using social engineering |
+| 2767 | [wordpow](https://www.npmjs.com/package/wordpow) | Paid resources | Learn English vocabulary with AI-powered flashcards. CLI for WordPow — add words, review with |
+| 2768 | [WordQuery](https://github.com/finalion/WordQuery) | Paid resources | word fast-querying addon for anki |
+| 2769 | [wordreference](https://www.npmjs.com/package/wordreference) | Paid resources | A Node solution for retrieving wordreference translations |
+| 2770 | [wordrush](https://github.com/yuankui/wordrush) | Paid resources | 单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers |
+| 2771 | [words-en](https://www.npmjs.com/package/words-en) | Paid resources | List of English words |
+| 2772 | [words-hk-parse](https://www.npmjs.com/package/words-hk-parse) | Paid resources | Standalone TypeScript library for downloading and parsing Words.hk Cantonese dictionary data |
+| 2773 | [words2deck](https://www.npmjs.com/package/words2deck) | Paid resources | Adds words to Anki from the terminal, with translations, examples, and pronunciation |
+| 2774 | [wordset-dictionary](https://www.npmjs.com/package/wordset-dictionary) | Paid resources | A comprehensive open source English dictionary |
+| 2775 | [wordshk_tools](https://crates.io/crates/wordshk_tools) | Paid resources | A combination of parsers and other tools for words.hk (粵典) |
+| 2776 | [wordslash-mcp](https://www.npmjs.com/package/wordslash-mcp) | Paid resources | MCP Server for WordSlash vocabulary data management |
+| 2777 | [wordstream](https://www.npmjs.com/package/wordstream) | Paid resources | Streams words from a stream, and provides utility streams for filtering through them. |
+| 2778 | [wordswasm](https://www.npmjs.com/package/wordswasm) | Paid resources | Latin morphological analysis for browsers, Workers, bundlers, and Node.js |
+| 2779 | [wordsworth](https://www.npmjs.com/package/wordsworth) | Paid resources | Spell-checker / spelling correcter module. |
+| 2780 | [wordtap.cn](https://github.com/hawkhai/wordtap.cn) | Paid resources | WordTap｜英语点读为学习而生。点词查义、音标与发音、句子听读、词汇积累和文章跟打。无需注册，学习记录保存在浏览器。Open-source English learning with |
+| 2781 | [wordwise.koplugin](https://github.com/asxelot/wordwise.koplugin) | Paid resources | Word Wise for KOReader — short definitions above difficult words, drawn as a per-page overlay on |
+| 2782 | [wordwright](https://www.npmjs.com/package/wordwright) | Paid resources | A terminal typing trainer that also teaches grammar, vocabulary and intent. |
+| 2783 | [workpill-chat](https://www.npmjs.com/package/workpill-chat) | Paid resources | 打工药丸英语陪练，安装到 Dot 云电脑或桌面 Codex 并初始化学习档案 |
+| 2784 | [world-speace](https://www.npmjs.com/package/world-speace) | Paid resources | Windows offline vocabulary study app with FSRS-6 spaced review |
+| 2785 | [wotaku](https://github.com/wotakumoe/wotaku) | Paid resources | An otaku index for everything! ⭐ Star the project if you like it! |
+| 2786 | [wotd](https://www.npmjs.com/package/wotd) | Paid resources | get the word of the day from the Merriam-Webster website |
+| 2787 | [wow-lexicon](https://www.npmjs.com/package/wow-lexicon) | Paid resources | World of Warcraft languages translator |
+| 2788 | [wurda-lexicon](https://crates.io/crates/wurda-lexicon) | Paid resources | Lexicon pack format and pure Rust reader for Wurda |
+| 2789 | [wurda-lexicon-builder](https://crates.io/crates/wurda-lexicon-builder) | Paid resources | Lexicon pack builder, importer, and exporter for Wurda |
+| 2790 | [wvocabulary](https://www.npmjs.com/package/wvocabulary) | Paid resources | Vocabulary of phrases, primarily for CLI. |
+| 2791 | [xanima](https://www.npmjs.com/package/xanima) | Paid resources | Xanima: a portable agent continuity layer. An MCP server that remembers across sessions, tracks |
+| 2792 | [xanima-openclaw](https://www.npmjs.com/package/xanima-openclaw) | Paid resources | Xanima for OpenClaw (formerly openwave): autonomic long-term memory and agent continuity. Injects |
+| 2793 | [xdict](https://www.npmjs.com/package/xdict) | Paid resources | A concise and convenient CLI dictionary |
+| 2794 | [xiaolv-vocab-convert](https://www.npmjs.com/package/xiaolv-vocab-convert) | Paid resources | 小驴刷词（Xiaolv Vocab）的 AI Agent 词书转换 CLI。将两列 Excel 或 AI 从 PDF、Word 整理的单词、短语和整句转成 TXT，导入 App 按 21 |
+| 2795 | [xydata-dictionary](https://www.npmjs.com/package/xydata-dictionary) | Paid resources | dictionary component front |
+| 2796 | [yandex-dictionary](https://www.npmjs.com/package/yandex-dictionary) | Paid resources | Node.js library for Yandex.Dictionary API. |
+| 2797 | [yanki](https://www.npmjs.com/package/yanki) | Paid resources | CLI tool and TypeScript library to turn Markdown into Anki flashcards. |
+| 2798 | [yanki-connect](https://www.npmjs.com/package/yanki-connect) | Paid resources | Fully-typed AnkiConnect API client. |
+| 2799 | [yanki-mcp-server](https://www.npmjs.com/package/yanki-mcp-server) | Paid resources | A Model Context Protocol server for interacting with Anki flashcards |
+| 2800 | [yanki-obsidian](https://github.com/kitschpatrol/yanki-obsidian) | Paid resources | Obsidian plugin to sync flashcards from a folder in your vault to Anki. Pure Markdown syntax. No |
+| 2801 | [yawm](https://www.npmjs.com/package/yawm) | Paid resources | Yet Another Wordnik Module. |
+| 2802 | [ydd](https://www.npmjs.com/package/ydd) | Paid resources | Explain English word in Chinese. 查询英文单词的中文释义。 |
+| 2803 | [yingyuqiao-assets](https://www.npmjs.com/package/yingyuqiao-assets) | Paid resources | CDN assets for yingyuqiao — English learning app content (word database, audio, CEFR word lists) |
+| 2804 | [yomichan-dict-reader](https://www.npmjs.com/package/yomichan-dict-reader) | Paid resources | Reads Japanese dictionaries in a .zip format compatible with Yomichan. |
+| 2805 | [YomiNinja](https://github.com/matt-m-o/YomiNinja) | Paid resources | Open-source OCR and dictionary tool. |
+| 2806 | [Yomitan](https://github.com/yomidevs/yomitan) | Paid popup dictionaries | popup dictionary for reading |
+| 2807 | [yomitan-mcp-server](https://www.npmjs.com/package/yomitan-mcp-server) | Paid resources | MCP server for Yomitan dictionary lookup |
+| 2808 | [yomitan-tools](https://www.npmjs.com/package/yomitan-tools) | Paid resources | Universal Node.js toolkit for AI agents to search, read, edit, add, delete, validate and render |
+| 2809 | [youdao-dict](https://www.npmjs.com/package/youdao-dict) | Paid resources | Youdao dictionary command-line tool |
+| 2810 | [youdict](https://www.npmjs.com/package/youdict) | Paid resources | Youdao dictionary in terminal |
+| 2811 | [YouGlish](https://youglish.com) | Pronunciation courses | hear words used in videos |
+| 2812 | [youtube-caption-timestamp](https://www.npmjs.com/package/youtube-caption-timestamp) | Paid resources | Parse WebVTT/SRT caption files and build deep-linkable YouTube URLs anchored at specific timestamps |
+| 2813 | [Yulia-Lingo](https://github.com/Sunagatov/Yulia-Lingo) | Paid resources | Learn English in Telegram. Practise irregular verbs, translate words, and build a personal |
+| 2814 | [zam-core](https://www.npmjs.com/package/zam-core) | Paid resources | The Symbiotic Learning Kernel: Elevating Human Intelligence through AI Collaboration. |
+| 2815 | [zazu-firefox-bookmarks](https://www.npmjs.com/package/zazu-firefox-bookmarks) | Paid resources | Firefox bookmark searcher for Zazu. |
+| 2816 | [zazu-translation](https://www.npmjs.com/package/zazu-translation) | Paid resources | Translate and optionally add to anki |
+| 2817 | [zhaozheng-harness](https://www.npmjs.com/package/zhaozheng-harness) | Paid resources | 学习型 Claude Code Harness — 交互式CLI + Hook上下文注入 + 遗忘曲线复习 |
+| 2818 | [zhongwen-engine](https://www.npmjs.com/package/zhongwen-engine) | Paid resources | Database-agnostic learning engine for Chinese: FSRS spaced repetition, mastery tracking and a |
+| 2819 | [zkanji](https://github.com/z1dev/zkanji) | Paid resources | Japanese language study suite and dictionary |
+| 2820 | [zstd-codec](https://crates.io/crates/zstd-codec) | Paid resources | Dependency-free, safe Rust Zstandard encoder and decoder with deterministic output and dictionary |
+| 2821 | [zstd-wasm-decoder](https://www.npmjs.com/package/zstd-wasm-decoder) | Paid resources | Tiny & performant decoder-only implementation of Zstandard |

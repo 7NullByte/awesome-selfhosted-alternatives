@@ -1003,265 +1003,264 @@
 | 993 | [SpotiCord](https://github.com/Slddev/SpotiCord) | Discord | Light-weight Spotify theme for Discord |
 | 994 | [Spotify-Discord](https://github.com/CapnKitten/Spotify-Discord) | Discord | Combine Discord and Spotify into one |
 | 995 | [SpotifyControls](https://github.com/Vendicated/Vencord/tree/main/src/plugins/spotifyControls) | Discord (Vencord plugin) | Show controls on hover |
-| 996 | [SpotifyCrack](https://github.com/Vendicated/Vencord/tree/main/src/plugins/spotifyCrack) | Discord (Vencord plugin) | Disable Spotify auto-pause |
-| 997 | [SpotifyShareCommands](https://github.com/Vendicated/Vencord/tree/main/src/plugins/spotifyShareCommands) | Discord (Vencord plugin) | Share your current Spotify track, album or artist via slash command (/track, /album, /artist) |
-| 998 | [Squared](https://github.com/MiniDiscordThemes/Squared) | Discord | A theme to square all circles in Discord with adjustable corner roundness. |
-| 999 | [Sqyrl-Discord-theme](https://github.com/LouisPhilippeHeon/Sqyrl-Discord-theme) | Discord | Discord add-on |
-| 1000 | [ST-Basic-Discord-Layout-Theme](https://github.com/IceFog72/ST-Basic-Discord-Layout-Theme) | ≈ Built-in features | Basic Discord layout theme for SillyTavern |
-| 1001 | [st-discord-inspired](https://github.com/nyxkrage/st-discord-inspired) | ≈ Built-in features | Discord Inspired Theme for SillyTavern |
-| 1002 | [StartupTimings](https://github.com/Vendicated/Vencord/tree/main/src/plugins/startupTimings) | Discord (Vencord plugin) | Adds Startup Timings to the Settings menu |
-| 1003 | [statistic-counter](https://github.com/GriefMoDz/statistic-counter) | Discord | A Replugged plug-in that has been ported from Powercord which introduces an interchangeable statistic counter in-between the home button and |
-| 1004 | [StatusPresets](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/statusPresets) | Discord (Equicord plugin) | Status Presets |
-| 1005 | [StatusWhileActive](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/statusWhileActive.desktop) | Discord (Equicord plugin) | Status to set while in a voice channel. |
-| 1006 | [Steamcord](https://github.com/Necrosiak/Steamcord) | Discord | Discord in Steam Gaming Mode: voice, DMs, servers and screen sharing. A Decky Loader plugin for Steam Deck, Steam Machine, Bazzite, SteamOS |
-| 1007 | [SteamStatusSync](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/steamStatusSync) | Discord (Equicord plugin) | Steam status when on Online |
-| 1008 | [StickerBlocker](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/stickerBlocker) | Discord (Equicord plugin) | Whether to show a snazzy cat gif |
-| 1009 | [StickerPaste](https://github.com/Vendicated/Vencord/tree/main/src/plugins/stickerPaste) | Discord (Vencord plugin) | Makes picking a sticker in the sticker picker insert it into the chatbox instead of instantly sending |
-| 1010 | [StickerSnatcher](https://github.com/ImTheSquid/StickerSnatcher) | Discord | A simple plugin for copying and saving stickers. |
-| 1011 | [StopAutoUnread](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/stopAutoUnread) | Discord (Equicord plugin) | Discord (Equicord plugin) add-on |
-| 1012 | [StopDiscordTracking](https://github.com/Tibladar/StopDiscordTracking) | Discord | BetterDiscord Plugin for stopping Discord tracking |
-| 1013 | [Streak-Tracker-for-Discord](https://github.com/TermitJs/Streak-Tracker-for-Discord) | Discord | 🔥 Discord streak tracker with epic animations & leaderboard Like TikTok/Snapchat |
-| 1014 | [Streaks](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/streaks) | Discord (Equicord plugin) | Shows a streak next to a user when you exchange DMs with them on consecutive days. |
-| 1015 | [StreamerModeOnStream](https://github.com/Vendicated/Vencord/tree/main/src/plugins/streamerModeOnStream) | Discord (Vencord plugin) | Automatically enables streamer mode when you start streaming in Discord |
-| 1016 | [StreamingCodecDisabler](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/streamingCodecDisabler) | Discord (Equicord plugin) | Make Discord not consider using AV1 for streaming and cameras. |
-| 1017 | [StreamQuality](https://github.com/arakirae/StreamQuality) | Discord | Vencord plugin that keeps your Discord screen share at the quality you choose. |
-| 1018 | [stremio-enhanced](https://github.com/REVENGE977/stremio-enhanced) | ≈ Built-in features | A customizable community-made Stremio desktop client with embedded libmpv, built-in plugin & theme |
-| 1019 | [sunbird](https://github.com/sunbird-tools/sunbird) | Discord | Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker) |
-| 1020 | [SuperReactionTweaks](https://github.com/Vendicated/Vencord/tree/main/src/plugins/superReactionTweaks) | Discord (Vencord plugin) | Reaction picker will default to Super Reactions |
-| 1021 | [surCord](https://github.com/SlippingGittys-Discord-Themes/surCord) | Discord | A Discord Theme inspired by macOS & Human Interface Guidelines. |
-| 1022 | [SwarlexManager](https://github.com/swarlex/SwarlexManager) | Discord | One control center for Windows: Vencord, Spicetify and Millennium mods plus app installs, updates, cleanup and startup apps - from a single |
-| 1023 | [synology-chatplus-desktop](https://github.com/Swiph3l/synology-chatplus-desktop) | ≈ Built-in features | Unofficial GPL-3.0 messaging client for Synology ChatPlus and Synology Chat on Windows, macOS and |
-| 1024 | [synthesis-discord-theme](https://github.com/Saltssaumure/synthesis-discord-theme) | Discord | A vibrant neon synthwave Discord theme. |
-| 1025 | [system24](https://github.com/refact0r/system24) | Discord | a tui-style discord theme |
-| 1026 | [SystemColor](https://github.com/MiniDiscordThemes/SystemColor) | Discord | Recolours Discord based on your system colour. |
-| 1027 | [T1Nstereo](https://github.com/tinguy1/T1Nstereo) | Discord | best stereo plugin for better discord |
-| 1028 | [TalkInReverse](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/talkInReverse) | Discord (Equicord plugin) | Reverses the message content before sending it. |
-| 1029 | [teams-but-actually-good](https://github.com/LeonimusTTV/teams-but-actually-good) | ≈ Built-in features | The Vencord but for Teams |
-| 1030 | [template-discord-theme](https://github.com/Saltssaumure/template-discord-theme) | Discord | Template for Salt's Discord themes. |
-| 1031 | [tenorGifSearch](https://github.com/Lunascaped/tenorGifSearch) | ≈ Built-in features | A Vencord plugin to allow usage of Tenor on Discord after the API shutdown. |
-| 1032 | [text-to-emoji](https://github.com/Nimplex/text-to-emoji) | Discord | Powercord plugin. Changes the text into emoji. |
-| 1033 | [TextReplace](https://github.com/Vendicated/Vencord/tree/main/src/plugins/textReplace) | Discord (Vencord plugin) | Rules for replacing text using string matching. |
-| 1034 | [Theme](https://github.com/Krazytrain/Theme) | Discord | Discord add-on |
-| 1035 | [Theme-Color-Switcher](https://github.com/HzzH-Tools/Theme-Color-Switcher) | Discord | Switch The Theme Color to Troll Discord Tool |
-| 1036 | [Theme-Fonts](https://github.com/Rairof/Theme-Fonts) | ≈ Built-in features | A simple repository that contains most Discord Theme Fonts in one place in an organised manner. |
-| 1037 | [Theme-Song-Discord-Bot](https://github.com/Adamo-O/Theme-Song-Discord-Bot) | ≈ Built-in features | Discord Bot that plays a unique theme song for each user when they enter a voice channel. |
-| 1038 | [theme-template](https://github.com/replugged-org/theme-template) | Discord | Theme template for Replugged |
-| 1039 | [ThemeAttributes](https://github.com/Vendicated/Vencord/tree/main/src/plugins/themeAttributes) | Discord (Vencord plugin) | Adds data attributes to various elements for theming purposes |
-| 1040 | [ThemeCord](https://github.com/Theme-Cord/ThemeCord) | Discord | ThemeCord is a lightweight application developed by ThemeCord that allows users to customize the appearance of their Discord client using cu |
-| 1041 | [themed-obsidian-discord-rpc](https://github.com/Mouadhbendjedidi/themed-obsidian-discord-rpc) | ≈ Built-in features | A Customizable Obsidian discord RPC |
-| 1042 | [ThemeLibrary](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/themeLibrary) | Discord (Equicord plugin) | A library of themes for Vencord. |
-| 1043 | [Themelings](https://github.com/nexpid/Themelings) | ≈ Built-in features | A repo that tracks the Discord Android app's code, color and icon changes. |
-| 1044 | [ThemePreview](https://github.com/Gibbu/ThemePreview) | ≈ Built-in features | Quick preview for Discord themes. |
-| 1045 | [themer.js](https://github.com/themoonisacheese/themer.js) | Discord | A JS WebApp to generate simple BetterDiscord themes |
-| 1046 | [themes](https://github.com/lunaberryyyy/themes) | Discord | Vencord/Betterdiscord theme to make discord look more like as it should using discord 2021 design principles |
-| 1047 | [themes](https://github.com/AutumnVN/themes) | Discord | vencord css |
-| 1048 | [TidalEmbeds](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/tidalEmbeds) | Discord (Equicord plugin) | Embeds TIDAL songs to make them playable in Discord. |
-| 1049 | [timestamp-tweaks](https://github.com/MEWPASCO/timestamp-tweaks) | Discord | Timestamp Tweaks for Discord - BetterDiscord / Vencord |
-| 1050 | [TimezoneDB](https://github.com/rushiiMachine/TimezoneDB) | Discord | The backend of the Aliucord/Vencord's Timezones plugins |
-| 1051 | [Timezones](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/timezones) | Discord (Equicord plugin) | Show your own timezone in profiles and message headers |
-| 1052 | [Title](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/title) | Discord (Equicord plugin) | Window title prefix |
-| 1053 | [ToastNotifications](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/toastNotifications) | Discord (Equicord plugin) | The position of the toast notification. |
-| 1054 | [ToggleVideoBind](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/toggleVideoBind) | Discord (Equicord plugin) | The key to toggle webcam when pressed. |
-| 1055 | [Tokyo-Night](https://github.com/ashtrath/Tokyo-Night) | Discord | A clean, dark Discord theme that celebrates the lights of Downtown Tokyo at night. |
-| 1056 | [Tokyo-Night-Linux](https://github.com/stronk-dev/Tokyo-Night-Linux) | ≈ Built-in features | Dark theme for i3+polybar, sway+waybar, rofi, GTK, spotify and Discord based on the Tokyo Night |
-| 1057 | [tomodachi-narrator](https://github.com/realmxrza/tomodachi-narrator) | Discord | Tomodachi Life VC narrator for Vencord |
-| 1058 | [tone-indicators](https://github.com/asportnoy/tone-indicators) | Discord | Adds a tooltip to tone indicators in messages to show what they mean |
-| 1059 | [ToneIndicators](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/toneIndicators) | Discord (Equicord plugin) | Prefix character(s) for tone indicators. |
-| 1060 | [toxicity](https://github.com/ItzKernel/toxicity) | Discord | perfect Powercord plugin for shitposters |
-| 1061 | [Translate](https://github.com/Vendicated/Vencord/tree/main/src/plugins/translate) | Discord (Vencord plugin) | Translate messages with Google Translate, DeepL or Kagi. |
-| 1062 | [Translate+](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/translatePlus) | Discord (Equicord plugin) | Vencord's translate plugin but with support for artistic languages! |
-| 1063 | [TranslatorPlus](https://github.com/isimsizman09/TranslatorPlus) | Discord | A BetterDiscord translation plugin with incoming/outgoing auto-translate, live preview, channel overrides, and Google/Groq/OpenRouter suppor |
-| 1064 | [Translucence](https://github.com/CapnKitten/Translucence) | Discord | A translucent/frosted glass theme for Discord |
-| 1065 | [TranslucencePlus](https://github.com/MeowIce/TranslucencePlus) | Discord | A transparent theme for BetterDiscord. Modded by MeowIce. |
-| 1066 | [TranslucentSide](https://github.com/sdhEmily/TranslucentSide) | Discord | Makes Discords sidebar translucent while keeping the feel of the stock theme. |
-| 1067 | [TriviaAI](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/triviaAI) | Discord (Equicord plugin) | A plugin that helps you answer trivia questions using AI. |
-| 1068 | [TrustMeBro](https://github.com/BoccchiChan/TrustMeBro) | Discord | Bypass Discord’s age verification required under the UK Online Safety Act. |
-| 1069 | [TSN_Misono](https://github.com/Ascellayn/TSN_Misono) | Discord | ... at long last the world was ready for it. The resurrection of Flashcord, the world's now NEW most advanced, complex and feature rich Disc |
-| 1070 | [Tutorial](https://github.com/DiscordStyles/Tutorial) | ≈ Built-in features | Tutorial on how to install themes for both BetterDiscord, Replugged, Vencord |
-| 1071 | [twemoji-everywhere](https://github.com/asportnoy/twemoji-everywhere) | Discord | Replace unicode emojis throughout Discord with Twemoji |
-| 1072 | [TypingIndicator](https://github.com/Vendicated/Vencord/tree/main/src/plugins/typingIndicator) | Discord (Vencord plugin) | Whether to show the typing indicator for the currently selected channel |
-| 1073 | [TypingIndicators](https://github.com/ItzMeShadow999/TypingIndicators) | Discord | Shows other users' custom typing indicators (emojis, status word, animation) in Discord's native typing bar. Works as a userplugin for Venco |
-| 1074 | [TypingTweaks](https://github.com/Vendicated/Vencord/tree/main/src/plugins/typingTweaks) | Discord (Vencord plugin) | Show avatars in the typing indicator |
-| 1075 | [Ubuntu-Yaru-BD-theme](https://github.com/2Framesgh/Ubuntu-Yaru-BD-theme) | Discord | A Better Discord theme inspired by Ubuntu's Yaru theme, and to make the client match the theme of Ubuntu |
-| 1076 | [uncompressed-discord-images](https://github.com/Knewest/uncompressed-discord-images) | Discord | Discord's solution to previewing images is awful so by changing 'media.discordapp.net' links to 'cdn.discordapp.com' links, we will no longe |
-| 1077 | [UnicodeFractions](https://github.com/quincynyan/UnicodeFractions) | Discord | Create Unicode fractions with any numerator and denominator |
-| 1078 | [Unindent](https://github.com/Vendicated/Vencord/tree/main/src/plugins/unindent) | Discord (Vencord plugin) | Trims leading indentation from codeblocks |
-| 1079 | [UnitConverter](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/unitConverter) | Discord (Equicord plugin) | the units you use and want things converted to. defaults to imperial |
-| 1080 | [UniversalMention](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/universalMention) | Discord (Equicord plugin) | Mention users from any server, not just the current one |
-| 1081 | [UnlimitedAccounts](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/unlimitedAccounts) | Discord (Equicord plugin) | Number of accounts that can be added, or 0 for no limit |
-| 1082 | [UnlockedAvatarZoom](https://github.com/Vendicated/Vencord/tree/main/src/plugins/unlockedAvatarZoom) | Discord (Vencord plugin) | Zoom multiplier |
-| 1083 | [UnofficialBetterDiscordPlugins](https://github.com/RIVAEROS/UnofficialBetterDiscordPlugins) | ≈ Built-in features | For plugins that aren't accepted as official plugins. If you use any of these, do not go to the |
-| 1084 | [UnreadCountBadge](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/unreadBadgeCount) | Discord (Equicord plugin) | Show unread count on muted channels |
-| 1085 | [unshittify-discord](https://github.com/MaiRiosIPla/unshittify-discord) | ≈ Built-in features | A css discord theme to keep the modern design, while fixing most of its mistakes. |
-| 1086 | [UnsuppressEmbeds](https://github.com/Vendicated/Vencord/tree/main/src/plugins/unsuppressEmbeds) | Discord (Vencord plugin) | Allows you to unsuppress embeds in messages |
-| 1087 | [Update-Install](https://github.com/OnCloud125252/Update-Install) | Discord | UpdateInstall is a tool designed to simplify the process of installing or updating applications on Linux. It reduces the need for complex co |
-| 1088 | [upload-commands](https://github.com/qwerty-mods/upload-commands) | Discord | Powercord Plugin to upload images and files by command |
-| 1089 | [uploadToCloud](https://github.com/RazerMoon/uploadToCloud) | Discord | Upload files to the cloud |
-| 1090 | [UrlHighlighter](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/urlHighlighter) | Discord (Equicord plugin) | URL patterns to highlight using glob patterns. |
-| 1091 | [UserMessagesPronouns](https://github.com/Vendicated/Vencord/tree/main/src/plugins/userMessagesPronouns) | Discord (Vencord plugin) | Adds pronouns to chat user messages |
-| 1092 | [UsernameHistory](https://github.com/bns34/UsernameHistory) | Discord | BetterDiscord plugin to keep track of your friends' previous usernames. |
-| 1093 | [userNotifs](https://github.com/RazerMoon/userNotifs) | Discord | Shows a notification when a specified user sends a message |
-| 1094 | [UserPFP](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/userpfp) | Discord (Equicord plugin) | Override server avatars with custom avatars or the default user avatar if no custom avatar is set. |
-| 1095 | [UserpluginInstaller](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/userpluginInstaller.dev) | Discord (Equicord plugin) | Comma separated list of channels where the Install Plugin button should be displayed. It is always displayed in the Vencord Userplugin chann |
-| 1096 | [userplugins](https://github.com/AutumnVN/userplugins) | Discord | vencord userplugins |
-| 1097 | [UserRadar](https://github.com/k1ng0p/UserRadar) | Discord | A Vencord plugin that notifies you whenever someone on your watchlist does anything on Discord. |
-| 1098 | [UserVoiceShow](https://github.com/Vendicated/Vencord/tree/main/src/plugins/userVoiceShow) | Discord (Vencord plugin) | Show a user's Voice Channel indicator in their profile next to the name |
-| 1099 | [valenced-plugin-template](https://github.com/Valenced/valenced-plugin-template) | ≈ Built-in features | Plugin and theme template for Valenced. A client modification for Discord mobile. |
-| 1100 | [ValidReply](https://github.com/Vendicated/Vencord/tree/main/src/plugins/validReply) | Discord (Vencord plugin) | Discord (Vencord plugin) add-on |
-| 1101 | [ValidUser](https://github.com/js6pak/ValidUser) | Discord | Fixes an issue where mentions sometimes become invalid-user |
-| 1102 | [ValidUser](https://github.com/Vendicated/Vencord/tree/main/src/plugins/validUser) | Discord (Vencord plugin) | Active Developer |
-| 1103 | [vAnalyzer](https://github.com/nay-cat/vAnalyzer) | Discord | A Vencord plugin that bundles multiple security and reputation analyzers into Discord, letting you inspect links, invites, files, and profil |
-| 1104 | [vaporwave](https://github.com/jadek9/vaporwave) | Discord | A BetterDiscord Theme |
-| 1105 | [vc-accentTheme](https://github.com/nexpid/vc-accentTheme) | Discord | Syncs Discord's appearance with your desktop |
-| 1106 | [VC-BlurMediasToggle](https://github.com/Walkoud/VC-BlurMediasToggle) | Discord | Vencord plugin to blur all medias & install auto ✅ |
-| 1107 | [vc-Boo](https://github.com/ve-i/vc-Boo) | Discord | A simple Vencord plugin to hopefully avoid ghosting friends.. |
-| 1108 | [vc-copyMentions](https://github.com/naystie/vc-copyMentions) | Discord | Vencord CopyMentions user plugin |
-| 1109 | [vc-disableCompression](https://github.com/Zv-yz/vc-disableCompression) | Discord | Discord add-on |
-| 1110 | [vc-easy-userplugins-updater](https://github.com/oto-lab/vc-easy-userplugins-updater) | Discord | Vencord userplugin updater. |
-| 1111 | [vc-hide-servers](https://github.com/omnifaced/vc-hide-servers) | Discord | Vencord plugin that provides a feature for hiding servers |
-| 1112 | [vc-junkCleanup](https://github.com/Sqaaakoi/vc-junkCleanup) | Discord | Debloater plugin for Vencord |
-| 1113 | [vc-lastOnline](https://github.com/naystie/vc-lastOnline) | Discord | Vencord LastOnline user plugin |
-| 1114 | [vc-newPluginsManager](https://github.com/Sqaaakoi/vc-newPluginsManager) | Discord | Utility that notifies you when new plugins are added to Vencord |
-| 1115 | [vc-playTime](https://github.com/naystie/vc-playTime) | Discord | Vencord PlayTime user plugin |
-| 1116 | [vc-questComplete](https://github.com/zaher-neon/vc-questComplete) | Discord | QuestComplete is a Vencord plugin that adds a “Spoof” button to the Quests tab in Discord, allowing you to complete quests without having to |
-| 1117 | [vc-snippets](https://github.com/KrstlSkll69/vc-snippets) | Discord | Some of my CSS Snippets |
-| 1118 | [vc-songSpotlight](https://github.com/nexpid/vc-songSpotlight) | Discord | Lets you pin songs to your Discord profile |
-| 1119 | [vc-stalker-plugin](https://github.com/zastlx/vc-stalker-plugin) | ≈ Built-in features | A Vencord plugin for delusional users who want to stalk people on discord. |
-| 1120 | [vc-streamZoomFill](https://github.com/naystie/vc-streamZoomFill) | Discord | Vencord StreamZoomFill user plugin |
-| 1121 | [VC-StupidText](https://github.com/Jiuuc/VC-StupidText) | Discord | Stupid text for Vencord |
-| 1122 | [VC-Themes](https://github.com/BIurple/VC-Themes) | Discord | Vencord themes that I personally use mainly including the restoration of some Old UI Elements |
-| 1123 | [vc-voiceLeveler](https://github.com/naystie/vc-voiceLeveler) | Discord | Vencord VoiceLeveler user plugin |
-| 1124 | [vc-youtubeMusicControls](https://github.com/BlainBlain/vc-youtubeMusicControls) | Discord | Vencord plugin to control YouTube Music from Discord with synchronized lyrics. |
-| 1125 | [VcNarrator](https://github.com/Vendicated/Vencord/tree/main/src/plugins/vcNarrator) | Discord (Vencord plugin) | Announces when users join, leave, or move voice channels via narrator |
-| 1126 | [VCPanelSettings](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/vcPanelSettings) | Discord (Equicord plugin) | Automatically uncollapse voice settings by default |
-| 1127 | [vcTimer](https://github.com/RazerMoon/vcTimer) | Discord | Shows how much time has passed since you joined a voice channel. |
-| 1128 | [VCUserPluginsInstaller](https://github.com/chunkbanned/VCUserPluginsInstaller) | Discord | This script will help people install custom plugins to Vencord. |
-| 1129 | [veil](https://github.com/grngxd/veil) | Discord | script based client mod for Discord |
-| 1130 | [venbot](https://github.com/Vencord/venbot) | ≈ Built-in features | Bot used on our Discord Server |
-| 1131 | [Vencode](https://github.com/Lepo1sson/Vencode) | Discord | A Vencord plugins that's add a new files viewer |
-| 1132 | [vencord](https://github.com/SL4F/vencord) | Discord | A collection of my Vencord plugins and themes |
-| 1133 | [vencord-activity-tracker](https://github.com/Ondra-D/vencord-activity-tracker) | Discord | Vencord userplugin for Discord that logs and displays user presence changes (online/idle/dnd/offline), typing, and activity updates via an i |
-| 1134 | [Vencord-ai-plugin](https://github.com/TheRealMagyar/Vencord-ai-plugin) | Discord | Local Grok (xAI), Codex (OpenAI / ChatGPT), or a custom local / API endpoint (OpenAI- or Anthropic-compatible) inside Discord. Grok and Code |
-| 1135 | [vencord-animated-Status](https://github.com/shxdes69/vencord-animated-Status) | Discord | as name says |
-| 1136 | [vencord-antirickroll](https://github.com/schmayterling/vencord-antirickroll) | Discord | prevents you from clicking rickroll |
-| 1137 | [vencord-autopatcher](https://github.com/CyberKird/vencord-autopatcher) | Discord | Auto-downloads latest Vencord installer from GitHub, patches Discord, and launches it. Never manually re-run Vencord after Discord updates a |
-| 1138 | [vencord-base64-decoder](https://github.com/ThePirateStoner/vencord-base64-decoder) | Discord | Simple vencord plugin for decoding base64 messages in discord |
-| 1139 | [vencord-buttplugio](https://github.com/maplefluff/vencord-buttplugio) | ≈ Built-in features | a vencord (discord client mod) plugin that lets you send vibrations to certain toys, using |
-| 1140 | [Vencord-Custom-Updater](https://github.com/JumbleBumble/Vencord-Custom-Updater) | Discord | A simple Vencord auto-updater for Windows that keeps Vencord updated without removing your custom plugins. |
-| 1141 | [vencord-E2EE](https://github.com/tobi437a/vencord-E2EE) | Discord | End-to-end encryption for Discord DMs, implemented as a Vencord plugin. |
-| 1142 | [Vencord-FakeDeafen](https://github.com/hyyven/Vencord-FakeDeafen) | Discord | Adds a button to fake deafen yourself in voice channels. When enabled, you appear deafened and muted to others, but you can still hear and s |
-| 1143 | [vencord-FakeMuteDeafenLab](https://github.com/hoho087/vencord-FakeMuteDeafenLab) | Discord | You can fake mute/deafen yourself that applies serverside, mute/deafen appears but you will be able to hear/speak |
-| 1144 | [vencord-gpubinder](https://github.com/UnClide/vencord-gpubinder) | Discord | Vencord plugin: Force Discord to use specific GPU and keep setting after updates |
-| 1145 | [vencord-KeywordNotify](https://github.com/camila314/vencord-KeywordNotify) | ≈ Built-in features | Vencord third-party plugin to "ping" the user if a message matches custom regular expressions |
-| 1146 | [Vencord-Launcher](https://github.com/MeguminSama/Vencord-Launcher) | Discord | A convenient launcher for Vencord. Say goodbye to patching Discord every update! |
-| 1147 | [Vencord-Launcher](https://github.com/Wuerfelhusten/Vencord-Launcher) | Discord | Discord add-on |
-| 1148 | [vencord-plugin](https://github.com/Stalkly/vencord-plugin) | Discord | 🌸 A Vencord userplugin that seamlessly integrates Stalkly stats, activity charts, and top contacts directly into Discord profile UI. |
-| 1149 | [Vencord-Plugs](https://github.com/Nelson728/Vencord-Plugs) | Discord | My own little libary |
-| 1150 | [vencord-signature](https://github.com/IMXNOOBX/vencord-signature) | Discord | This is a plugin for vencord that adds signatures for your messages, you wont find it in the plugins directory as the request has been denie |
-| 1151 | [vencord-theme](https://github.com/lennmoe/vencord-theme) | Discord | A transparent Vencord theme that uses your own image as the Discord background |
-| 1152 | [vencord-themes](https://github.com/NSPC911/vencord-themes) | Discord | repository of vencord themes i use and have modified |
-| 1153 | [vencord-themes](https://github.com/Silenc3IsGold3n/vencord-themes) | Discord | customized themes for use in vencord/vesktop |
-| 1154 | [Vencord-Tools-Plugins-Pack-Custom-Themes-Utilities-Guides-for-Discord-Enhancemen](https://github.com/somer-100png/Vencord-Tools-Plugins-Pack-Custom-Themes-Utilities-Guides-for-Discord-Enhancement) | Discord | Collection of Vencord tools, plugins, themes and guides. Safe, open-source enhancements for Discord: customization, UI tweaks, utility scrip |
-| 1155 | [vencord-userplugins](https://github.com/naystie/vencord-userplugins) | Discord | all my vencord user plugins in one place |
-| 1156 | [vencord-userplugins](https://github.com/zaher-neon/vencord-userplugins) | Discord | My vencord plugins/mods, dont forget to leave a Star ⭐ |
-| 1157 | [vencord-userplugins](https://github.com/Its2Factor/vencord-userplugins) | Discord | 🔌 My userplugins for Vencord |
-| 1158 | [vencord-voice-panel](https://github.com/AkashAppari/vencord-voice-panel) | Discord | Vencord userplugin: live member list of the voice channel you are in, docked above the account panel, with a join/leave log |
-| 1159 | [vencord-wakatime](https://github.com/wakatime/vencord-wakatime) | Discord | Vencord plugin for automatic time tracking and stats about your Discord usage |
-| 1160 | [vencord-whos-watching](https://github.com/fres621/vencord-whos-watching) | ≈ Built-in features | Vencord userplugin -- WhosWatching |
-| 1161 | [vencord.dev](https://github.com/Vencord/vencord.dev) | ≈ Built-in features | Vencord's official website |
-| 1162 | [Vencord_Themes](https://github.com/gyozagames01/Vencord_Themes) | Discord | Custom Vencord themes inspired by popular anime. This collection features vibrant layouts blending high-quality anime wallpapers with dynami |
-| 1163 | [VencordCustomScreenSharePreview](https://github.com/hzswdef/VencordCustomScreenSharePreview) | Discord | Vencord plugin that adds the ability to send a custom image as a preview for your screen share in Discord. |
-| 1164 | [VencordDBCPlugin](https://github.com/aiko-chan-ai/VencordDBCPlugin) | ≈ Built-in features | Vencord BotClient user plugin |
-| 1165 | [Vencorded](https://github.com/X1nto/Vencorded) | Discord | An experimental new epic Vencord installer |
-| 1166 | [VencordEX](https://github.com/t12lve/VencordEX) | Discord | VencordEX - Discord Auto-Patcher, Control Center and silent auto-updater written in Rust |
-| 1167 | [VencordInstaller](https://github.com/X1nto/VencordInstaller) | Discord | Kotlin multi-platform installer for Vencord |
-| 1168 | [VencordPlugins](https://github.com/VillainsRule/VencordPlugins) | Discord | a compilation of vencord plugins |
-| 1169 | [VencordPlugins](https://github.com/002-sans/VencordPlugins) | Discord | A lot of vencord plugins |
-| 1170 | [vencordStatusCountdown](https://github.com/mochienya/vencordStatusCountdown) | Discord | automatically updates your status to a countdown to a specified date |
-| 1171 | [VencordTheme](https://github.com/opbsd/VencordTheme) | Discord | Warm dark liquid-glass theme for Vencord desktop, with an optional local MP4 wallpaper plugin. |
-| 1172 | [VencordToolbox](https://github.com/Vendicated/Vencord/tree/main/src/plugins/vencordToolbox) | Discord (Vencord plugin) | Show the plugins menu in the toolbox |
-| 1173 | [VendettaThemes](https://github.com/Wizzy-TV/VendettaThemes) | ≈ Built-in features | Themes what i made for Discord's mobile modification called Vendetta. |
-| 1174 | [vendflare](https://github.com/ryanccn/vendflare) | Discord | Vencord backend on Cloudflare Workers |
-| 1175 | [Vendroid](https://github.com/Vencord/Vendroid) | ≈ Built-in features | Vencord Android app |
-| 1176 | [venmic](https://github.com/Vencord/venmic) | ≈ Built-in features | linux audio screenshare for discord (or any electron app) via pipewire |
-| 1177 | [venniepoints](https://github.com/Vencord/venniepoints) | ≈ Built-in features | A slightly terrible XP bot. |
-| 1178 | [VenPatch](https://github.com/PinkAvocadoDev/VenPatch) | Discord | A GTK 4 and Libadwaita GUI for Vencord installation and repair |
-| 1179 | [venpm](https://github.com/theokyr/venpm) | Discord | Vencord Plugin Manager - install and manage userplugins from JSON indexes |
-| 1180 | [ventex](https://github.com/vgskye/ventex) | ≈ Built-in features | vencord katex |
-| 1181 | [venVid](https://github.com/CaiCheng-Li/venVid) | Discord | Vencord plugin that automatically compresses, trims, and resizes oversized video uploads directly inside Discord using FFmpeg. |
-| 1182 | [Vertical-Spacious-Refresh](https://github.com/madmaxgrey/Vertical-Spacious-Refresh) | ≈ Built-in features | A theme to make the new discord UI more Spacious & Colorful |
-| 1183 | [veskforge](https://github.com/Microck/veskforge) | Discord | unofficial custom Vencord build manager for Vesktop. |
-| 1184 | [Vesktop](https://github.com/Vencord/Vesktop) | ≈ Built-in features | Vesktop is a custom Discord App aiming to give you better performance and improve linux support |
-| 1185 | [vesktop-patches](https://github.com/Marukooh/vesktop-patches) | Discord | Fixes for Vesktop on Linux: blurry Go Live streams, own-audio bursts while streaming, venmic crash. One installer, pacman hooks re-apply aft |
-| 1186 | [VGUICord](https://github.com/dom1torii/VGUICord) | ≈ Built-in features | Previously discord16. VGUI inspired Discord theme. Tries to mimic the UI used by Steam and Valve |
-| 1187 | [videoBackground](https://github.com/Fuguu/videoBackground) | ≈ Built-in features | Video background plugin for BetterDiscord |
-| 1188 | [ViewIcons](https://github.com/Vendicated/Vencord/tree/main/src/plugins/viewIcons) | Discord (Vencord plugin) | Choose the image format to use for non-animated images. Animated images will always use .webp |
-| 1189 | [ViewRaw](https://github.com/Vendicated/Vencord/tree/main/src/plugins/viewRaw) | Discord (Vencord plugin) | Change the button to view the raw content/data of any message. |
-| 1190 | [Villager-Bot](https://github.com/Iapetus-11/Villager-Bot) | ≈ Built-in features | The code behind Villager Bot, a multipurpose Minecraft-themed Discord bot |
-| 1191 | [vim-mode](https://github.com/pk-vishnu/vim-mode) | Discord | Vim Plugin for Vencord |
-| 1192 | [VimCord](https://github.com/CyR1en/VimCord) | Discord | A BetterDiscord plugin that brings Vim-style navigation and link hinting to Discord. |
-| 1193 | [Vimcord](https://github.com/gustintino/Vimcord) | Discord | Discord add-on |
-| 1194 | [Visual-Studio-Code-BD-theme](https://github.com/Xhylo/Visual-Studio-Code-BD-theme) | ≈ Built-in features | This is a BetterDiscord theme based off Visual Studio Code design. |
-| 1195 | [VIVIMUSIC_XTEN](https://github.com/Archimetrix/VIVIMUSIC_XTEN) | ≈ Built-in features | An Extension For YTMUSIC with support of synced lyrics , Spotify Canvas and apple music animated |
-| 1196 | [vlast-phone](https://github.com/torchizm/vlast-phone) | ≈ Built-in features | QB-Phone iOS Theme made by TORCHIZM for discord.gg/vlast |
-| 1197 | [voice-chat-utilities](https://github.com/dutake/voice-chat-utilities) | Discord | Discord add-on |
-| 1198 | [Voice-Control-Plus](https://github.com/isamain/Voice-Control-Plus) | Discord | it allows you to automatically disconnect, mute, deafen the person you choose from the audio channel at all times |
-| 1199 | [Voicebox](https://github.com/MinVT-dev/Voicebox) | Discord | Vencord plugin for consensual gag and restriction roleplay on Discord |
-| 1200 | [VoiceButtons](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceButtons) | Discord (Equicord plugin) | Quickly DM, mute, or deafen any user right from the voice-call panel. |
-| 1201 | [VoiceChannelLog](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceChannelLog) | Discord (Equicord plugin) | Logs voice channel activity including joins, leaves, soundboard, mute, camera, screenshare, and more. |
-| 1202 | [VoiceChatDoubleClick](https://github.com/Vendicated/Vencord/tree/main/src/plugins/vcDoubleClick) | Discord (Vencord plugin) | Join voice chats via double click instead of single click |
-| 1203 | [VoiceChatUtilities](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceChatUtils) | Discord (Equicord plugin) | Amount of API actions to perform before waiting (to avoid rate limits) |
-| 1204 | [VoiceDownload](https://github.com/Vendicated/Vencord/tree/main/src/plugins/voiceDownload) | Discord (Vencord plugin) | Adds a download to voice messages. (Opens a new browser tab) |
-| 1205 | [VoiceJoinMessages](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceJoinMessages) | Discord (Equicord plugin) | Recieve notifications in your friends' DMs when they join a voice channel |
-| 1206 | [VoiceMessages](https://github.com/Vendicated/Vencord/tree/main/src/plugins/voiceMessages) | Discord (Vencord plugin) | Allows you to send voice messages like on mobile. To do so, right click the upload button and click Send Voice Message |
-| 1207 | [VoiceMessagesInBackground](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceMessagesInBackground) | Discord (Equicord plugin) | Keeps voice messages playing across chats with a synchronized mini player. |
-| 1208 | [VoiceMessageTranscriber](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceMessageTranscriber.desktop) | Discord (Equicord plugin) | On-device transcriptions for voice messages powered by Whisper |
-| 1209 | [VoiceRadar-Discord](https://github.com/MrTopQ/VoiceRadar-Discord) | Discord | Vencord plugin that remembers everyone you shared a voice channel with and shows where they are now: follow someone, join with the mic alrea |
-| 1210 | [VoiceRejoin](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceRejoin) | Discord (Equicord plugin) | Set Delay before rejoining voice channel. |
-| 1211 | [VoiceStats](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceStats) | Discord (Equicord plugin) | Shows how long you've spent in voice with each user in their profile |
-| 1212 | [VoiceTimeMachine](https://github.com/n3k4a-Edu/VoiceTimeMachine) | ≈ Built-in features | Go back to any moment of a Discord voice call. Instant replay, call recorder, per-person timeline |
-| 1213 | [VolumeBooster](https://github.com/Vendicated/Vencord/tree/main/src/plugins/volumeBooster) | Discord (Vencord plugin) | Volume Multiplier |
-| 1214 | [VRSpoof](https://github.com/aurickk/VRSpoof) | Discord | Vencord plugin that spoofs your Discord session as a VR client. |
-| 1215 | [vundiscord](https://github.com/TetraSsky/vundiscord) | Discord | Full Undiscord userscript refactored for Vencord for bulk-deleting Discord messages |
-| 1216 | [w9x-discord-theme](https://github.com/Saltssaumure/w9x-discord-theme) | Discord | A Windows 9x style Discord theme. |
-| 1217 | [WaitForSlot](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/waitForSlot) | Discord (Equicord plugin) | Join the channel immediately instead of showing a notice. |
-| 1218 | [Wakapi-Discord](https://github.com/LoneDev6/Wakapi-Discord) | Discord | Wakapi Discord compatibility |
-| 1219 | [wal-discord](https://github.com/guglicap/wal-discord) | Discord | Generate Discord css from pywal colors |
-| 1220 | [walcord](https://github.com/Danrus1100/walcord) | Discord | Pywal themes for Vesktop |
-| 1221 | [WayAFKNext](https://github.com/MuffinTastic/WayAFKNext) | Discord | A Vencord plugin that fixes auto AFK functionality on Linux Wayland desktops. |
-| 1222 | [waybetter](https://www.npmjs.com/package/waybetter) | ≈ Built-in features | wayBetter: the framework for apps that run the apps you already use in a light native (Tauri) |
-| 1223 | [WebContextMenus](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webContextMenus.web) | Discord (Vencord plugin) | Add back the Discord context menus for images, links and the chat input bar |
-| 1224 | [WebCord](https://github.com/SpacingBat3/WebCord) | Discord | A Discord and SpaceBar :electron:-based client implemented without Discord API. |
-| 1225 | [WebKeybinds](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webKeybinds.web) | Discord (Vencord plugin) | Show the back/forward navigation buttons in the title bar. |
-| 1226 | [WebpackTarball](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/webpackTarball) | Discord (Equicord plugin) | Include patched modules |
-| 1227 | [WebPWA](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webPWA.browser) | Discord (Vencord plugin) | Imagine a place... |
-| 1228 | [WebRichPresence (arRPC)](https://github.com/Vendicated/Vencord/tree/main/src/plugins/arRPC.web) | Discord (Vencord plugin) | Client plugin for arRPC to enable RPC on Discord Web (experimental) |
-| 1229 | [WebScreenShare](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webScreenShare.browser) | Discord (Vencord plugin) | Content Hint |
-| 1230 | [WebScreenShareFixes](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webScreenShareFixes.web) | Discord (Vencord plugin) | MAY CAUSE ISSUES! Enable the AV1 codec, preferred over H264 when your device can encode it in hardware. Should improve quality but may lead |
-| 1231 | [WhitelistedEmojis](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/whitelistedEmojis) | Discord (Equicord plugin) | Hide default Unicode emojis from the autocomplete unless whitelisted. |
-| 1232 | [WhoReacted](https://github.com/js6pak/WhoReacted) | Discord | See the avatars of the users who reacted to a message |
-| 1233 | [WhoReacted](https://github.com/Vendicated/Vencord/tree/main/src/plugins/whoReacted) | Discord (Vencord plugin) | While this is enabled, clicking a reacting user's avatar will open their profile instead of adding the reaction |
-| 1234 | [WhosWatching](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/whosWatching) | Discord (Equicord plugin) | Show spectators under screenshare panel |
-| 1235 | [WigglyText](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/wigglyText) | Discord (Equicord plugin) | Animation intensity in px |
-| 1236 | [win95-themes](https://github.com/ricewind012/win95-themes) | Discord | A collection of faithful Windows 95-styled themes for web apps |
-| 1237 | [Windots](https://github.com/wein1m/Windots) | Discord | Dotfiles for windows. contains PowerShell, Wezterm, GlazeWM, YASB, and other cool things. |
-| 1238 | [Windows-11-Customization](https://github.com/abdullah-al-faahim/Windows-11-Customization) | ≈ Built-in features | A curated collection of configurations and resources to transform Windows 11. It includes setups |
-| 1239 | [Windows-Fluent-Theme-for-Discord](https://github.com/Tech5G5G/Windows-Fluent-Theme-for-Discord) | Discord | My version of a theme by Tako to make Discord align with the design principles of Windows 11 |
-| 1240 | [WitcherCord](https://github.com/jadeonking/WitcherCord) | Discord | A theme based off Witcher 3 and a "Dusky" theme! Also big thank you to Beard Design for his contributions to the Better Discord community! * |
-| 1241 | [WizardUI](https://github.com/GoldenLys/WizardUI) | Discord | An amazing fully customizable BetterDiscord theme with many addons, made with 💖 by NEBULYS. |
-| 1242 | [wpmTracker](https://github.com/Primeeex/wpmTracker) | Discord | a vencord plugin that adds a wpm counter so you know how fast youre typing |
-| 1243 | [WriteUpperCase](https://github.com/KrstlSkll69/WriteUpperCase) | Discord | Changes the first Letter of each Sentence in Message Inputs to Uppercase |
-| 1244 | [WriteUpperCase](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/writeUpperCase) | Discord (Equicord plugin) | Strings not to capitilise (seperate with a comma) |
-| 1245 | [xp-discord-theme](https://github.com/Saltssaumure/xp-discord-theme) | Discord | A Windows XP style Discord theme. |
-| 1246 | [xp2-discord-theme](https://github.com/Saltssaumure/xp2-discord-theme) | Discord | A(nother) Windows XP style Discord theme. |
-| 1247 | [XSOverlay](https://github.com/Vendicated/Vencord/tree/main/src/plugins/xsOverlay) | Discord (Vencord plugin) | Websocket port |
-| 1248 | [YABDP4Nitro](https://github.com/riolubruh/YABDP4Nitro) | ≈ Built-in features | Yet Another BetterDiscord Plugin for Nitro features. Unlock screensharing modes, use cross-server |
-| 1249 | [YodaTheme](https://github.com/Amsterdam-gov/YodaTheme) | ≈ Built-in features | A better discord theme made by big yoda |
-| 1250 | [YoRHA-UI-BetterDiscord](https://github.com/accrazed/YoRHA-UI-BetterDiscord) | Discord | Better Discord theme based around NieR: Automata's Menu UI |
-| 1251 | [youputdesk-player](https://github.com/justleadup/youputdesk-player) | ≈ Built-in features | Youputdesk Player: Polished Themes and Playback for Discord |
-| 1252 | [youtubeMusicControls](https://github.com/cxntered/youtubeMusicControls) | Discord | 🎵 A Vencord plugin that adds a YouTube Music player above the account panel |
-| 1253 | [ytMusic-RPC](https://github.com/Louchatfroff/ytMusic-RPC) | Discord | A simple RPC youtube music using vencord as its server ! |
-| 1254 | [zedcord](https://github.com/refact0r/zedcord) | ≈ Built-in features | discord, but it's zed-themed |
-| 1255 | [zelk](https://github.com/schnensch0/zelk) | Discord | discord theme inspired by zorin |
-| 1256 | [zelk-for-enmity](https://github.com/singlekeycap/zelk-for-enmity) | Discord | Repository for Zelk by schnensch remade by SingleKeycap#2107 |
-| 1257 | [ZipPreview](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/zipPreview) | Discord (Equicord plugin) | Previews ZIP contents inside file attachments. |
+| 996 | [SpotifyShareCommands](https://github.com/Vendicated/Vencord/tree/main/src/plugins/spotifyShareCommands) | Discord (Vencord plugin) | Share your current Spotify track, album or artist via slash command (/track, /album, /artist) |
+| 997 | [Squared](https://github.com/MiniDiscordThemes/Squared) | Discord | A theme to square all circles in Discord with adjustable corner roundness. |
+| 998 | [Sqyrl-Discord-theme](https://github.com/LouisPhilippeHeon/Sqyrl-Discord-theme) | Discord | Discord add-on |
+| 999 | [ST-Basic-Discord-Layout-Theme](https://github.com/IceFog72/ST-Basic-Discord-Layout-Theme) | ≈ Built-in features | Basic Discord layout theme for SillyTavern |
+| 1000 | [st-discord-inspired](https://github.com/nyxkrage/st-discord-inspired) | ≈ Built-in features | Discord Inspired Theme for SillyTavern |
+| 1001 | [StartupTimings](https://github.com/Vendicated/Vencord/tree/main/src/plugins/startupTimings) | Discord (Vencord plugin) | Adds Startup Timings to the Settings menu |
+| 1002 | [statistic-counter](https://github.com/GriefMoDz/statistic-counter) | Discord | A Replugged plug-in that has been ported from Powercord which introduces an interchangeable statistic counter in-between the home button and |
+| 1003 | [StatusPresets](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/statusPresets) | Discord (Equicord plugin) | Status Presets |
+| 1004 | [StatusWhileActive](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/statusWhileActive.desktop) | Discord (Equicord plugin) | Status to set while in a voice channel. |
+| 1005 | [Steamcord](https://github.com/Necrosiak/Steamcord) | Discord | Discord in Steam Gaming Mode: voice, DMs, servers and screen sharing. A Decky Loader plugin for Steam Deck, Steam Machine, Bazzite, SteamOS |
+| 1006 | [SteamStatusSync](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/steamStatusSync) | Discord (Equicord plugin) | Steam status when on Online |
+| 1007 | [StickerBlocker](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/stickerBlocker) | Discord (Equicord plugin) | Whether to show a snazzy cat gif |
+| 1008 | [StickerPaste](https://github.com/Vendicated/Vencord/tree/main/src/plugins/stickerPaste) | Discord (Vencord plugin) | Makes picking a sticker in the sticker picker insert it into the chatbox instead of instantly sending |
+| 1009 | [StickerSnatcher](https://github.com/ImTheSquid/StickerSnatcher) | Discord | A simple plugin for copying and saving stickers. |
+| 1010 | [StopAutoUnread](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/stopAutoUnread) | Discord (Equicord plugin) | Discord (Equicord plugin) add-on |
+| 1011 | [StopDiscordTracking](https://github.com/Tibladar/StopDiscordTracking) | Discord | BetterDiscord Plugin for stopping Discord tracking |
+| 1012 | [Streak-Tracker-for-Discord](https://github.com/TermitJs/Streak-Tracker-for-Discord) | Discord | 🔥 Discord streak tracker with epic animations & leaderboard Like TikTok/Snapchat |
+| 1013 | [Streaks](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/streaks) | Discord (Equicord plugin) | Shows a streak next to a user when you exchange DMs with them on consecutive days. |
+| 1014 | [StreamerModeOnStream](https://github.com/Vendicated/Vencord/tree/main/src/plugins/streamerModeOnStream) | Discord (Vencord plugin) | Automatically enables streamer mode when you start streaming in Discord |
+| 1015 | [StreamingCodecDisabler](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/streamingCodecDisabler) | Discord (Equicord plugin) | Make Discord not consider using AV1 for streaming and cameras. |
+| 1016 | [StreamQuality](https://github.com/arakirae/StreamQuality) | Discord | Vencord plugin that keeps your Discord screen share at the quality you choose. |
+| 1017 | [stremio-enhanced](https://github.com/REVENGE977/stremio-enhanced) | ≈ Built-in features | A customizable community-made Stremio desktop client with embedded libmpv, built-in plugin & theme |
+| 1018 | [sunbird](https://github.com/sunbird-tools/sunbird) | Discord | Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker) |
+| 1019 | [SuperReactionTweaks](https://github.com/Vendicated/Vencord/tree/main/src/plugins/superReactionTweaks) | Discord (Vencord plugin) | Reaction picker will default to Super Reactions |
+| 1020 | [surCord](https://github.com/SlippingGittys-Discord-Themes/surCord) | Discord | A Discord Theme inspired by macOS & Human Interface Guidelines. |
+| 1021 | [SwarlexManager](https://github.com/swarlex/SwarlexManager) | Discord | One control center for Windows: Vencord, Spicetify and Millennium mods plus app installs, updates, cleanup and startup apps - from a single |
+| 1022 | [synology-chatplus-desktop](https://github.com/Swiph3l/synology-chatplus-desktop) | ≈ Built-in features | Unofficial GPL-3.0 messaging client for Synology ChatPlus and Synology Chat on Windows, macOS and |
+| 1023 | [synthesis-discord-theme](https://github.com/Saltssaumure/synthesis-discord-theme) | Discord | A vibrant neon synthwave Discord theme. |
+| 1024 | [system24](https://github.com/refact0r/system24) | Discord | a tui-style discord theme |
+| 1025 | [SystemColor](https://github.com/MiniDiscordThemes/SystemColor) | Discord | Recolours Discord based on your system colour. |
+| 1026 | [T1Nstereo](https://github.com/tinguy1/T1Nstereo) | Discord | best stereo plugin for better discord |
+| 1027 | [TalkInReverse](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/talkInReverse) | Discord (Equicord plugin) | Reverses the message content before sending it. |
+| 1028 | [teams-but-actually-good](https://github.com/LeonimusTTV/teams-but-actually-good) | ≈ Built-in features | The Vencord but for Teams |
+| 1029 | [template-discord-theme](https://github.com/Saltssaumure/template-discord-theme) | Discord | Template for Salt's Discord themes. |
+| 1030 | [tenorGifSearch](https://github.com/Lunascaped/tenorGifSearch) | ≈ Built-in features | A Vencord plugin to allow usage of Tenor on Discord after the API shutdown. |
+| 1031 | [text-to-emoji](https://github.com/Nimplex/text-to-emoji) | Discord | Powercord plugin. Changes the text into emoji. |
+| 1032 | [TextReplace](https://github.com/Vendicated/Vencord/tree/main/src/plugins/textReplace) | Discord (Vencord plugin) | Rules for replacing text using string matching. |
+| 1033 | [Theme](https://github.com/Krazytrain/Theme) | Discord | Discord add-on |
+| 1034 | [Theme-Color-Switcher](https://github.com/HzzH-Tools/Theme-Color-Switcher) | Discord | Switch The Theme Color to Troll Discord Tool |
+| 1035 | [Theme-Fonts](https://github.com/Rairof/Theme-Fonts) | ≈ Built-in features | A simple repository that contains most Discord Theme Fonts in one place in an organised manner. |
+| 1036 | [Theme-Song-Discord-Bot](https://github.com/Adamo-O/Theme-Song-Discord-Bot) | ≈ Built-in features | Discord Bot that plays a unique theme song for each user when they enter a voice channel. |
+| 1037 | [theme-template](https://github.com/replugged-org/theme-template) | Discord | Theme template for Replugged |
+| 1038 | [ThemeAttributes](https://github.com/Vendicated/Vencord/tree/main/src/plugins/themeAttributes) | Discord (Vencord plugin) | Adds data attributes to various elements for theming purposes |
+| 1039 | [ThemeCord](https://github.com/Theme-Cord/ThemeCord) | Discord | ThemeCord is a lightweight application developed by ThemeCord that allows users to customize the appearance of their Discord client using cu |
+| 1040 | [themed-obsidian-discord-rpc](https://github.com/Mouadhbendjedidi/themed-obsidian-discord-rpc) | ≈ Built-in features | A Customizable Obsidian discord RPC |
+| 1041 | [ThemeLibrary](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/themeLibrary) | Discord (Equicord plugin) | A library of themes for Vencord. |
+| 1042 | [Themelings](https://github.com/nexpid/Themelings) | ≈ Built-in features | A repo that tracks the Discord Android app's code, color and icon changes. |
+| 1043 | [ThemePreview](https://github.com/Gibbu/ThemePreview) | ≈ Built-in features | Quick preview for Discord themes. |
+| 1044 | [themer.js](https://github.com/themoonisacheese/themer.js) | Discord | A JS WebApp to generate simple BetterDiscord themes |
+| 1045 | [themes](https://github.com/lunaberryyyy/themes) | Discord | Vencord/Betterdiscord theme to make discord look more like as it should using discord 2021 design principles |
+| 1046 | [themes](https://github.com/AutumnVN/themes) | Discord | vencord css |
+| 1047 | [TidalEmbeds](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/tidalEmbeds) | Discord (Equicord plugin) | Embeds TIDAL songs to make them playable in Discord. |
+| 1048 | [timestamp-tweaks](https://github.com/MEWPASCO/timestamp-tweaks) | Discord | Timestamp Tweaks for Discord - BetterDiscord / Vencord |
+| 1049 | [TimezoneDB](https://github.com/rushiiMachine/TimezoneDB) | Discord | The backend of the Aliucord/Vencord's Timezones plugins |
+| 1050 | [Timezones](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/timezones) | Discord (Equicord plugin) | Show your own timezone in profiles and message headers |
+| 1051 | [Title](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/title) | Discord (Equicord plugin) | Window title prefix |
+| 1052 | [ToastNotifications](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/toastNotifications) | Discord (Equicord plugin) | The position of the toast notification. |
+| 1053 | [ToggleVideoBind](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/toggleVideoBind) | Discord (Equicord plugin) | The key to toggle webcam when pressed. |
+| 1054 | [Tokyo-Night](https://github.com/ashtrath/Tokyo-Night) | Discord | A clean, dark Discord theme that celebrates the lights of Downtown Tokyo at night. |
+| 1055 | [Tokyo-Night-Linux](https://github.com/stronk-dev/Tokyo-Night-Linux) | ≈ Built-in features | Dark theme for i3+polybar, sway+waybar, rofi, GTK, spotify and Discord based on the Tokyo Night |
+| 1056 | [tomodachi-narrator](https://github.com/realmxrza/tomodachi-narrator) | Discord | Tomodachi Life VC narrator for Vencord |
+| 1057 | [tone-indicators](https://github.com/asportnoy/tone-indicators) | Discord | Adds a tooltip to tone indicators in messages to show what they mean |
+| 1058 | [ToneIndicators](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/toneIndicators) | Discord (Equicord plugin) | Prefix character(s) for tone indicators. |
+| 1059 | [toxicity](https://github.com/ItzKernel/toxicity) | Discord | perfect Powercord plugin for shitposters |
+| 1060 | [Translate](https://github.com/Vendicated/Vencord/tree/main/src/plugins/translate) | Discord (Vencord plugin) | Translate messages with Google Translate, DeepL or Kagi. |
+| 1061 | [Translate+](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/translatePlus) | Discord (Equicord plugin) | Vencord's translate plugin but with support for artistic languages! |
+| 1062 | [TranslatorPlus](https://github.com/isimsizman09/TranslatorPlus) | Discord | A BetterDiscord translation plugin with incoming/outgoing auto-translate, live preview, channel overrides, and Google/Groq/OpenRouter suppor |
+| 1063 | [Translucence](https://github.com/CapnKitten/Translucence) | Discord | A translucent/frosted glass theme for Discord |
+| 1064 | [TranslucencePlus](https://github.com/MeowIce/TranslucencePlus) | Discord | A transparent theme for BetterDiscord. Modded by MeowIce. |
+| 1065 | [TranslucentSide](https://github.com/sdhEmily/TranslucentSide) | Discord | Makes Discords sidebar translucent while keeping the feel of the stock theme. |
+| 1066 | [TriviaAI](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/triviaAI) | Discord (Equicord plugin) | A plugin that helps you answer trivia questions using AI. |
+| 1067 | [TrustMeBro](https://github.com/BoccchiChan/TrustMeBro) | Discord | Bypass Discord’s age verification required under the UK Online Safety Act. |
+| 1068 | [TSN_Misono](https://github.com/Ascellayn/TSN_Misono) | Discord | ... at long last the world was ready for it. The resurrection of Flashcord, the world's now NEW most advanced, complex and feature rich Disc |
+| 1069 | [Tutorial](https://github.com/DiscordStyles/Tutorial) | ≈ Built-in features | Tutorial on how to install themes for both BetterDiscord, Replugged, Vencord |
+| 1070 | [twemoji-everywhere](https://github.com/asportnoy/twemoji-everywhere) | Discord | Replace unicode emojis throughout Discord with Twemoji |
+| 1071 | [TypingIndicator](https://github.com/Vendicated/Vencord/tree/main/src/plugins/typingIndicator) | Discord (Vencord plugin) | Whether to show the typing indicator for the currently selected channel |
+| 1072 | [TypingIndicators](https://github.com/ItzMeShadow999/TypingIndicators) | Discord | Shows other users' custom typing indicators (emojis, status word, animation) in Discord's native typing bar. Works as a userplugin for Venco |
+| 1073 | [TypingTweaks](https://github.com/Vendicated/Vencord/tree/main/src/plugins/typingTweaks) | Discord (Vencord plugin) | Show avatars in the typing indicator |
+| 1074 | [Ubuntu-Yaru-BD-theme](https://github.com/2Framesgh/Ubuntu-Yaru-BD-theme) | Discord | A Better Discord theme inspired by Ubuntu's Yaru theme, and to make the client match the theme of Ubuntu |
+| 1075 | [uncompressed-discord-images](https://github.com/Knewest/uncompressed-discord-images) | Discord | Discord's solution to previewing images is awful so by changing 'media.discordapp.net' links to 'cdn.discordapp.com' links, we will no longe |
+| 1076 | [UnicodeFractions](https://github.com/quincynyan/UnicodeFractions) | Discord | Create Unicode fractions with any numerator and denominator |
+| 1077 | [Unindent](https://github.com/Vendicated/Vencord/tree/main/src/plugins/unindent) | Discord (Vencord plugin) | Trims leading indentation from codeblocks |
+| 1078 | [UnitConverter](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/unitConverter) | Discord (Equicord plugin) | the units you use and want things converted to. defaults to imperial |
+| 1079 | [UniversalMention](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/universalMention) | Discord (Equicord plugin) | Mention users from any server, not just the current one |
+| 1080 | [UnlimitedAccounts](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/unlimitedAccounts) | Discord (Equicord plugin) | Number of accounts that can be added, or 0 for no limit |
+| 1081 | [UnlockedAvatarZoom](https://github.com/Vendicated/Vencord/tree/main/src/plugins/unlockedAvatarZoom) | Discord (Vencord plugin) | Zoom multiplier |
+| 1082 | [UnofficialBetterDiscordPlugins](https://github.com/RIVAEROS/UnofficialBetterDiscordPlugins) | ≈ Built-in features | For plugins that aren't accepted as official plugins. If you use any of these, do not go to the |
+| 1083 | [UnreadCountBadge](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/unreadBadgeCount) | Discord (Equicord plugin) | Show unread count on muted channels |
+| 1084 | [unshittify-discord](https://github.com/MaiRiosIPla/unshittify-discord) | ≈ Built-in features | A css discord theme to keep the modern design, while fixing most of its mistakes. |
+| 1085 | [UnsuppressEmbeds](https://github.com/Vendicated/Vencord/tree/main/src/plugins/unsuppressEmbeds) | Discord (Vencord plugin) | Allows you to unsuppress embeds in messages |
+| 1086 | [Update-Install](https://github.com/OnCloud125252/Update-Install) | Discord | UpdateInstall is a tool designed to simplify the process of installing or updating applications on Linux. It reduces the need for complex co |
+| 1087 | [upload-commands](https://github.com/qwerty-mods/upload-commands) | Discord | Powercord Plugin to upload images and files by command |
+| 1088 | [uploadToCloud](https://github.com/RazerMoon/uploadToCloud) | Discord | Upload files to the cloud |
+| 1089 | [UrlHighlighter](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/urlHighlighter) | Discord (Equicord plugin) | URL patterns to highlight using glob patterns. |
+| 1090 | [UserMessagesPronouns](https://github.com/Vendicated/Vencord/tree/main/src/plugins/userMessagesPronouns) | Discord (Vencord plugin) | Adds pronouns to chat user messages |
+| 1091 | [UsernameHistory](https://github.com/bns34/UsernameHistory) | Discord | BetterDiscord plugin to keep track of your friends' previous usernames. |
+| 1092 | [userNotifs](https://github.com/RazerMoon/userNotifs) | Discord | Shows a notification when a specified user sends a message |
+| 1093 | [UserPFP](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/userpfp) | Discord (Equicord plugin) | Override server avatars with custom avatars or the default user avatar if no custom avatar is set. |
+| 1094 | [UserpluginInstaller](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/userpluginInstaller.dev) | Discord (Equicord plugin) | Comma separated list of channels where the Install Plugin button should be displayed. It is always displayed in the Vencord Userplugin chann |
+| 1095 | [userplugins](https://github.com/AutumnVN/userplugins) | Discord | vencord userplugins |
+| 1096 | [UserRadar](https://github.com/k1ng0p/UserRadar) | Discord | A Vencord plugin that notifies you whenever someone on your watchlist does anything on Discord. |
+| 1097 | [UserVoiceShow](https://github.com/Vendicated/Vencord/tree/main/src/plugins/userVoiceShow) | Discord (Vencord plugin) | Show a user's Voice Channel indicator in their profile next to the name |
+| 1098 | [valenced-plugin-template](https://github.com/Valenced/valenced-plugin-template) | ≈ Built-in features | Plugin and theme template for Valenced. A client modification for Discord mobile. |
+| 1099 | [ValidReply](https://github.com/Vendicated/Vencord/tree/main/src/plugins/validReply) | Discord (Vencord plugin) | Discord (Vencord plugin) add-on |
+| 1100 | [ValidUser](https://github.com/js6pak/ValidUser) | Discord | Fixes an issue where mentions sometimes become invalid-user |
+| 1101 | [ValidUser](https://github.com/Vendicated/Vencord/tree/main/src/plugins/validUser) | Discord (Vencord plugin) | Active Developer |
+| 1102 | [vAnalyzer](https://github.com/nay-cat/vAnalyzer) | Discord | A Vencord plugin that bundles multiple security and reputation analyzers into Discord, letting you inspect links, invites, files, and profil |
+| 1103 | [vaporwave](https://github.com/jadek9/vaporwave) | Discord | A BetterDiscord Theme |
+| 1104 | [vc-accentTheme](https://github.com/nexpid/vc-accentTheme) | Discord | Syncs Discord's appearance with your desktop |
+| 1105 | [VC-BlurMediasToggle](https://github.com/Walkoud/VC-BlurMediasToggle) | Discord | Vencord plugin to blur all medias & install auto ✅ |
+| 1106 | [vc-Boo](https://github.com/ve-i/vc-Boo) | Discord | A simple Vencord plugin to hopefully avoid ghosting friends.. |
+| 1107 | [vc-copyMentions](https://github.com/naystie/vc-copyMentions) | Discord | Vencord CopyMentions user plugin |
+| 1108 | [vc-disableCompression](https://github.com/Zv-yz/vc-disableCompression) | Discord | Discord add-on |
+| 1109 | [vc-easy-userplugins-updater](https://github.com/oto-lab/vc-easy-userplugins-updater) | Discord | Vencord userplugin updater. |
+| 1110 | [vc-hide-servers](https://github.com/omnifaced/vc-hide-servers) | Discord | Vencord plugin that provides a feature for hiding servers |
+| 1111 | [vc-junkCleanup](https://github.com/Sqaaakoi/vc-junkCleanup) | Discord | Debloater plugin for Vencord |
+| 1112 | [vc-lastOnline](https://github.com/naystie/vc-lastOnline) | Discord | Vencord LastOnline user plugin |
+| 1113 | [vc-newPluginsManager](https://github.com/Sqaaakoi/vc-newPluginsManager) | Discord | Utility that notifies you when new plugins are added to Vencord |
+| 1114 | [vc-playTime](https://github.com/naystie/vc-playTime) | Discord | Vencord PlayTime user plugin |
+| 1115 | [vc-questComplete](https://github.com/zaher-neon/vc-questComplete) | Discord | QuestComplete is a Vencord plugin that adds a “Spoof” button to the Quests tab in Discord, allowing you to complete quests without having to |
+| 1116 | [vc-snippets](https://github.com/KrstlSkll69/vc-snippets) | Discord | Some of my CSS Snippets |
+| 1117 | [vc-songSpotlight](https://github.com/nexpid/vc-songSpotlight) | Discord | Lets you pin songs to your Discord profile |
+| 1118 | [vc-stalker-plugin](https://github.com/zastlx/vc-stalker-plugin) | ≈ Built-in features | A Vencord plugin for delusional users who want to stalk people on discord. |
+| 1119 | [vc-streamZoomFill](https://github.com/naystie/vc-streamZoomFill) | Discord | Vencord StreamZoomFill user plugin |
+| 1120 | [VC-StupidText](https://github.com/Jiuuc/VC-StupidText) | Discord | Stupid text for Vencord |
+| 1121 | [VC-Themes](https://github.com/BIurple/VC-Themes) | Discord | Vencord themes that I personally use mainly including the restoration of some Old UI Elements |
+| 1122 | [vc-voiceLeveler](https://github.com/naystie/vc-voiceLeveler) | Discord | Vencord VoiceLeveler user plugin |
+| 1123 | [vc-youtubeMusicControls](https://github.com/BlainBlain/vc-youtubeMusicControls) | Discord | Vencord plugin to control YouTube Music from Discord with synchronized lyrics. |
+| 1124 | [VcNarrator](https://github.com/Vendicated/Vencord/tree/main/src/plugins/vcNarrator) | Discord (Vencord plugin) | Announces when users join, leave, or move voice channels via narrator |
+| 1125 | [VCPanelSettings](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/vcPanelSettings) | Discord (Equicord plugin) | Automatically uncollapse voice settings by default |
+| 1126 | [vcTimer](https://github.com/RazerMoon/vcTimer) | Discord | Shows how much time has passed since you joined a voice channel. |
+| 1127 | [VCUserPluginsInstaller](https://github.com/chunkbanned/VCUserPluginsInstaller) | Discord | This script will help people install custom plugins to Vencord. |
+| 1128 | [veil](https://github.com/grngxd/veil) | Discord | script based client mod for Discord |
+| 1129 | [venbot](https://github.com/Vencord/venbot) | ≈ Built-in features | Bot used on our Discord Server |
+| 1130 | [Vencode](https://github.com/Lepo1sson/Vencode) | Discord | A Vencord plugins that's add a new files viewer |
+| 1131 | [vencord](https://github.com/SL4F/vencord) | Discord | A collection of my Vencord plugins and themes |
+| 1132 | [vencord-activity-tracker](https://github.com/Ondra-D/vencord-activity-tracker) | Discord | Vencord userplugin for Discord that logs and displays user presence changes (online/idle/dnd/offline), typing, and activity updates via an i |
+| 1133 | [Vencord-ai-plugin](https://github.com/TheRealMagyar/Vencord-ai-plugin) | Discord | Local Grok (xAI), Codex (OpenAI / ChatGPT), or a custom local / API endpoint (OpenAI- or Anthropic-compatible) inside Discord. Grok and Code |
+| 1134 | [vencord-animated-Status](https://github.com/shxdes69/vencord-animated-Status) | Discord | as name says |
+| 1135 | [vencord-antirickroll](https://github.com/schmayterling/vencord-antirickroll) | Discord | prevents you from clicking rickroll |
+| 1136 | [vencord-autopatcher](https://github.com/CyberKird/vencord-autopatcher) | Discord | Auto-downloads latest Vencord installer from GitHub, patches Discord, and launches it. Never manually re-run Vencord after Discord updates a |
+| 1137 | [vencord-base64-decoder](https://github.com/ThePirateStoner/vencord-base64-decoder) | Discord | Simple vencord plugin for decoding base64 messages in discord |
+| 1138 | [vencord-buttplugio](https://github.com/maplefluff/vencord-buttplugio) | ≈ Built-in features | a vencord (discord client mod) plugin that lets you send vibrations to certain toys, using |
+| 1139 | [Vencord-Custom-Updater](https://github.com/JumbleBumble/Vencord-Custom-Updater) | Discord | A simple Vencord auto-updater for Windows that keeps Vencord updated without removing your custom plugins. |
+| 1140 | [vencord-E2EE](https://github.com/tobi437a/vencord-E2EE) | Discord | End-to-end encryption for Discord DMs, implemented as a Vencord plugin. |
+| 1141 | [Vencord-FakeDeafen](https://github.com/hyyven/Vencord-FakeDeafen) | Discord | Adds a button to fake deafen yourself in voice channels. When enabled, you appear deafened and muted to others, but you can still hear and s |
+| 1142 | [vencord-FakeMuteDeafenLab](https://github.com/hoho087/vencord-FakeMuteDeafenLab) | Discord | You can fake mute/deafen yourself that applies serverside, mute/deafen appears but you will be able to hear/speak |
+| 1143 | [vencord-gpubinder](https://github.com/UnClide/vencord-gpubinder) | Discord | Vencord plugin: Force Discord to use specific GPU and keep setting after updates |
+| 1144 | [vencord-KeywordNotify](https://github.com/camila314/vencord-KeywordNotify) | ≈ Built-in features | Vencord third-party plugin to "ping" the user if a message matches custom regular expressions |
+| 1145 | [Vencord-Launcher](https://github.com/MeguminSama/Vencord-Launcher) | Discord | A convenient launcher for Vencord. Say goodbye to patching Discord every update! |
+| 1146 | [Vencord-Launcher](https://github.com/Wuerfelhusten/Vencord-Launcher) | Discord | Discord add-on |
+| 1147 | [vencord-plugin](https://github.com/Stalkly/vencord-plugin) | Discord | 🌸 A Vencord userplugin that seamlessly integrates Stalkly stats, activity charts, and top contacts directly into Discord profile UI. |
+| 1148 | [Vencord-Plugs](https://github.com/Nelson728/Vencord-Plugs) | Discord | My own little libary |
+| 1149 | [vencord-signature](https://github.com/IMXNOOBX/vencord-signature) | Discord | This is a plugin for vencord that adds signatures for your messages, you wont find it in the plugins directory as the request has been denie |
+| 1150 | [vencord-theme](https://github.com/lennmoe/vencord-theme) | Discord | A transparent Vencord theme that uses your own image as the Discord background |
+| 1151 | [vencord-themes](https://github.com/NSPC911/vencord-themes) | Discord | repository of vencord themes i use and have modified |
+| 1152 | [vencord-themes](https://github.com/Silenc3IsGold3n/vencord-themes) | Discord | customized themes for use in vencord/vesktop |
+| 1153 | [Vencord-Tools-Plugins-Pack-Custom-Themes-Utilities-Guides-for-Discord-Enhancemen](https://github.com/somer-100png/Vencord-Tools-Plugins-Pack-Custom-Themes-Utilities-Guides-for-Discord-Enhancement) | Discord | Collection of Vencord tools, plugins, themes and guides. Safe, open-source enhancements for Discord: customization, UI tweaks, utility scrip |
+| 1154 | [vencord-userplugins](https://github.com/naystie/vencord-userplugins) | Discord | all my vencord user plugins in one place |
+| 1155 | [vencord-userplugins](https://github.com/zaher-neon/vencord-userplugins) | Discord | My vencord plugins/mods, dont forget to leave a Star ⭐ |
+| 1156 | [vencord-userplugins](https://github.com/Its2Factor/vencord-userplugins) | Discord | 🔌 My userplugins for Vencord |
+| 1157 | [vencord-voice-panel](https://github.com/AkashAppari/vencord-voice-panel) | Discord | Vencord userplugin: live member list of the voice channel you are in, docked above the account panel, with a join/leave log |
+| 1158 | [vencord-wakatime](https://github.com/wakatime/vencord-wakatime) | Discord | Vencord plugin for automatic time tracking and stats about your Discord usage |
+| 1159 | [vencord-whos-watching](https://github.com/fres621/vencord-whos-watching) | ≈ Built-in features | Vencord userplugin -- WhosWatching |
+| 1160 | [vencord.dev](https://github.com/Vencord/vencord.dev) | ≈ Built-in features | Vencord's official website |
+| 1161 | [Vencord_Themes](https://github.com/gyozagames01/Vencord_Themes) | Discord | Custom Vencord themes inspired by popular anime. This collection features vibrant layouts blending high-quality anime wallpapers with dynami |
+| 1162 | [VencordCustomScreenSharePreview](https://github.com/hzswdef/VencordCustomScreenSharePreview) | Discord | Vencord plugin that adds the ability to send a custom image as a preview for your screen share in Discord. |
+| 1163 | [VencordDBCPlugin](https://github.com/aiko-chan-ai/VencordDBCPlugin) | ≈ Built-in features | Vencord BotClient user plugin |
+| 1164 | [Vencorded](https://github.com/X1nto/Vencorded) | Discord | An experimental new epic Vencord installer |
+| 1165 | [VencordEX](https://github.com/t12lve/VencordEX) | Discord | VencordEX - Discord Auto-Patcher, Control Center and silent auto-updater written in Rust |
+| 1166 | [VencordInstaller](https://github.com/X1nto/VencordInstaller) | Discord | Kotlin multi-platform installer for Vencord |
+| 1167 | [VencordPlugins](https://github.com/VillainsRule/VencordPlugins) | Discord | a compilation of vencord plugins |
+| 1168 | [VencordPlugins](https://github.com/002-sans/VencordPlugins) | Discord | A lot of vencord plugins |
+| 1169 | [vencordStatusCountdown](https://github.com/mochienya/vencordStatusCountdown) | Discord | automatically updates your status to a countdown to a specified date |
+| 1170 | [VencordTheme](https://github.com/opbsd/VencordTheme) | Discord | Warm dark liquid-glass theme for Vencord desktop, with an optional local MP4 wallpaper plugin. |
+| 1171 | [VencordToolbox](https://github.com/Vendicated/Vencord/tree/main/src/plugins/vencordToolbox) | Discord (Vencord plugin) | Show the plugins menu in the toolbox |
+| 1172 | [VendettaThemes](https://github.com/Wizzy-TV/VendettaThemes) | ≈ Built-in features | Themes what i made for Discord's mobile modification called Vendetta. |
+| 1173 | [vendflare](https://github.com/ryanccn/vendflare) | Discord | Vencord backend on Cloudflare Workers |
+| 1174 | [Vendroid](https://github.com/Vencord/Vendroid) | ≈ Built-in features | Vencord Android app |
+| 1175 | [venmic](https://github.com/Vencord/venmic) | ≈ Built-in features | linux audio screenshare for discord (or any electron app) via pipewire |
+| 1176 | [venniepoints](https://github.com/Vencord/venniepoints) | ≈ Built-in features | A slightly terrible XP bot. |
+| 1177 | [VenPatch](https://github.com/PinkAvocadoDev/VenPatch) | Discord | A GTK 4 and Libadwaita GUI for Vencord installation and repair |
+| 1178 | [venpm](https://github.com/theokyr/venpm) | Discord | Vencord Plugin Manager - install and manage userplugins from JSON indexes |
+| 1179 | [ventex](https://github.com/vgskye/ventex) | ≈ Built-in features | vencord katex |
+| 1180 | [venVid](https://github.com/CaiCheng-Li/venVid) | Discord | Vencord plugin that automatically compresses, trims, and resizes oversized video uploads directly inside Discord using FFmpeg. |
+| 1181 | [Vertical-Spacious-Refresh](https://github.com/madmaxgrey/Vertical-Spacious-Refresh) | ≈ Built-in features | A theme to make the new discord UI more Spacious & Colorful |
+| 1182 | [veskforge](https://github.com/Microck/veskforge) | Discord | unofficial custom Vencord build manager for Vesktop. |
+| 1183 | [Vesktop](https://github.com/Vencord/Vesktop) | ≈ Built-in features | Vesktop is a custom Discord App aiming to give you better performance and improve linux support |
+| 1184 | [vesktop-patches](https://github.com/Marukooh/vesktop-patches) | Discord | Fixes for Vesktop on Linux: blurry Go Live streams, own-audio bursts while streaming, venmic crash. One installer, pacman hooks re-apply aft |
+| 1185 | [VGUICord](https://github.com/dom1torii/VGUICord) | ≈ Built-in features | Previously discord16. VGUI inspired Discord theme. Tries to mimic the UI used by Steam and Valve |
+| 1186 | [videoBackground](https://github.com/Fuguu/videoBackground) | ≈ Built-in features | Video background plugin for BetterDiscord |
+| 1187 | [ViewIcons](https://github.com/Vendicated/Vencord/tree/main/src/plugins/viewIcons) | Discord (Vencord plugin) | Choose the image format to use for non-animated images. Animated images will always use .webp |
+| 1188 | [ViewRaw](https://github.com/Vendicated/Vencord/tree/main/src/plugins/viewRaw) | Discord (Vencord plugin) | Change the button to view the raw content/data of any message. |
+| 1189 | [Villager-Bot](https://github.com/Iapetus-11/Villager-Bot) | ≈ Built-in features | The code behind Villager Bot, a multipurpose Minecraft-themed Discord bot |
+| 1190 | [vim-mode](https://github.com/pk-vishnu/vim-mode) | Discord | Vim Plugin for Vencord |
+| 1191 | [VimCord](https://github.com/CyR1en/VimCord) | Discord | A BetterDiscord plugin that brings Vim-style navigation and link hinting to Discord. |
+| 1192 | [Vimcord](https://github.com/gustintino/Vimcord) | Discord | Discord add-on |
+| 1193 | [Visual-Studio-Code-BD-theme](https://github.com/Xhylo/Visual-Studio-Code-BD-theme) | ≈ Built-in features | This is a BetterDiscord theme based off Visual Studio Code design. |
+| 1194 | [VIVIMUSIC_XTEN](https://github.com/Archimetrix/VIVIMUSIC_XTEN) | ≈ Built-in features | An Extension For YTMUSIC with support of synced lyrics , Spotify Canvas and apple music animated |
+| 1195 | [vlast-phone](https://github.com/torchizm/vlast-phone) | ≈ Built-in features | QB-Phone iOS Theme made by TORCHIZM for discord.gg/vlast |
+| 1196 | [voice-chat-utilities](https://github.com/dutake/voice-chat-utilities) | Discord | Discord add-on |
+| 1197 | [Voice-Control-Plus](https://github.com/isamain/Voice-Control-Plus) | Discord | it allows you to automatically disconnect, mute, deafen the person you choose from the audio channel at all times |
+| 1198 | [Voicebox](https://github.com/MinVT-dev/Voicebox) | Discord | Vencord plugin for consensual gag and restriction roleplay on Discord |
+| 1199 | [VoiceButtons](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceButtons) | Discord (Equicord plugin) | Quickly DM, mute, or deafen any user right from the voice-call panel. |
+| 1200 | [VoiceChannelLog](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceChannelLog) | Discord (Equicord plugin) | Logs voice channel activity including joins, leaves, soundboard, mute, camera, screenshare, and more. |
+| 1201 | [VoiceChatDoubleClick](https://github.com/Vendicated/Vencord/tree/main/src/plugins/vcDoubleClick) | Discord (Vencord plugin) | Join voice chats via double click instead of single click |
+| 1202 | [VoiceChatUtilities](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceChatUtils) | Discord (Equicord plugin) | Amount of API actions to perform before waiting (to avoid rate limits) |
+| 1203 | [VoiceDownload](https://github.com/Vendicated/Vencord/tree/main/src/plugins/voiceDownload) | Discord (Vencord plugin) | Adds a download to voice messages. (Opens a new browser tab) |
+| 1204 | [VoiceJoinMessages](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceJoinMessages) | Discord (Equicord plugin) | Recieve notifications in your friends' DMs when they join a voice channel |
+| 1205 | [VoiceMessages](https://github.com/Vendicated/Vencord/tree/main/src/plugins/voiceMessages) | Discord (Vencord plugin) | Allows you to send voice messages like on mobile. To do so, right click the upload button and click Send Voice Message |
+| 1206 | [VoiceMessagesInBackground](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceMessagesInBackground) | Discord (Equicord plugin) | Keeps voice messages playing across chats with a synchronized mini player. |
+| 1207 | [VoiceMessageTranscriber](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceMessageTranscriber.desktop) | Discord (Equicord plugin) | On-device transcriptions for voice messages powered by Whisper |
+| 1208 | [VoiceRadar-Discord](https://github.com/MrTopQ/VoiceRadar-Discord) | Discord | Vencord plugin that remembers everyone you shared a voice channel with and shows where they are now: follow someone, join with the mic alrea |
+| 1209 | [VoiceRejoin](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceRejoin) | Discord (Equicord plugin) | Set Delay before rejoining voice channel. |
+| 1210 | [VoiceStats](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceStats) | Discord (Equicord plugin) | Shows how long you've spent in voice with each user in their profile |
+| 1211 | [VoiceTimeMachine](https://github.com/n3k4a-Edu/VoiceTimeMachine) | ≈ Built-in features | Go back to any moment of a Discord voice call. Instant replay, call recorder, per-person timeline |
+| 1212 | [VolumeBooster](https://github.com/Vendicated/Vencord/tree/main/src/plugins/volumeBooster) | Discord (Vencord plugin) | Volume Multiplier |
+| 1213 | [VRSpoof](https://github.com/aurickk/VRSpoof) | Discord | Vencord plugin that spoofs your Discord session as a VR client. |
+| 1214 | [vundiscord](https://github.com/TetraSsky/vundiscord) | Discord | Full Undiscord userscript refactored for Vencord for bulk-deleting Discord messages |
+| 1215 | [w9x-discord-theme](https://github.com/Saltssaumure/w9x-discord-theme) | Discord | A Windows 9x style Discord theme. |
+| 1216 | [WaitForSlot](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/waitForSlot) | Discord (Equicord plugin) | Join the channel immediately instead of showing a notice. |
+| 1217 | [Wakapi-Discord](https://github.com/LoneDev6/Wakapi-Discord) | Discord | Wakapi Discord compatibility |
+| 1218 | [wal-discord](https://github.com/guglicap/wal-discord) | Discord | Generate Discord css from pywal colors |
+| 1219 | [walcord](https://github.com/Danrus1100/walcord) | Discord | Pywal themes for Vesktop |
+| 1220 | [WayAFKNext](https://github.com/MuffinTastic/WayAFKNext) | Discord | A Vencord plugin that fixes auto AFK functionality on Linux Wayland desktops. |
+| 1221 | [waybetter](https://www.npmjs.com/package/waybetter) | ≈ Built-in features | wayBetter: the framework for apps that run the apps you already use in a light native (Tauri) |
+| 1222 | [WebContextMenus](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webContextMenus.web) | Discord (Vencord plugin) | Add back the Discord context menus for images, links and the chat input bar |
+| 1223 | [WebCord](https://github.com/SpacingBat3/WebCord) | Discord | A Discord and SpaceBar :electron:-based client implemented without Discord API. |
+| 1224 | [WebKeybinds](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webKeybinds.web) | Discord (Vencord plugin) | Show the back/forward navigation buttons in the title bar. |
+| 1225 | [WebpackTarball](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/webpackTarball) | Discord (Equicord plugin) | Include patched modules |
+| 1226 | [WebPWA](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webPWA.browser) | Discord (Vencord plugin) | Imagine a place... |
+| 1227 | [WebRichPresence (arRPC)](https://github.com/Vendicated/Vencord/tree/main/src/plugins/arRPC.web) | Discord (Vencord plugin) | Client plugin for arRPC to enable RPC on Discord Web (experimental) |
+| 1228 | [WebScreenShare](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webScreenShare.browser) | Discord (Vencord plugin) | Content Hint |
+| 1229 | [WebScreenShareFixes](https://github.com/Vendicated/Vencord/tree/main/src/plugins/webScreenShareFixes.web) | Discord (Vencord plugin) | MAY CAUSE ISSUES! Enable the AV1 codec, preferred over H264 when your device can encode it in hardware. Should improve quality but may lead |
+| 1230 | [WhitelistedEmojis](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/whitelistedEmojis) | Discord (Equicord plugin) | Hide default Unicode emojis from the autocomplete unless whitelisted. |
+| 1231 | [WhoReacted](https://github.com/js6pak/WhoReacted) | Discord | See the avatars of the users who reacted to a message |
+| 1232 | [WhoReacted](https://github.com/Vendicated/Vencord/tree/main/src/plugins/whoReacted) | Discord (Vencord plugin) | While this is enabled, clicking a reacting user's avatar will open their profile instead of adding the reaction |
+| 1233 | [WhosWatching](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/whosWatching) | Discord (Equicord plugin) | Show spectators under screenshare panel |
+| 1234 | [WigglyText](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/wigglyText) | Discord (Equicord plugin) | Animation intensity in px |
+| 1235 | [win95-themes](https://github.com/ricewind012/win95-themes) | Discord | A collection of faithful Windows 95-styled themes for web apps |
+| 1236 | [Windots](https://github.com/wein1m/Windots) | Discord | Dotfiles for windows. contains PowerShell, Wezterm, GlazeWM, YASB, and other cool things. |
+| 1237 | [Windows-11-Customization](https://github.com/abdullah-al-faahim/Windows-11-Customization) | ≈ Built-in features | A curated collection of configurations and resources to transform Windows 11. It includes setups |
+| 1238 | [Windows-Fluent-Theme-for-Discord](https://github.com/Tech5G5G/Windows-Fluent-Theme-for-Discord) | Discord | My version of a theme by Tako to make Discord align with the design principles of Windows 11 |
+| 1239 | [WitcherCord](https://github.com/jadeonking/WitcherCord) | Discord | A theme based off Witcher 3 and a "Dusky" theme! Also big thank you to Beard Design for his contributions to the Better Discord community! * |
+| 1240 | [WizardUI](https://github.com/GoldenLys/WizardUI) | Discord | An amazing fully customizable BetterDiscord theme with many addons, made with 💖 by NEBULYS. |
+| 1241 | [wpmTracker](https://github.com/Primeeex/wpmTracker) | Discord | a vencord plugin that adds a wpm counter so you know how fast youre typing |
+| 1242 | [WriteUpperCase](https://github.com/KrstlSkll69/WriteUpperCase) | Discord | Changes the first Letter of each Sentence in Message Inputs to Uppercase |
+| 1243 | [WriteUpperCase](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/writeUpperCase) | Discord (Equicord plugin) | Strings not to capitilise (seperate with a comma) |
+| 1244 | [xp-discord-theme](https://github.com/Saltssaumure/xp-discord-theme) | Discord | A Windows XP style Discord theme. |
+| 1245 | [xp2-discord-theme](https://github.com/Saltssaumure/xp2-discord-theme) | Discord | A(nother) Windows XP style Discord theme. |
+| 1246 | [XSOverlay](https://github.com/Vendicated/Vencord/tree/main/src/plugins/xsOverlay) | Discord (Vencord plugin) | Websocket port |
+| 1247 | [YABDP4Nitro](https://github.com/riolubruh/YABDP4Nitro) | ≈ Built-in features | Yet Another BetterDiscord Plugin for Nitro features. Unlock screensharing modes, use cross-server |
+| 1248 | [YodaTheme](https://github.com/Amsterdam-gov/YodaTheme) | ≈ Built-in features | A better discord theme made by big yoda |
+| 1249 | [YoRHA-UI-BetterDiscord](https://github.com/accrazed/YoRHA-UI-BetterDiscord) | Discord | Better Discord theme based around NieR: Automata's Menu UI |
+| 1250 | [youputdesk-player](https://github.com/justleadup/youputdesk-player) | ≈ Built-in features | Youputdesk Player: Polished Themes and Playback for Discord |
+| 1251 | [youtubeMusicControls](https://github.com/cxntered/youtubeMusicControls) | Discord | 🎵 A Vencord plugin that adds a YouTube Music player above the account panel |
+| 1252 | [ytMusic-RPC](https://github.com/Louchatfroff/ytMusic-RPC) | Discord | A simple RPC youtube music using vencord as its server ! |
+| 1253 | [zedcord](https://github.com/refact0r/zedcord) | ≈ Built-in features | discord, but it's zed-themed |
+| 1254 | [zelk](https://github.com/schnensch0/zelk) | Discord | discord theme inspired by zorin |
+| 1255 | [zelk-for-enmity](https://github.com/singlekeycap/zelk-for-enmity) | Discord | Repository for Zelk by schnensch remade by SingleKeycap#2107 |
+| 1256 | [ZipPreview](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/zipPreview) | Discord (Equicord plugin) | Previews ZIP contents inside file attachments. |

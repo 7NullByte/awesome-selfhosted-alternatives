@@ -673,274 +673,273 @@
 | 665 | [raycast-quickadd](https://github.com/chhoumann/raycast-quickadd) | ≈ Built-in features | Raycast extension that runs QuickAdd choices, captures, and templates in your Obsidian vault via |
 | 666 | [raycast-quran-search](https://github.com/yshalsager/raycast-quran-search) | ≈ Built-in features | Search, copy, and insert Quran ayahs or ranges from Raycast without internet. |
 | 667 | [raycast-reader](https://github.com/chrismessina/raycast-reader) | ≈ Built-in features | Read the web distraction-free in Raycast |
-| 668 | [raycast-remove-paywall](https://github.com/tegola/raycast-remove-paywall) | ≈ Built-in features | Raycast extension for removing the paywall from a given URL. |
-| 669 | [raycast-rex-sessions](https://github.com/esttorhe/raycast-rex-sessions) | ≈ Built-in features | Raycast extension to switch between Rex terminal sessions, sesh entries and zoxide directories |
-| 670 | [raycast-rippling-apps](https://github.com/AntonyGarand/raycast-rippling-apps) | ≈ Built-in features | Vibe coded raycast extension to let you quickly open a rippling app |
-| 671 | [raycast-sentry](https://github.com/jan-auer/raycast-sentry) | ≈ Built-in features | Raycast extension for Sentry |
-| 672 | [raycast-serie-a](https://github.com/anhthang/raycast-serie-a) | ≈ Built-in features | Stay up-to-date with the latest scores, and standings from the Italian Serie A football league. |
-| 673 | [raycast-sink](https://github.com/foru17/raycast-sink) | ≈ Built-in features | Raycast extension for managing short links via Sink - the Cloudflare-powered link shortener. |
-| 674 | [raycast-slack](https://github.com/klassm/raycast-slack) | ≈ Built-in features | Raycast extension to Search slack, including conversations and bookmarks |
-| 675 | [raycast-sourcegraph](https://github.com/bobheadxi/raycast-sourcegraph) | ≈ Built-in features | ️⃣ Deep Search and Code Search on Sourcegraph with Raycast |
-| 676 | [raycast-spellcheck](https://github.com/willdoescode/raycast-spellcheck) | ≈ Built-in features | A spell check extension for raycast |
-| 677 | [raycast-supabase](https://github.com/Rychillie/raycast-supabase) | ≈ Built-in features | A Raycast extension to manage your Supabase project. |
-| 678 | [raycast-svgl](https://github.com/1weiho/raycast-svgl) | ≈ Built-in features | Raycast extension of svgl |
-| 679 | [raycast-tailscale](https://github.com/samlinville/raycast-tailscale) | ≈ Built-in features | A Tailscale extension for Raycast that lets you quickly access the addresses of your Tailnet |
-| 680 | [raycast-toolkit](https://github.com/FezVrasta/raycast-toolkit) | ≈ Built-in features | Utilities and Components to extend the Raycast Extensions API functionalities |
-| 681 | [raycast-universal-updater](https://github.com/Balajitechlabs/raycast-universal-updater) | ≈ Built-in features | Raycast extension for Universal Updater — manage Android app updates from your Mac |
-| 682 | [raycast-unquarantine](https://github.com/chen86860/raycast-unquarantine) | ≈ Built-in features | Open Gatekeeper-blocked downloads from Raycast — one command, one confirm, no Touch ID |
-| 683 | [raycast-utc-time](https://github.com/Idnan/raycast-utc-time) | ≈ Built-in features | A simple raycast extension to quickly display and copy the current UTC time to the clipboard |
-| 684 | [raycast-wareki-calculator](https://github.com/takaesu-ug/raycast-wareki-calculator) | ≈ Built-in features | Raycast Extension 和暦と西暦の変換 |
-| 685 | [raycast-web-dev-measure](https://github.com/rauchg/raycast-web-dev-measure) | ≈ Built-in features | Raycast extension to quickly measure a site's performance using PageSpeed Insights |
-| 686 | [raycast-windows-extension-template](https://github.com/joaolucaswork/raycast-windows-extension-template) | ≈ Built-in features | A comprehensive template for building Windows-compatible Raycast extensions with extensive |
-| 687 | [raycast-x-elevenlabs](https://www.npmjs.com/package/raycast-x-elevenlabs) | ≈ Built-in features | Animated ASCII art terminal experience for ElevenLabs theme on ray.so |
-| 688 | [raycast-zotero](https://github.com/rudeigerc/raycast-zotero) | ≈ Built-in features | Raycast extension for Zotero |
-| 689 | [raycast_extensions_by_downloads](https://github.com/WToa/raycast_extensions_by_downloads) | ≈ Built-in features | Rank raycast extensions by downloads |
-| 690 | [Raycast_g4f](https://github.com/Zack4DEV/Raycast_g4f) | ≈ Built-in features | Raycast extension by @XInTheDark to use GPT, Claude, Llama, and more... all for FREE! + Full |
-| 691 | [raycast_ollama](https://github.com/MassimilianoPasquini97/raycast_ollama) | ≈ Built-in features | Raycast extention for Ollama |
-| 692 | [raycaster2](https://www.npmjs.com/package/raycaster2) | ≈ Built-in features | Raycasting engine for creating simple fps games |
-| 693 | [raycastui](https://github.com/tonka3000/raycastui) | ≈ Built-in features | Components and Utils for Raycast Extensions |
-| 694 | [raychain](https://www.npmjs.com/package/raychain) | ≈ Built-in features | RayChain -- Bringing LangChain to Raycast AI! |
-| 695 | [raydoom-core](https://www.npmjs.com/package/raydoom-core) | ≈ Built-in features | DOOM Shareware compiled to WebAssembly for Node.js (RayDoom core engine) |
-| 696 | [raydump](https://www.npmjs.com/package/raydump) | ≈ Built-in features | Decrypt a Raycast .rayconfig export with its password and extract your data as readable Markdown |
-| 697 | [rayext](https://www.npmjs.com/package/rayext) | ≈ Built-in features | A decentralized extension manager for Raycast. |
-| 698 | [raylite](https://crates.io/crates/raylite) | ≈ Built-in features | Lightweight, 0-dependency raycasting |
-| 699 | [rayngin](https://crates.io/crates/rayngin) | ≈ Built-in features | 3D 6DF framework/engine for approach&click quests in rectangular chambers with objects consisting |
-| 700 | [rayshot](https://www.npmjs.com/package/rayshot) | ≈ Built-in features | Generate beautiful code screenshots from ray.so via CLI |
-| 701 | [Raytrace](https://github.com/nitrogeo/Raytrace) | ≈ Built-in features | A Raycast theme for Flow Launcher. |
-| 702 | [raywoke](https://crates.io/crates/raywoke) | ≈ Built-in features | Extremely simple raycasting crate |
-| 703 | [rbush-full](https://www.npmjs.com/package/rbush-full) | ≈ Built-in features | High-performance 2D spatial index for rectangles (based on R-tree with bulk loading and bulk |
-| 704 | [RDP](https://github.com/MBeggiato/Flow.Launcher.Plugin.RDP) | Flow Launcher | RDP plugin for Flow |
-| 705 | [RecentProjectsOpen](https://github.com/Attack825/RecentProjectsOpen) | Flow Launcher | A plugin that enables quick access to recent projects across various IDEs like VSCode and Intellij idea efficiency. |
-| 706 | [Reddit Browser](https://github.com/Garulf/reddit-browser) | Flow Launcher | Search and browse Reddit. |
-| 707 | [redesigned-pancake](https://github.com/Sfedfcv/redesigned-pancake) | ≈ Built-in features | Skip to content github / docs Code Issues 80 Pull requests 35 Discussions Actions Projects 2 |
-| 708 | [Registry](https://github.com/JohnTheGr8/Flow.Plugin.RegJump) | Flow Launcher | Navigate the registry and jump to specific keys in Registry Editor. |
-| 709 | [Remind Me](https://github.com/Yusyuriv/Flow.Launcher.Plugin.RemindMe) | Flow Launcher | A plugin for setting reminders |
-| 710 | [Remove.bg](https://github.com/z1nc0r3/remove.bg) | Flow Launcher | Remove backgrounds from images |
-| 711 | [RemoveUSB](https://github.com/jonasw234/FlowLauncher.Plugin.RemoveUSB) | Flow Launcher | Removes USB drives |
-| 712 | [rename-images-with-ai-raycast-extension](https://github.com/husnainfareed/rename-images-with-ai-raycast-extension) | ≈ Built-in features | A Raycast extension that uses AI to intelligently rename screenshot and image files based on their |
-| 713 | [replicate-raycast](https://github.com/KevinBatdorf/replicate-raycast) | ≈ Built-in features | A Raycast Extension to view your replicate.com image collection |
-| 714 | [repojet](https://github.com/arashsheyda/repojet) | ≈ Built-in features | Search repositories across multiple GitHub organizations with custom aliases, bookmarks, and quick |
-| 715 | [repository-quick-launcher](https://github.com/RudraPatel2003/repository-quick-launcher) | ≈ Built-in features | A Flow Launcher plugin to quickly open codebases using your IDE of choice (VS Code, Cursor, Zed, |
-| 716 | [Respace-Raycast](https://github.com/Royal-lobster/Respace-Raycast) | ≈ Built-in features | Raycast extension to open various assets like apps, folders, terminal processes in a organized |
-| 717 | [restart-raycast](https://github.com/AlessandroCaula/restart-raycast) | ≈ Built-in features | Raycast extension that allows you to restart Raycast, releasing its RAM usage. |
-| 718 | [rex-inbox](https://github.com/xheisenbugx/rex-inbox) | ≈ Built-in features | Raycast extension: a T3 Code-style inbox (pin, inbox, working, snoozed, settled) for Rex panes |
-| 719 | [rexinator](https://github.com/alpeshvas/rexinator) | ≈ Built-in features | Raycast extension: show or start Rex projects |
-| 720 | [Ride Projects Helper](https://github.com/Javaro3/Flow.Launcher.Plugin.RiderWorkFlow) | Flow Launcher | this plugin will help you quickly work with projects in rider without toolbox installed |
-| 721 | [rip](https://github.com/iivinn/rip) | Flow Launcher | a plugin for ripping videos like CDs |
-| 722 | [Roblox Docs](https://github.com/Cens-r/flow-roblox-docs) | Flow Launcher | Search Roblox API documentation using Flow Launcher. |
-| 723 | [RollDice](https://github.com/lvonkacsoh/Flow.Launcher.RollDice) | Flow Launcher | Rolls the given dice and evaluates the expression |
-| 724 | [rtfm](https://github.com/cibere/Flow.Launcher.Plugin.rtfm) | Flow Launcher | a rtfm lookup plugin |
-| 725 | [rustsim-geometry](https://crates.io/crates/rustsim-geometry) | ≈ Built-in features | 2-D and 3-D geometric primitives and queries for rustsim (points, AABB, segments, rays, triangles, |
-| 726 | [ryot](https://github.com/bretthysuik/Flow.Launcher.Plugin.Ryot) | Flow Launcher | Search your ryot tracker |
-| 727 | [sandstone-raycast](https://www.npmjs.com/package/sandstone-raycast) | ≈ Built-in features | A library created with Sandstone |
-| 728 | [Scoop](https://github.com/xavialyra/Flow.Launcher.Plugin.Scoop) | Flow Launcher | Scoop plugin for Flow. Search and Manage for apps with Scoop |
-| 729 | [ScreenBrightness](https://github.com/cibere/Flow.Launcher.Plugin.ScreenBrightness) | Flow Launcher | Control the brightness of your monitors within flow |
-| 730 | [ScreenOCR](https://github.com/neo773/ScreenOCR) | ≈ Built-in features | ScreenOCR extension for Raycast on macOS |
-| 731 | [Search MDN](https://github.com/gabrielcarloto/flow-search-mdn) | Flow Launcher | Search MDN Web Docs |
-| 732 | [Search npm](https://github.com/gabrielcarloto/flow-search-npm) | Flow Launcher | Search npm packages |
-| 733 | [Search Unicode – Emoji](https://github.com/blueset/flow-search-unicode) | Flow Launcher | Search Emoji in the Unicode character set |
-| 734 | [Search-MDI](https://github.com/Garulf/Search-MDI) | Flow Launcher | Search materialdesignicons.com |
-| 735 | [search-omnifocus](https://github.com/rhydlewis/search-omnifocus) | ≈ Built-in features | Alfred workflow that allows free text searching of OmniFocus tasks |
-| 736 | [SearchScrapbox](https://github.com/AyasataInfo/SearchScrapbox) | Flow Launcher | Find pages within a project in Scrapbox. |
-| 737 | [sendme-extension](https://github.com/nazifishrak/sendme-extension) | ≈ Built-in features | Send files/folders directly from one computer to another without needing to upload them to the |
-| 738 | [SessionManager](https://github.com/rlichtarski/SessionManager) | ≈ Built-in features | Login/register app using Reqres REST API with auto-re-authentication when the app launches. The app |
-| 739 | [ShareX_Flow_Plugin](https://github.com/dufguix/Flow.Launcher.Plugin.ShareX) | Flow Launcher | Run ShareX capture, OCR, ... |
-| 740 | [ShikiFlow](https://github.com/NoPlagiarism/ShikiFlow) | Flow Launcher | Search anime/manga on Shikimori with Flow (Launcher) |
-| 741 | [shimmering-obsidian](https://github.com/chrisgrieser/shimmering-obsidian) | ≈ Built-in features | Alfred workflow with dozens of features for controlling your Obsidian vault. |
-| 742 | [shodan-raycast](https://github.com/owanesh/shodan-raycast) | ≈ Built-in features | Raycast extension for interacting with the Shodan API |
-| 743 | [Shortcuts](https://github.com/mantasjasikenas/flow-launcher-shortcuts-plugin) | Flow Launcher | Open user defined shortcut quickly from Flow Launcher |
-| 744 | [sidecast](https://www.npmjs.com/package/sidecast) | ≈ Built-in features | Sideload Raycast extensions |
-| 745 | [simple-analytics-raycast-extension](https://github.com/ayush-that/simple-analytics-raycast-extension) | ≈ Built-in features | Raycast extension to view Simple Analytics website statistics in your macOS menu bar |
-| 746 | [skhd_raycast](https://github.com/Pranav-Karra-3301/skhd_raycast) | ≈ Built-in features | Raycast Extension to view all SKHD commands and open skhdrc with ease |
-| 747 | [Smart Timestamps](https://github.com/DustofShadows/smart-timestamps-flowlauncher-plugin) | Flow Launcher | Generate smarter timestamps, look up dates, and copy them to your clipboard. |
-| 748 | [Snippets](https://github.com/Fermiz/Flow.Launcher.Snippets) | Flow Launcher | Simple plugin to save key/value snippets and copy to clipboard |
-| 749 | [Snippets](https://github.com/yu-xiaoyao/Flow.Launcher.Plugin.Snippets) | Flow Launcher | Manage name/value snippets and copy to clipboard |
-| 750 | [Sonarr Explorer](https://github.com/AtaraxyState/Sonarr-Explorer) | Flow Launcher | Control Sonarr from Flow Launcher. Features: View calendar, activity, and search library. |
-| 751 | [Sonarr Search](https://github.com/Garulf/sonarr-search) | Flow Launcher | Search your Sonarr server library |
-| 752 | [spatial-query](https://crates.io/crates/spatial-query) | ≈ Built-in features | Host-agnostic, N-dimensional spatial acceleration and query engine (BVH, ray/shape/overlap) over an |
-| 753 | [Spec-Flow](https://github.com/marcusgoll/Spec-Flow) | ≈ Built-in features | Turn product ideas into production launches with Spec-Driven Development. Repeatable Claude Code |
-| 754 | [spell-with-emojis-raycast](https://github.com/therzka/spell-with-emojis-raycast) | ≈ Built-in features | a Raycast extension for converting text into slack emojis |
-| 755 | [sportssync](https://github.com/daniyalmaster693/sportssync) | ≈ Built-in features | An All-in-One Sports Extension for Raycast |
-| 756 | [SpotifyPremium](https://github.com/fow5040/Flow.Launcher.Plugin.SpotifyPremium) | Flow Launcher | Spotify Premium for Flow Launcher |
-| 757 | [ssh-hub](https://github.com/Rhaluk/ssh-hub) | ≈ Built-in features | Raycast extension to connect to SSH servers, run saved commands and view basic resource status |
-| 758 | [StardewValleyWiki](https://github.com/ptagx/Flow.Launcher.Plugin.StardewValleyWiki) | Flow Launcher | A Flow Launcher plugin to search the Stardew Valley Wiki |
-| 759 | [Statis](https://github.com/asmpro7/StatisFlow) | Flow Launcher | Useful statistics plugin |
-| 760 | [Steam Account Switcher](https://github.com/cibere/Flow.Launcher.Plugin.SteamAccountSwitcher) | Flow Launcher | Switch your steam account using TcNo Account Switcher |
-| 761 | [Steam Search](https://github.com/Garulf/Steam-Search) | Flow Launcher | Search and launch your Steam Game library |
-| 762 | [SteamFlow](https://github.com/keekyslusus/SteamFlow) | Flow Launcher | Launch Steam games and search Steam store |
-| 763 | [StringUtils](https://github.com/t-tan/Flow.Launcher.Plugin.StringUtils) | Flow Launcher | a multi-purpose Flow Launcher plugin that supports UUID/GUID/random string generation, base64/URL encoding and decoding |
-| 764 | [superwhisper-raycast](https://github.com/superultrainc/superwhisper-raycast) | ≈ Built-in features | superwhisper Raycast extension |
-| 765 | [SVGl Plugin](https://github.com/abo3skr2019/SVGl-plugin) | Flow Launcher | Get SVGs Copied to your clipboard from svgl |
-| 766 | [Tailwindcss](https://github.com/areeburrub/tailwindcss-flow-launcher-plugin) | Flow Launcher | Search tailwindcss Docs |
-| 767 | [teak](https://github.com/praveenjuge/teak) | ≈ Built-in features | Save anything. Organize nothing. Your private library for links, images, notes and files, synced |
-| 768 | [Temp Cleaner](https://github.com/NDiiong/Flow.Launcher.Plugin.TempCleaner) | Flow Launcher | Temp Cleaner can help you delete all files in temporary folder (just run it) |
-| 769 | [Tenor](https://github.com/Jwiggiff/Flow-Launcher-Tenor-Plugin) | Flow Launcher | Searches Tenor for GIFs |
-| 770 | [TenorGIF](https://github.com/Garulf/TenorGIF) | Flow Launcher | Search Tenor for amazing GIFs! |
-| 771 | [termcast](https://github.com/remorses/termcast) | ≈ Built-in features | Turn any Raycast extension into a terminal user interface (TUI). Powered by opentui & react |
-| 772 | [TerrariaWiki](https://github.com/jonesy-b-dev/TerrariaWiki-flow-Plugin) | Flow Launcher | Plugin to search the Terraria wiki with |
-| 773 | [Text Formatter](https://github.com/Koalhack/Flow.Launcher.Plugin.Formatter) | Flow Launcher | Retrieve text from the clipboard and edit it using several custom scripts |
-| 774 | [threadlens](https://www.npmjs.com/package/threadlens) | ≈ Built-in features | Local search for your coding-agent sessions across Codex, Claude Code, Cursor, and more. |
-| 775 | [three-avbd](https://www.npmjs.com/package/three-avbd) | ≈ Built-in features | GPU rigid-body physics for Three.js (WebGPU): Augmented Vertex Block Descent. Tens of thousands of |
-| 776 | [three-mesh-bvh](https://www.npmjs.com/package/three-mesh-bvh) | ≈ Built-in features | A BVH implementation to speed up raycasting against three.js meshes. |
-| 777 | [three-pointcloud-raycast](https://www.npmjs.com/package/three-pointcloud-raycast) | ≈ Built-in features | BVH-accelerated drop-in replacement for THREE.Raycaster on Potree point clouds, returning exactly |
-| 778 | [threejs-heightfield](https://www.npmjs.com/package/threejs-heightfield) | ≈ Built-in features | Bake three.js meshes into fast heightfields: height lookup, slope and ray-marching for placing |
-| 779 | [Time To Beat](https://github.com/Bharathraj-K/Flow.Launcher.Plugin.timetobeat) | Flow Launcher | Returns average game completion time using HowLongToBeat |
-| 780 | [Timer](https://github.com/pivotiiii/flow_launcher_timer) | Flow Launcher | Set timers and alarms. |
-| 781 | [timers-for-raycast](https://github.com/ThatNerdSquared/timers-for-raycast) | ≈ Built-in features | A lightweight, Raycast-native extension allowing you to start and stop countdown timers, |
-| 782 | [Timestamp](https://github.com/Zeroto521/Flow.Launcher.Plugin.Timestamp) | Flow Launcher | A time plugin for Flow. |
-| 783 | [Timezone Conversion](https://github.com/Jwiggiff/Flow-Launcher-Timezone-Conversion-Plugin) | Flow Launcher | Converts a time from one timezone to another |
-| 784 | [TimeZones-Alfred](https://github.com/jaroslawhartman/TimeZones-Alfred) | ≈ Built-in features | Alfred Workflow |
-| 785 | [TinyUrlPlugin](https://github.com/DevHJS/Flow.Launcher.Plugin.TinyUrlPlugin) | Flow Launcher | a plugin that use tinyurl api, it's very basic but powerful |
-| 786 | [tldr-alfred](https://github.com/cs1707/tldr-alfred) | ≈ Built-in features | tldr alfred workflow |
-| 787 | [Todoist](https://github.com/jjw24/Wox.Plugin.Todoist) | Flow Launcher | A plugin to add tasks to todoist. |
-| 788 | [Todos](https://github.com/Or1g3n/Flow.Launcher.Plugin.Todos) | Flow Launcher | A simple yet effective todo app. |
-| 789 | [Toggl Track](https://github.com/JamesNZL/flow-toggl-plugin) | Flow Launcher | A time tracking plugin for Flow Launcher using Toggl Track |
-| 790 | [tools-raycast-search-extension](https://github.com/program247365/tools-raycast-search-extension) | ≈ Built-in features | A raycast extension to search tools.kbr.sh |
-| 791 | [Totp](https://github.com/mastdiekin/Flow.Launcher.Plugin.Totp) | Flow Launcher | TOTP Generator (2FA keys) |
-| 792 | [trackyourtime](https://github.com/trebeljahr/trackyourtime) | ≈ Built-in features | Free, open-source time tracker for freelancers that turns billable hours into reports and invoices, |
-| 793 | [Translation](https://github.com/cenyG/flow-launch-translate-plugin) | Flow Launcher | Node.js Translation plugin with Google Translate |
-| 794 | [Translation Tool](https://github.com/qjcXu/Flow.Launcher.Translation) | Flow Launcher | A translation plugin by Baidu Translate |
-| 795 | [treehopper](https://github.com/insanoid/treehopper) | ≈ Built-in features | Tools to use Git Worktree productively with Raycast or Alfred 🪾 |
-| 796 | [TrueWin11Dark](https://github.com/okrroni/TrueWin11Dark) | ≈ Built-in features | This is a dark theme for Flow Launcher that tries to imitate the style of Windows 11 |
-| 797 | [ts-raycasting](https://www.npmjs.com/package/ts-raycasting) | ≈ Built-in features | Raycasting in typescript |
-| 798 | [tsr](https://github.com/tech-branch/tsr) | ≈ Built-in features | Simple csv-based timetracker for Raycast and Alfred |
-| 799 | [Twitchy](https://github.com/Garulf/twitchy) | Flow Launcher | Search and stream Twitch.tv |
-| 800 | [TwoFactorAuthenticator](https://github.com/yu-xiaoyao/Flow.Launcher.Plugin.TwoFactorAuthenticator) | Flow Launcher | Two Factor Authenticator HTOP Code Generate Plugin |
-| 801 | [typewhisper-raycast](https://github.com/TypeWhisper/typewhisper-raycast) | ≈ Built-in features | Raycast extension for TypeWhisper - voice dictation, history search, profile management |
-| 802 | [uFlow](https://github.com/haimbilia/uFlow) | ≈ Built-in features | A WiiU Launcher |
-| 803 | [ulauncher-1dictionary](https://github.com/JihongJu/ulauncher-1dictionary) | ≈ Built-in features | 1Dictionary helps you access all your favourite dictionaries easily via Ulauncher. |
-| 804 | [ulauncher-albert-calculate-anything](https://github.com/tchar/ulauncher-albert-calculate-anything) | ≈ Built-in features | A ULauncher/Albert extension that supports currency, units and date time conversion, as well as a |
-| 805 | [ulauncher-albert-files](https://github.com/tchar/ulauncher-albert-files) | ≈ Built-in features | Ulauncher/Albert extension to search files and directories. Uses caching, gitignore style to ignore |
-| 806 | [ulauncher-apty](https://github.com/sergius02/ulauncher-apty) | ≈ Built-in features | This is an extension for ULauncher, it helps you to search and install your APT package! |
-| 807 | [ulauncher-bluetooth](https://github.com/Rapha149/ulauncher-bluetooth) | ≈ Built-in features | Powerful Ulauncher tool for managing Bluetooth devices |
-| 808 | [ulauncher-brave-search](https://github.com/AntonioCarioca/ulauncher-brave-search) | ≈ Built-in features | A simple Ulauncher extension that lets you search directly using Brave Search. |
-| 809 | [ulauncher-clipboard](https://github.com/friday/ulauncher-clipboard) | ≈ Built-in features | Ulauncher clipboard management with Clipman, Clipster, CopyQ or GPaste |
-| 810 | [ulauncher-colorconverter](https://github.com/sergius02/ulauncher-colorconverter) | ≈ Built-in features | This is an extension for ULauncher, it helps you to convert color codes in multiple formats |
-| 811 | [ulauncher-deepl](https://github.com/Rapha149/ulauncher-deepl) | ≈ Built-in features | A powerful DeepL translator for Ulauncher. |
-| 812 | [ulauncher-doviz](https://github.com/manahter/ulauncher-doviz) | ≈ Built-in features | Ulauncher - Döviz, Altın, Kur bilgileri |
-| 813 | [ulauncher-duckduckgo](https://github.com/mikebarkmin/ulauncher-duckduckgo) | ≈ Built-in features | An ulauncher extension for DuckDuckGo |
-| 814 | [ulauncher-emoji](https://github.com/Ulauncher/ulauncher-emoji) | ≈ Built-in features | Emoji Extension |
-| 815 | [ulauncher-extension-list](https://github.com/ralcaidev/ulauncher-extension-list) | ≈ Built-in features | Ulauncher extension that shows all installed extensions |
-| 816 | [ulauncher-extension-masscode-integration](https://github.com/mathe00/ulauncher-extension-masscode-integration) | ≈ Built-in features | Instantly search and access your MassCode snippets like a pro, right from Ulauncher – because who |
-| 817 | [ulauncher-fast-open](https://github.com/haddystuff/ulauncher-fast-open) | ≈ Built-in features | Simple and customizable Ulauncher extension that quickly searches and opens files/directories with |
-| 818 | [ulauncher-flathub-manager](https://github.com/damian-ds7/ulauncher-flathub-manager) | ≈ Built-in features | A Ulauncher extension to browse, install, and manage Flathub apps and your installed Flatpaks |
-| 819 | [ulauncher-fzf](https://github.com/hillaryychan/ulauncher-fzf) | ≈ Built-in features | Find files and directories in Ulauncher using fzf (and fd) |
-| 820 | [ulauncher-gemini-direct](https://github.com/kalligator/ulauncher-gemini-direct) | ≈ Built-in features | Get answers from Gemini AI directly in your Ulauncher window. |
-| 821 | [ulauncher-gnome-control-center](https://github.com/noam09/ulauncher-gnome-control-center) | ≈ Built-in features | ⚙ Ulauncher extension for accessing GNOME Control Center settings panels |
-| 822 | [ulauncher-gnome-extensions-prefs](https://github.com/andr3slelouch/ulauncher-gnome-extensions-prefs) | ≈ Built-in features | Ulauncher extensions for launching a Gnome Extensions preference if available |
-| 823 | [ulauncher-gnome-session-actions](https://github.com/claudiosanches/ulauncher-gnome-session-actions) | ≈ Built-in features | Ulauncher extension to quickly access GNOME session actions. |
-| 824 | [ulauncher-gnome-settings](https://github.com/friday/ulauncher-gnome-settings) | ≈ Built-in features | Direct access to Gnome setting panels with Ulauncher |
-| 825 | [ulauncher-gpt](https://github.com/Trafitto/ulauncher-gpt) | ≈ Built-in features | Easily ask something to ChatGPT |
-| 826 | [ulauncher-hackernews](https://github.com/diogox/ulauncher-hackernews) | ≈ Built-in features | A ULauncher extension to interact with the HackerNews API |
-| 827 | [ulauncher-hash](https://github.com/Ulauncher/ulauncher-hash) | ≈ Built-in features | Ulauncher extension to hash strings with md5, sha1, sha256 and more |
-| 828 | [ulauncher-inkdrop](https://github.com/Chanakan5591/ulauncher-inkdrop) | ≈ Built-in features | An Ulauncher plugin to open note in inkdrop |
-| 829 | [ulauncher-IP-Analysis](https://github.com/manahter/ulauncher-IP-Analysis) | ≈ Built-in features | IP interrogator via ip-api.com |
-| 830 | [ulauncher-ip-lookup](https://github.com/munim/ulauncher-ip-lookup) | ≈ Built-in features | ULauncher extension for IP lookup using |
-| 831 | [ulauncher-keepassxc](https://github.com/pbkhrv/ulauncher-keepassxc) | ≈ Built-in features | Ulauncher extension to quickly search a KeePassXC password manager database |
-| 832 | [ulauncher-kill](https://github.com/Ulauncher/ulauncher-kill) | ≈ Built-in features | This Ulauncher extension can kill user processes |
-| 833 | [ulauncher-linguee](https://github.com/tcelestino/ulauncher-linguee) | ≈ Built-in features | Simple ULauncher ( extension allows you find defintions of words using Linguee.com. |
-| 834 | [ulauncher-movie-extension](https://github.com/Gwilym-Rutherford/ulauncher-movie-extension) | ≈ Built-in features | watch movies through uluancher |
-| 835 | [ulauncher-nordvpn](https://github.com/plibither8/ulauncher-nordvpn) | ≈ Built-in features | 🔑 Connect to and disconnect from NordVPN from Ulauncher |
-| 836 | [ulauncher-notes-nv](https://github.com/pbkhrv/ulauncher-notes-nv) | ≈ Built-in features | Ulauncher extension to search, store and retrieve plain text notes, inspired by NotationalVelocity |
-| 837 | [ulauncher-numconverter](https://github.com/Troublor/ulauncher-numconverter) | ≈ Built-in features | A ulauncher extension to convert numbers between decimal, hexadecimal and binary formats. |
-| 838 | [ulauncher-obsidian](https://github.com/mikebarkmin/ulauncher-obsidian) | ≈ Built-in features | An ulauncher extension for obsidian.md |
-| 839 | [ulauncher-password-generator](https://github.com/itsOmidKarami/ulauncher-password-generator) | ≈ Built-in features | Password Generator Extention for Ulauncher |
-| 840 | [ulauncher-playerctl](https://github.com/abhishekmj303/ulauncher-playerctl) | ≈ Built-in features | Ulauncher extension for controlling any media player using playerctl |
-| 841 | [ulauncher-pomodoro](https://github.com/yyoel/ulauncher-pomodoro) | ≈ Built-in features | A full-featured Pomodoro timer extension for Ulauncher with focus and break cycles, desktop |
-| 842 | [ulauncher-pons](https://github.com/alibaghernejad/ulauncher-pons) | ≈ Built-in features | A Ulauncher extension to look up words in the Pons dictionary. |
-| 843 | [ulauncher-protondb-search](https://github.com/NoXPhasma/ulauncher-protondb-search) | ≈ Built-in features | Ulauncher extension to search on ProtonDB |
-| 844 | [ulauncher-protonvpn](https://github.com/claudiosanches/ulauncher-protonvpn) | ≈ Built-in features | Ulauncher extension to control Proton VPN from your launcher. |
-| 845 | [ulauncher-pydoc](https://github.com/pbkhrv/ulauncher-pydoc) | ≈ Built-in features | Ulauncher extension to search and view installed Python 3 modules' and packages' built-in |
-| 846 | [ulauncher-remmina](https://github.com/noam09/ulauncher-remmina) | ≈ Built-in features | 🖥 A Ulauncher extension for quick access to Remmina profiles |
-| 847 | [ulauncher-rubygems](https://github.com/JuanVqz/ulauncher-rubygems) | ≈ Built-in features | Quickly search for Ruby Gems on RubyGems.org |
-| 848 | [ulauncher-shortit](https://github.com/sergius02/ulauncher-shortit) | ≈ Built-in features | This is an extension for ULauncher, it helps you to short your URLs with multiple services |
-| 849 | [ulauncher-snippets](https://github.com/mikebarkmin/ulauncher-snippets) | ≈ Built-in features | A Snippets extensions for Ulauncher |
-| 850 | [ulauncher-spotify-api](https://github.com/the-lay/ulauncher-spotify-api) | ≈ Built-in features | Control Spotify clients on any device with ulauncher |
-| 851 | [ulauncher-stream-anime](https://github.com/soumiknandi/ulauncher-stream-anime) | ≈ Built-in features | A simple ulauncher extension for anime lovers to stream anime directly from Ulauncher, keeping |
-| 852 | [ulauncher-subl-projects](https://github.com/molnarmark/ulauncher-subl-projects) | ≈ Built-in features | 💡 Sublime Text Project Manager for Ulauncher |
-| 853 | [ulauncher-timer](https://github.com/Ulauncher/ulauncher-timer) | ≈ Built-in features | Timer Extension |
-| 854 | [ulauncher-toggl-extension](https://github.com/ddkasa/ulauncher-toggl-extension) | ≈ Built-in features | Toggl time tracker extension for Ulauncher on Linux. |
-| 855 | [ulauncher-translate](https://github.com/manahter/ulauncher-translate) | ≈ Built-in features | Ulauncher Google Translate |
-| 856 | [ulauncher-translator](https://github.com/YogurtTheHorse/ulauncher-translator) | ≈ Built-in features | Simple translator for using translate-shell |
-| 857 | [ulauncher-two-factor-authenticator](https://github.com/endorama/ulauncher-two-factor-authenticator) | ≈ Built-in features | Ulauncher extension to generate 2FA tokens securely |
-| 858 | [ulauncher-unicode](https://github.com/zensoup/ulauncher-unicode) | ≈ Built-in features | A Ulauncher extension for searching unicode characters and copying them to the clipboard. |
-| 859 | [ulauncher-units](https://github.com/noam09/ulauncher-units) | ≈ Built-in features | 🔁 Ulauncher extension for quick unit conversion |
-| 860 | [ulauncher-vim](https://github.com/ubuntupunk/ulauncher-vim) | ≈ Built-in features | ulauncher vim command prompter |
-| 861 | [ulauncher-vivaldi-profiles](https://github.com/kamiazya/ulauncher-vivaldi-profiles) | ≈ Built-in features | Ulauncher extension for launching Vivaldi using a chosen user profile. |
-| 862 | [ulauncher-vscode-recent](https://github.com/plibither8/ulauncher-vscode-recent) | ≈ Built-in features | 💻 Open recent VS Code folders and files using Ulauncher |
-| 863 | [ulauncher-whereby-meeting](https://github.com/dammyammy/ulauncher-whereby-meeting) | ≈ Built-in features | Ulauncher Whereby Extension |
-| 864 | [ulauncher-wiki-search](https://github.com/zakuciael/ulauncher-wiki-search) | ≈ Built-in features | Ulauncher extension that lets you search and open MediaWiki pages |
-| 865 | [ulauncher-window-manager](https://github.com/gnikolaos/ulauncher-window-manager) | ≈ Built-in features | Ulauncher extension for managing and controlling windows on gnome. |
-| 866 | [ulauncher-xfwm-workspace-switcher](https://github.com/dflock/ulauncher-xfwm-workspace-switcher) | ≈ Built-in features | Linux/X11 Workspace Switcher plugin for Ulauncher |
-| 867 | [ulauncher-z-search](https://github.com/dcervenkov/ulauncher-z-search) | ≈ Built-in features | Fast z-style directory search extension for Ulauncher |
-| 868 | [ulauncher-zeal](https://github.com/pbkhrv/ulauncher-zeal) | ≈ Built-in features | Ulauncher extension to query Zeal offline documentation browser |
-| 869 | [ulauncher-zoom](https://github.com/plibither8/ulauncher-zoom) | ≈ Built-in features | 📹 Join a Zoom meeting quickly from Ulauncher |
-| 870 | [Unicode Finder](https://github.com/z1nc0r3/Unicode-Finder-Plugin) | Flow Launcher | Find Unicode characters by name. |
-| 871 | [unicode-symbols-search](https://github.com/bevesce/unicode-symbols-search) | ≈ Built-in features | find unicode symbols using alfred workflow |
-| 872 | [Uninstaller+](https://github.com/Jack251970/Flow.Launcher.Plugin.UninstallerPlus) | Flow Launcher | Easily uninstall desktop and Microsoft store programs based on Bulk-Crap-Uninstaller |
-| 873 | [Unit converter](https://github.com/gissehel/BarLauncher-UnitConverter) | Flow Launcher | Convert between physical units |
-| 874 | [Unity 3D Helper](https://github.com/falldeaf/unity-flowlauncher) | Flow Launcher | Unity3D project list/launcher |
-| 875 | [Unity Engine](https://github.com/LeLocTai/Flow.Launcher.Plugin.UnityEngine) | Flow Launcher | Launch Unity Projects |
-| 876 | [Unity Projects Launcher](https://github.com/Ghost-Miner/Unity-project-launcher-plugin) | Flow Launcher | adds an option to launch Unity projects from Flow Launcher |
-| 877 | [UnityExtensions.MeshIntersection](https://github.com/garettbass/UnityExtensions.MeshIntersection) | ≈ Built-in features | Perform a raycast against one or more meshes. |
-| 878 | [universal-selection](https://www.npmjs.com/package/universal-selection) | ≈ Built-in features | Universal file selection getter for Raycast extensions |
-| 879 | [update-clash-subscription](https://github.com/JakeLaoyu/update-clash-subscription) | ≈ Built-in features | raycast extension to update clash subscription & insert custom rules |
-| 880 | [UpsetGalgame](https://github.com/iuohua/FlowLauncherPlugin-upsetGalgame) | Flow Launcher | Search galgame on shinnku.com |
-| 881 | [UrbanDictionary](https://github.com/jewdev/Flow.Launcher.Plugin.UrbanDictionary) | Flow Launcher | Get the definition of any word using Urban Dictionary |
-| 882 | [URL Shortener](https://github.com/z1nc0r3/URL-Shortener-Plugin) | Flow Launcher | Plugin to shorten URLs |
-| 883 | [useful-raycast-extensions](https://github.com/fonimus/useful-raycast-extensions) | ≈ Built-in features | Some useful raycast extensions |
-| 884 | [utils](https://github.com/raycast/utils) | ≈ Built-in features | Set of utilities to streamline building Raycast extensions |
-| 885 | [UUID Generator](https://github.com/vladislav-atakhanov/Flow.Plugin.UUID) | Flow Launcher | Generate uuid4 and add to your clipboard. |
-| 886 | [UvxPy](https://github.com/cibere/Flow.Launcher.Plugin.uvxpy) | Flow Launcher | a thin wrapper over uv's tooling management |
-| 887 | [vanguard-Comercio-inc](https://github.com/Vanguard-Comercio-inc/vanguard-Comercio-inc) | ≈ Built-in features | Vanguard Comercio īnC is a trusted authority in the digital currency investment domain. Our |
-| 888 | [vector-embedded-finder](https://github.com/hughminhphan/vector-embedded-finder) | ≈ Built-in features | Local multimodal memory with semantic search. Gemini Embedding 2 + ChromaDB + Raycast extension. |
-| 889 | [vibe-editing](https://github.com/davidcervinka/vibe-editing) | ≈ Built-in features | Vibe coding, but for video. Launch films, aftermovies & reels — cut, scored and shipped by talking |
-| 890 | [VimCheatSheet](https://github.com/MoAlSeifi) | Flow Launcher | Search Vim commands with Flow Launcher. |
-| 891 | [Visual Studio Launcher](https://github.com/Odotocodot/VisualStudio4Flow) | Flow Launcher | Open your recent solutions, projects and files in Visual Studio |
-| 892 | [Volcano Translation](https://github.com/wangzmg/Flow.Launcher.VolcanoTranslation) | Flow Launcher | A translation plugin using VolcEngine Translation API |
-| 893 | [VolumeFlow](https://github.com/asmpro7/VolumeFlow) | Flow Launcher | Plugin for control your Sound Volume |
-| 894 | [voxel-traversal](https://crates.io/crates/voxel-traversal) | ≈ Built-in features | Traverse through all voxels in a 3d space from a start position to an end position. |
-| 895 | [VS Code Workspaces](https://github.com/taooceros/Flow.Plugin.VSCodeWorkspace) | Flow Launcher | Opens workspaces, remote machines (SSH or Codespaces) and containers, previously opened in VS Code. |
-| 896 | [vsw-extension](https://github.com/barathbheeman/vsw-extension) | ≈ Built-in features | Ulauncher Extension to list and open vs code workspaces |
-| 897 | [wa](https://github.com/mihaicrisan04/wa) | ≈ Built-in features | Local WhatsApp engine: SQLite history, HTTP API, scoped MCP server, CLI and Raycast extension |
-| 898 | [Wallpaper Changer](https://github.com/ImNotVarun/Flow.Launcher.Plugin.WallpaperChanger) | Flow Launcher | Change wallpaper using Pexels API |
-| 899 | [Wallpaper Engine Profile Selector](https://github.com/Garulf/wallpaper-engine-profile-selector) | Flow Launcher | Change your Wallpaper Engine Profile |
-| 900 | [Wallpaper Searcher](https://github.com/zkwokleung/Flow.Launcher.Plugin.WallpaperSearcher) | Flow Launcher | A plugin for quickly searching for wallpapers |
-| 901 | [watertight-ray-triangle-intersection](https://www.npmjs.com/package/watertight-ray-triangle-intersection) | ≈ Built-in features | An implementation of the Watertight Ray/Triangle Intersection algorithm |
-| 902 | [Weather](https://github.com/adielBm/Flow.Launcher.Plugin.Weather) | Flow Launcher | Get weather information for a location |
-| 903 | [WebApp launcher](https://github.com/gissehel/BarLauncher-WebApp) | Flow Launcher | Start a URL in a webapp mode |
-| 904 | [WebsiteOpener](https://github.com/Zephyr-Wach/WebsiteOpener) | Flow Launcher | Quickly open and manage frequently visited websites. |
-| 905 | [wechat](https://github.com/RaffeYang/wechat) | ≈ Built-in features | A Raycast extension for Wechat to quickly search your contacts and chat.Raycast |
-| 906 | [wechat-alfred-workflow](https://github.com/TKkk-iOSer/wechat-alfred-workflow) | ≈ Built-in features | wechat workflow for Alfred：微信快速发送消息 & 打开聊天窗口 & 查看聊天记录 & more… |
-| 907 | [WeChatTweak](https://github.com/sunnyyoung/WeChatTweak) | ≈ Built-in features | A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦截与多开 🔨 |
-| 908 | [When to Expect](https://github.com/jonasw234/FlowLauncher.Plugin.WhenToExpect) | Flow Launcher | Calculates how many tries are needed to expect an event (by default with ≥ 50 % probability). |
-| 909 | [whisper-raycast-extension](https://github.com/Spuddy10345/whisper-raycast-extension) | ≈ Built-in features | Effortlessly convert your speech to text directly within Raycast using the power of whisper.cpp. |
-| 910 | [whyliam.workflows.youdao](https://github.com/whyliam/whyliam.workflows.youdao) | ≈ Built-in features | 使用有道翻译你想知道的单词和语句 |
-| 911 | [Win Hotkey](https://github.com/AminSallah/Flow.Launcher.Plugin.WinHotkey) | Flow Launcher | Trigger Flow Launcher by Win Key |
-| 912 | [Window Manager](https://github.com/Jack251970/Flow.Launcher.Plugin.WindowManager) | Flow Launcher | Easily move and resize application windows |
-| 913 | [Window Services](https://github.com/Garulf/window-services) | Flow Launcher | Start and stop Windows services. |
-| 914 | [Window Walker](https://github.com/taooceros/Flow.Plugin.WindowWalker) | Flow Launcher | Alt-Tab alternative enabling searching through your windows. |
-| 915 | [Windows Dark Mode Toggle](https://github.com/Garulf/windows-dark-mode-toggle) | Flow Launcher | Toggle Window's Dark & Light modes |
-| 916 | [Windows Startup](https://github.com/garulf/windows_startup) | Flow Launcher | Control Windows start-up programs. |
-| 917 | [Windows Terminal Profile Launcher](https://github.com/SamuelJanas/Flow.Launcher.Plugin.WTPL) | Flow Launcher | Launch Windows Terminal with predefined configurations |
-| 918 | [Windows Terminal profiles](https://github.com/paradox00/Flow.Launcher.Plugin.WindowsTerminal) | Flow Launcher | Windows Terminal profiles launcher |
-| 919 | [Windows-11-Productive-Rice-Configs](https://github.com/Somrat10369/Windows-11-Productive-Rice-Configs) | ≈ Built-in features | Windows 11 productivity setup with GlazeWM, YASB, Flow Launcher, Yazi, Windhawk, Oh My Posh, |
-| 920 | [WinSCP](https://github.com/kosz78/Flow.Launcher.Plugin.WinSCP) | Flow Launcher | Launch WinSCP Sessions |
-| 921 | [WinsFlow](https://github.com/asmpro7/WinsFlow) | Flow Launcher | Plugin to control your windows |
-| 922 | [WireGuard](https://github.com/flooxo/Flow.Plugin.WireGuard) | Flow Launcher | Connect to VPN via WireGuard interfaces |
-| 923 | [Wordle](https://github.com/cibere/Flow.Launcher.Plugin.Wordle) | Flow Launcher | An implimentation of the popular nytimes game called wordle for flow launcher |
-| 924 | [Wordnik Dictionary](https://github.com/cibere/Flow.Launcher.Plugin.WordNikDictionary/tree/v2.1.0) | Flow Launcher | A feature-packed that lets you see stuff like definitions for words using wordnik. |
-| 925 | [WordReference](https://github.com/LeoDupont/Flow.Launcher.Plugin.WordReference) | Flow Launcher | WordReference translations (es, en, fr, it) |
-| 926 | [Workflowy](https://github.com/brunolm/workflowy-wf) | Flow Launcher | Quick save items to Workflowy |
-| 927 | [Workspacer](https://github.com/gissehel/BarLauncher-Workspacer) | Flow Launcher | Create and manage workspaces |
-| 928 | [WSL File Search](https://github.com/sajxx/WSL-File-Search) | Flow Launcher | Search files inside WSL using fd with seamless Windows integration |
-| 929 | [WSLScriptRunner](https://github.com/renzocastillo/WSLScriptRunner) | ≈ Built-in features | 🚀 WSL Script Runner - A Flow Launcher plugin that lets you instantly find and execute WSL shell |
-| 930 | [xlaude-raycast](https://github.com/sarth6/xlaude-raycast) | ≈ Built-in features | Raycast extension for xlaude — manage AI coding sessions in isolated git worktrees. Launch, switch, |
-| 931 | [yapnotes](https://www.npmjs.com/package/yapnotes) | ≈ Built-in features | Just yap — your meeting notes write themselves. Record, transcribe, and summarize with Claude. |
-| 932 | [YMU](https://github.com/NiiV3AU/YMU) | ≈ Built-in features | The all-in-one launcher for YimMenu (GTA V: Legacy & Enhanced). Features a seamless DLL update |
-| 933 | [YoudaoTranslator](https://github.com/wensonsmith/YoudaoTranslator) | ≈ Built-in features | Alfred Youdao Translate Workflow |
-| 934 | [YOURLS](https://github.com/bennett-sh/Flow.Launcher.Plugin.YOURLS) | Flow Launcher | This plugin allows you to quickly shorten URLs using your own YOURLS instance. |
-| 935 | [Youtube Downloader](https://github.com/DeepVoyager253/FlowLauncherYTDownload) | Flow Launcher | Download videos on youtube! usage: {-yt} {youtube link} |
-| 936 | [Yu-Gi-Oh! card search](https://github.com/pivotiiii/flow_launcher_ygo) | Flow Launcher | Searches for Yu-Gi-Oh! cards on ygoprodeck.com |
-| 937 | [zealdoc](https://github.com/Kwaadpepper/zealdoc) | ≈ Built-in features | A ULauncher extension providing quick search in Zeal docs |
-| 938 | [ZoxidePy](https://github.com/WantChane/Flow.Launcher.Plugin.ZoxidePy) | Flow Launcher | Zoxide integration for Flow Launcher, written in Python. |
+| 668 | [raycast-rex-sessions](https://github.com/esttorhe/raycast-rex-sessions) | ≈ Built-in features | Raycast extension to switch between Rex terminal sessions, sesh entries and zoxide directories |
+| 669 | [raycast-rippling-apps](https://github.com/AntonyGarand/raycast-rippling-apps) | ≈ Built-in features | Vibe coded raycast extension to let you quickly open a rippling app |
+| 670 | [raycast-sentry](https://github.com/jan-auer/raycast-sentry) | ≈ Built-in features | Raycast extension for Sentry |
+| 671 | [raycast-serie-a](https://github.com/anhthang/raycast-serie-a) | ≈ Built-in features | Stay up-to-date with the latest scores, and standings from the Italian Serie A football league. |
+| 672 | [raycast-sink](https://github.com/foru17/raycast-sink) | ≈ Built-in features | Raycast extension for managing short links via Sink - the Cloudflare-powered link shortener. |
+| 673 | [raycast-slack](https://github.com/klassm/raycast-slack) | ≈ Built-in features | Raycast extension to Search slack, including conversations and bookmarks |
+| 674 | [raycast-sourcegraph](https://github.com/bobheadxi/raycast-sourcegraph) | ≈ Built-in features | ️⃣ Deep Search and Code Search on Sourcegraph with Raycast |
+| 675 | [raycast-spellcheck](https://github.com/willdoescode/raycast-spellcheck) | ≈ Built-in features | A spell check extension for raycast |
+| 676 | [raycast-supabase](https://github.com/Rychillie/raycast-supabase) | ≈ Built-in features | A Raycast extension to manage your Supabase project. |
+| 677 | [raycast-svgl](https://github.com/1weiho/raycast-svgl) | ≈ Built-in features | Raycast extension of svgl |
+| 678 | [raycast-tailscale](https://github.com/samlinville/raycast-tailscale) | ≈ Built-in features | A Tailscale extension for Raycast that lets you quickly access the addresses of your Tailnet |
+| 679 | [raycast-toolkit](https://github.com/FezVrasta/raycast-toolkit) | ≈ Built-in features | Utilities and Components to extend the Raycast Extensions API functionalities |
+| 680 | [raycast-universal-updater](https://github.com/Balajitechlabs/raycast-universal-updater) | ≈ Built-in features | Raycast extension for Universal Updater — manage Android app updates from your Mac |
+| 681 | [raycast-unquarantine](https://github.com/chen86860/raycast-unquarantine) | ≈ Built-in features | Open Gatekeeper-blocked downloads from Raycast — one command, one confirm, no Touch ID |
+| 682 | [raycast-utc-time](https://github.com/Idnan/raycast-utc-time) | ≈ Built-in features | A simple raycast extension to quickly display and copy the current UTC time to the clipboard |
+| 683 | [raycast-wareki-calculator](https://github.com/takaesu-ug/raycast-wareki-calculator) | ≈ Built-in features | Raycast Extension 和暦と西暦の変換 |
+| 684 | [raycast-web-dev-measure](https://github.com/rauchg/raycast-web-dev-measure) | ≈ Built-in features | Raycast extension to quickly measure a site's performance using PageSpeed Insights |
+| 685 | [raycast-windows-extension-template](https://github.com/joaolucaswork/raycast-windows-extension-template) | ≈ Built-in features | A comprehensive template for building Windows-compatible Raycast extensions with extensive |
+| 686 | [raycast-x-elevenlabs](https://www.npmjs.com/package/raycast-x-elevenlabs) | ≈ Built-in features | Animated ASCII art terminal experience for ElevenLabs theme on ray.so |
+| 687 | [raycast-zotero](https://github.com/rudeigerc/raycast-zotero) | ≈ Built-in features | Raycast extension for Zotero |
+| 688 | [raycast_extensions_by_downloads](https://github.com/WToa/raycast_extensions_by_downloads) | ≈ Built-in features | Rank raycast extensions by downloads |
+| 689 | [Raycast_g4f](https://github.com/Zack4DEV/Raycast_g4f) | ≈ Built-in features | Raycast extension by @XInTheDark to use GPT, Claude, Llama, and more... all for FREE! + Full |
+| 690 | [raycast_ollama](https://github.com/MassimilianoPasquini97/raycast_ollama) | ≈ Built-in features | Raycast extention for Ollama |
+| 691 | [raycaster2](https://www.npmjs.com/package/raycaster2) | ≈ Built-in features | Raycasting engine for creating simple fps games |
+| 692 | [raycastui](https://github.com/tonka3000/raycastui) | ≈ Built-in features | Components and Utils for Raycast Extensions |
+| 693 | [raychain](https://www.npmjs.com/package/raychain) | ≈ Built-in features | RayChain -- Bringing LangChain to Raycast AI! |
+| 694 | [raydoom-core](https://www.npmjs.com/package/raydoom-core) | ≈ Built-in features | DOOM Shareware compiled to WebAssembly for Node.js (RayDoom core engine) |
+| 695 | [raydump](https://www.npmjs.com/package/raydump) | ≈ Built-in features | Decrypt a Raycast .rayconfig export with its password and extract your data as readable Markdown |
+| 696 | [rayext](https://www.npmjs.com/package/rayext) | ≈ Built-in features | A decentralized extension manager for Raycast. |
+| 697 | [raylite](https://crates.io/crates/raylite) | ≈ Built-in features | Lightweight, 0-dependency raycasting |
+| 698 | [rayngin](https://crates.io/crates/rayngin) | ≈ Built-in features | 3D 6DF framework/engine for approach&click quests in rectangular chambers with objects consisting |
+| 699 | [rayshot](https://www.npmjs.com/package/rayshot) | ≈ Built-in features | Generate beautiful code screenshots from ray.so via CLI |
+| 700 | [Raytrace](https://github.com/nitrogeo/Raytrace) | ≈ Built-in features | A Raycast theme for Flow Launcher. |
+| 701 | [raywoke](https://crates.io/crates/raywoke) | ≈ Built-in features | Extremely simple raycasting crate |
+| 702 | [rbush-full](https://www.npmjs.com/package/rbush-full) | ≈ Built-in features | High-performance 2D spatial index for rectangles (based on R-tree with bulk loading and bulk |
+| 703 | [RDP](https://github.com/MBeggiato/Flow.Launcher.Plugin.RDP) | Flow Launcher | RDP plugin for Flow |
+| 704 | [RecentProjectsOpen](https://github.com/Attack825/RecentProjectsOpen) | Flow Launcher | A plugin that enables quick access to recent projects across various IDEs like VSCode and Intellij idea efficiency. |
+| 705 | [Reddit Browser](https://github.com/Garulf/reddit-browser) | Flow Launcher | Search and browse Reddit. |
+| 706 | [redesigned-pancake](https://github.com/Sfedfcv/redesigned-pancake) | ≈ Built-in features | Skip to content github / docs Code Issues 80 Pull requests 35 Discussions Actions Projects 2 |
+| 707 | [Registry](https://github.com/JohnTheGr8/Flow.Plugin.RegJump) | Flow Launcher | Navigate the registry and jump to specific keys in Registry Editor. |
+| 708 | [Remind Me](https://github.com/Yusyuriv/Flow.Launcher.Plugin.RemindMe) | Flow Launcher | A plugin for setting reminders |
+| 709 | [Remove.bg](https://github.com/z1nc0r3/remove.bg) | Flow Launcher | Remove backgrounds from images |
+| 710 | [RemoveUSB](https://github.com/jonasw234/FlowLauncher.Plugin.RemoveUSB) | Flow Launcher | Removes USB drives |
+| 711 | [rename-images-with-ai-raycast-extension](https://github.com/husnainfareed/rename-images-with-ai-raycast-extension) | ≈ Built-in features | A Raycast extension that uses AI to intelligently rename screenshot and image files based on their |
+| 712 | [replicate-raycast](https://github.com/KevinBatdorf/replicate-raycast) | ≈ Built-in features | A Raycast Extension to view your replicate.com image collection |
+| 713 | [repojet](https://github.com/arashsheyda/repojet) | ≈ Built-in features | Search repositories across multiple GitHub organizations with custom aliases, bookmarks, and quick |
+| 714 | [repository-quick-launcher](https://github.com/RudraPatel2003/repository-quick-launcher) | ≈ Built-in features | A Flow Launcher plugin to quickly open codebases using your IDE of choice (VS Code, Cursor, Zed, |
+| 715 | [Respace-Raycast](https://github.com/Royal-lobster/Respace-Raycast) | ≈ Built-in features | Raycast extension to open various assets like apps, folders, terminal processes in a organized |
+| 716 | [restart-raycast](https://github.com/AlessandroCaula/restart-raycast) | ≈ Built-in features | Raycast extension that allows you to restart Raycast, releasing its RAM usage. |
+| 717 | [rex-inbox](https://github.com/xheisenbugx/rex-inbox) | ≈ Built-in features | Raycast extension: a T3 Code-style inbox (pin, inbox, working, snoozed, settled) for Rex panes |
+| 718 | [rexinator](https://github.com/alpeshvas/rexinator) | ≈ Built-in features | Raycast extension: show or start Rex projects |
+| 719 | [Ride Projects Helper](https://github.com/Javaro3/Flow.Launcher.Plugin.RiderWorkFlow) | Flow Launcher | this plugin will help you quickly work with projects in rider without toolbox installed |
+| 720 | [rip](https://github.com/iivinn/rip) | Flow Launcher | a plugin for ripping videos like CDs |
+| 721 | [Roblox Docs](https://github.com/Cens-r/flow-roblox-docs) | Flow Launcher | Search Roblox API documentation using Flow Launcher. |
+| 722 | [RollDice](https://github.com/lvonkacsoh/Flow.Launcher.RollDice) | Flow Launcher | Rolls the given dice and evaluates the expression |
+| 723 | [rtfm](https://github.com/cibere/Flow.Launcher.Plugin.rtfm) | Flow Launcher | a rtfm lookup plugin |
+| 724 | [rustsim-geometry](https://crates.io/crates/rustsim-geometry) | ≈ Built-in features | 2-D and 3-D geometric primitives and queries for rustsim (points, AABB, segments, rays, triangles, |
+| 725 | [ryot](https://github.com/bretthysuik/Flow.Launcher.Plugin.Ryot) | Flow Launcher | Search your ryot tracker |
+| 726 | [sandstone-raycast](https://www.npmjs.com/package/sandstone-raycast) | ≈ Built-in features | A library created with Sandstone |
+| 727 | [Scoop](https://github.com/xavialyra/Flow.Launcher.Plugin.Scoop) | Flow Launcher | Scoop plugin for Flow. Search and Manage for apps with Scoop |
+| 728 | [ScreenBrightness](https://github.com/cibere/Flow.Launcher.Plugin.ScreenBrightness) | Flow Launcher | Control the brightness of your monitors within flow |
+| 729 | [ScreenOCR](https://github.com/neo773/ScreenOCR) | ≈ Built-in features | ScreenOCR extension for Raycast on macOS |
+| 730 | [Search MDN](https://github.com/gabrielcarloto/flow-search-mdn) | Flow Launcher | Search MDN Web Docs |
+| 731 | [Search npm](https://github.com/gabrielcarloto/flow-search-npm) | Flow Launcher | Search npm packages |
+| 732 | [Search Unicode – Emoji](https://github.com/blueset/flow-search-unicode) | Flow Launcher | Search Emoji in the Unicode character set |
+| 733 | [Search-MDI](https://github.com/Garulf/Search-MDI) | Flow Launcher | Search materialdesignicons.com |
+| 734 | [search-omnifocus](https://github.com/rhydlewis/search-omnifocus) | ≈ Built-in features | Alfred workflow that allows free text searching of OmniFocus tasks |
+| 735 | [SearchScrapbox](https://github.com/AyasataInfo/SearchScrapbox) | Flow Launcher | Find pages within a project in Scrapbox. |
+| 736 | [sendme-extension](https://github.com/nazifishrak/sendme-extension) | ≈ Built-in features | Send files/folders directly from one computer to another without needing to upload them to the |
+| 737 | [SessionManager](https://github.com/rlichtarski/SessionManager) | ≈ Built-in features | Login/register app using Reqres REST API with auto-re-authentication when the app launches. The app |
+| 738 | [ShareX_Flow_Plugin](https://github.com/dufguix/Flow.Launcher.Plugin.ShareX) | Flow Launcher | Run ShareX capture, OCR, ... |
+| 739 | [ShikiFlow](https://github.com/NoPlagiarism/ShikiFlow) | Flow Launcher | Search anime/manga on Shikimori with Flow (Launcher) |
+| 740 | [shimmering-obsidian](https://github.com/chrisgrieser/shimmering-obsidian) | ≈ Built-in features | Alfred workflow with dozens of features for controlling your Obsidian vault. |
+| 741 | [shodan-raycast](https://github.com/owanesh/shodan-raycast) | ≈ Built-in features | Raycast extension for interacting with the Shodan API |
+| 742 | [Shortcuts](https://github.com/mantasjasikenas/flow-launcher-shortcuts-plugin) | Flow Launcher | Open user defined shortcut quickly from Flow Launcher |
+| 743 | [sidecast](https://www.npmjs.com/package/sidecast) | ≈ Built-in features | Sideload Raycast extensions |
+| 744 | [simple-analytics-raycast-extension](https://github.com/ayush-that/simple-analytics-raycast-extension) | ≈ Built-in features | Raycast extension to view Simple Analytics website statistics in your macOS menu bar |
+| 745 | [skhd_raycast](https://github.com/Pranav-Karra-3301/skhd_raycast) | ≈ Built-in features | Raycast Extension to view all SKHD commands and open skhdrc with ease |
+| 746 | [Smart Timestamps](https://github.com/DustofShadows/smart-timestamps-flowlauncher-plugin) | Flow Launcher | Generate smarter timestamps, look up dates, and copy them to your clipboard. |
+| 747 | [Snippets](https://github.com/Fermiz/Flow.Launcher.Snippets) | Flow Launcher | Simple plugin to save key/value snippets and copy to clipboard |
+| 748 | [Snippets](https://github.com/yu-xiaoyao/Flow.Launcher.Plugin.Snippets) | Flow Launcher | Manage name/value snippets and copy to clipboard |
+| 749 | [Sonarr Explorer](https://github.com/AtaraxyState/Sonarr-Explorer) | Flow Launcher | Control Sonarr from Flow Launcher. Features: View calendar, activity, and search library. |
+| 750 | [Sonarr Search](https://github.com/Garulf/sonarr-search) | Flow Launcher | Search your Sonarr server library |
+| 751 | [spatial-query](https://crates.io/crates/spatial-query) | ≈ Built-in features | Host-agnostic, N-dimensional spatial acceleration and query engine (BVH, ray/shape/overlap) over an |
+| 752 | [Spec-Flow](https://github.com/marcusgoll/Spec-Flow) | ≈ Built-in features | Turn product ideas into production launches with Spec-Driven Development. Repeatable Claude Code |
+| 753 | [spell-with-emojis-raycast](https://github.com/therzka/spell-with-emojis-raycast) | ≈ Built-in features | a Raycast extension for converting text into slack emojis |
+| 754 | [sportssync](https://github.com/daniyalmaster693/sportssync) | ≈ Built-in features | An All-in-One Sports Extension for Raycast |
+| 755 | [SpotifyPremium](https://github.com/fow5040/Flow.Launcher.Plugin.SpotifyPremium) | Flow Launcher | Spotify Premium for Flow Launcher |
+| 756 | [ssh-hub](https://github.com/Rhaluk/ssh-hub) | ≈ Built-in features | Raycast extension to connect to SSH servers, run saved commands and view basic resource status |
+| 757 | [StardewValleyWiki](https://github.com/ptagx/Flow.Launcher.Plugin.StardewValleyWiki) | Flow Launcher | A Flow Launcher plugin to search the Stardew Valley Wiki |
+| 758 | [Statis](https://github.com/asmpro7/StatisFlow) | Flow Launcher | Useful statistics plugin |
+| 759 | [Steam Account Switcher](https://github.com/cibere/Flow.Launcher.Plugin.SteamAccountSwitcher) | Flow Launcher | Switch your steam account using TcNo Account Switcher |
+| 760 | [Steam Search](https://github.com/Garulf/Steam-Search) | Flow Launcher | Search and launch your Steam Game library |
+| 761 | [SteamFlow](https://github.com/keekyslusus/SteamFlow) | Flow Launcher | Launch Steam games and search Steam store |
+| 762 | [StringUtils](https://github.com/t-tan/Flow.Launcher.Plugin.StringUtils) | Flow Launcher | a multi-purpose Flow Launcher plugin that supports UUID/GUID/random string generation, base64/URL encoding and decoding |
+| 763 | [superwhisper-raycast](https://github.com/superultrainc/superwhisper-raycast) | ≈ Built-in features | superwhisper Raycast extension |
+| 764 | [SVGl Plugin](https://github.com/abo3skr2019/SVGl-plugin) | Flow Launcher | Get SVGs Copied to your clipboard from svgl |
+| 765 | [Tailwindcss](https://github.com/areeburrub/tailwindcss-flow-launcher-plugin) | Flow Launcher | Search tailwindcss Docs |
+| 766 | [teak](https://github.com/praveenjuge/teak) | ≈ Built-in features | Save anything. Organize nothing. Your private library for links, images, notes and files, synced |
+| 767 | [Temp Cleaner](https://github.com/NDiiong/Flow.Launcher.Plugin.TempCleaner) | Flow Launcher | Temp Cleaner can help you delete all files in temporary folder (just run it) |
+| 768 | [Tenor](https://github.com/Jwiggiff/Flow-Launcher-Tenor-Plugin) | Flow Launcher | Searches Tenor for GIFs |
+| 769 | [TenorGIF](https://github.com/Garulf/TenorGIF) | Flow Launcher | Search Tenor for amazing GIFs! |
+| 770 | [termcast](https://github.com/remorses/termcast) | ≈ Built-in features | Turn any Raycast extension into a terminal user interface (TUI). Powered by opentui & react |
+| 771 | [TerrariaWiki](https://github.com/jonesy-b-dev/TerrariaWiki-flow-Plugin) | Flow Launcher | Plugin to search the Terraria wiki with |
+| 772 | [Text Formatter](https://github.com/Koalhack/Flow.Launcher.Plugin.Formatter) | Flow Launcher | Retrieve text from the clipboard and edit it using several custom scripts |
+| 773 | [threadlens](https://www.npmjs.com/package/threadlens) | ≈ Built-in features | Local search for your coding-agent sessions across Codex, Claude Code, Cursor, and more. |
+| 774 | [three-avbd](https://www.npmjs.com/package/three-avbd) | ≈ Built-in features | GPU rigid-body physics for Three.js (WebGPU): Augmented Vertex Block Descent. Tens of thousands of |
+| 775 | [three-mesh-bvh](https://www.npmjs.com/package/three-mesh-bvh) | ≈ Built-in features | A BVH implementation to speed up raycasting against three.js meshes. |
+| 776 | [three-pointcloud-raycast](https://www.npmjs.com/package/three-pointcloud-raycast) | ≈ Built-in features | BVH-accelerated drop-in replacement for THREE.Raycaster on Potree point clouds, returning exactly |
+| 777 | [threejs-heightfield](https://www.npmjs.com/package/threejs-heightfield) | ≈ Built-in features | Bake three.js meshes into fast heightfields: height lookup, slope and ray-marching for placing |
+| 778 | [Time To Beat](https://github.com/Bharathraj-K/Flow.Launcher.Plugin.timetobeat) | Flow Launcher | Returns average game completion time using HowLongToBeat |
+| 779 | [Timer](https://github.com/pivotiiii/flow_launcher_timer) | Flow Launcher | Set timers and alarms. |
+| 780 | [timers-for-raycast](https://github.com/ThatNerdSquared/timers-for-raycast) | ≈ Built-in features | A lightweight, Raycast-native extension allowing you to start and stop countdown timers, |
+| 781 | [Timestamp](https://github.com/Zeroto521/Flow.Launcher.Plugin.Timestamp) | Flow Launcher | A time plugin for Flow. |
+| 782 | [Timezone Conversion](https://github.com/Jwiggiff/Flow-Launcher-Timezone-Conversion-Plugin) | Flow Launcher | Converts a time from one timezone to another |
+| 783 | [TimeZones-Alfred](https://github.com/jaroslawhartman/TimeZones-Alfred) | ≈ Built-in features | Alfred Workflow |
+| 784 | [TinyUrlPlugin](https://github.com/DevHJS/Flow.Launcher.Plugin.TinyUrlPlugin) | Flow Launcher | a plugin that use tinyurl api, it's very basic but powerful |
+| 785 | [tldr-alfred](https://github.com/cs1707/tldr-alfred) | ≈ Built-in features | tldr alfred workflow |
+| 786 | [Todoist](https://github.com/jjw24/Wox.Plugin.Todoist) | Flow Launcher | A plugin to add tasks to todoist. |
+| 787 | [Todos](https://github.com/Or1g3n/Flow.Launcher.Plugin.Todos) | Flow Launcher | A simple yet effective todo app. |
+| 788 | [Toggl Track](https://github.com/JamesNZL/flow-toggl-plugin) | Flow Launcher | A time tracking plugin for Flow Launcher using Toggl Track |
+| 789 | [tools-raycast-search-extension](https://github.com/program247365/tools-raycast-search-extension) | ≈ Built-in features | A raycast extension to search tools.kbr.sh |
+| 790 | [Totp](https://github.com/mastdiekin/Flow.Launcher.Plugin.Totp) | Flow Launcher | TOTP Generator (2FA keys) |
+| 791 | [trackyourtime](https://github.com/trebeljahr/trackyourtime) | ≈ Built-in features | Free, open-source time tracker for freelancers that turns billable hours into reports and invoices, |
+| 792 | [Translation](https://github.com/cenyG/flow-launch-translate-plugin) | Flow Launcher | Node.js Translation plugin with Google Translate |
+| 793 | [Translation Tool](https://github.com/qjcXu/Flow.Launcher.Translation) | Flow Launcher | A translation plugin by Baidu Translate |
+| 794 | [treehopper](https://github.com/insanoid/treehopper) | ≈ Built-in features | Tools to use Git Worktree productively with Raycast or Alfred 🪾 |
+| 795 | [TrueWin11Dark](https://github.com/okrroni/TrueWin11Dark) | ≈ Built-in features | This is a dark theme for Flow Launcher that tries to imitate the style of Windows 11 |
+| 796 | [ts-raycasting](https://www.npmjs.com/package/ts-raycasting) | ≈ Built-in features | Raycasting in typescript |
+| 797 | [tsr](https://github.com/tech-branch/tsr) | ≈ Built-in features | Simple csv-based timetracker for Raycast and Alfred |
+| 798 | [Twitchy](https://github.com/Garulf/twitchy) | Flow Launcher | Search and stream Twitch.tv |
+| 799 | [TwoFactorAuthenticator](https://github.com/yu-xiaoyao/Flow.Launcher.Plugin.TwoFactorAuthenticator) | Flow Launcher | Two Factor Authenticator HTOP Code Generate Plugin |
+| 800 | [typewhisper-raycast](https://github.com/TypeWhisper/typewhisper-raycast) | ≈ Built-in features | Raycast extension for TypeWhisper - voice dictation, history search, profile management |
+| 801 | [uFlow](https://github.com/haimbilia/uFlow) | ≈ Built-in features | A WiiU Launcher |
+| 802 | [ulauncher-1dictionary](https://github.com/JihongJu/ulauncher-1dictionary) | ≈ Built-in features | 1Dictionary helps you access all your favourite dictionaries easily via Ulauncher. |
+| 803 | [ulauncher-albert-calculate-anything](https://github.com/tchar/ulauncher-albert-calculate-anything) | ≈ Built-in features | A ULauncher/Albert extension that supports currency, units and date time conversion, as well as a |
+| 804 | [ulauncher-albert-files](https://github.com/tchar/ulauncher-albert-files) | ≈ Built-in features | Ulauncher/Albert extension to search files and directories. Uses caching, gitignore style to ignore |
+| 805 | [ulauncher-apty](https://github.com/sergius02/ulauncher-apty) | ≈ Built-in features | This is an extension for ULauncher, it helps you to search and install your APT package! |
+| 806 | [ulauncher-bluetooth](https://github.com/Rapha149/ulauncher-bluetooth) | ≈ Built-in features | Powerful Ulauncher tool for managing Bluetooth devices |
+| 807 | [ulauncher-brave-search](https://github.com/AntonioCarioca/ulauncher-brave-search) | ≈ Built-in features | A simple Ulauncher extension that lets you search directly using Brave Search. |
+| 808 | [ulauncher-clipboard](https://github.com/friday/ulauncher-clipboard) | ≈ Built-in features | Ulauncher clipboard management with Clipman, Clipster, CopyQ or GPaste |
+| 809 | [ulauncher-colorconverter](https://github.com/sergius02/ulauncher-colorconverter) | ≈ Built-in features | This is an extension for ULauncher, it helps you to convert color codes in multiple formats |
+| 810 | [ulauncher-deepl](https://github.com/Rapha149/ulauncher-deepl) | ≈ Built-in features | A powerful DeepL translator for Ulauncher. |
+| 811 | [ulauncher-doviz](https://github.com/manahter/ulauncher-doviz) | ≈ Built-in features | Ulauncher - Döviz, Altın, Kur bilgileri |
+| 812 | [ulauncher-duckduckgo](https://github.com/mikebarkmin/ulauncher-duckduckgo) | ≈ Built-in features | An ulauncher extension for DuckDuckGo |
+| 813 | [ulauncher-emoji](https://github.com/Ulauncher/ulauncher-emoji) | ≈ Built-in features | Emoji Extension |
+| 814 | [ulauncher-extension-list](https://github.com/ralcaidev/ulauncher-extension-list) | ≈ Built-in features | Ulauncher extension that shows all installed extensions |
+| 815 | [ulauncher-extension-masscode-integration](https://github.com/mathe00/ulauncher-extension-masscode-integration) | ≈ Built-in features | Instantly search and access your MassCode snippets like a pro, right from Ulauncher – because who |
+| 816 | [ulauncher-fast-open](https://github.com/haddystuff/ulauncher-fast-open) | ≈ Built-in features | Simple and customizable Ulauncher extension that quickly searches and opens files/directories with |
+| 817 | [ulauncher-flathub-manager](https://github.com/damian-ds7/ulauncher-flathub-manager) | ≈ Built-in features | A Ulauncher extension to browse, install, and manage Flathub apps and your installed Flatpaks |
+| 818 | [ulauncher-fzf](https://github.com/hillaryychan/ulauncher-fzf) | ≈ Built-in features | Find files and directories in Ulauncher using fzf (and fd) |
+| 819 | [ulauncher-gemini-direct](https://github.com/kalligator/ulauncher-gemini-direct) | ≈ Built-in features | Get answers from Gemini AI directly in your Ulauncher window. |
+| 820 | [ulauncher-gnome-control-center](https://github.com/noam09/ulauncher-gnome-control-center) | ≈ Built-in features | ⚙ Ulauncher extension for accessing GNOME Control Center settings panels |
+| 821 | [ulauncher-gnome-extensions-prefs](https://github.com/andr3slelouch/ulauncher-gnome-extensions-prefs) | ≈ Built-in features | Ulauncher extensions for launching a Gnome Extensions preference if available |
+| 822 | [ulauncher-gnome-session-actions](https://github.com/claudiosanches/ulauncher-gnome-session-actions) | ≈ Built-in features | Ulauncher extension to quickly access GNOME session actions. |
+| 823 | [ulauncher-gnome-settings](https://github.com/friday/ulauncher-gnome-settings) | ≈ Built-in features | Direct access to Gnome setting panels with Ulauncher |
+| 824 | [ulauncher-gpt](https://github.com/Trafitto/ulauncher-gpt) | ≈ Built-in features | Easily ask something to ChatGPT |
+| 825 | [ulauncher-hackernews](https://github.com/diogox/ulauncher-hackernews) | ≈ Built-in features | A ULauncher extension to interact with the HackerNews API |
+| 826 | [ulauncher-hash](https://github.com/Ulauncher/ulauncher-hash) | ≈ Built-in features | Ulauncher extension to hash strings with md5, sha1, sha256 and more |
+| 827 | [ulauncher-inkdrop](https://github.com/Chanakan5591/ulauncher-inkdrop) | ≈ Built-in features | An Ulauncher plugin to open note in inkdrop |
+| 828 | [ulauncher-IP-Analysis](https://github.com/manahter/ulauncher-IP-Analysis) | ≈ Built-in features | IP interrogator via ip-api.com |
+| 829 | [ulauncher-ip-lookup](https://github.com/munim/ulauncher-ip-lookup) | ≈ Built-in features | ULauncher extension for IP lookup using |
+| 830 | [ulauncher-keepassxc](https://github.com/pbkhrv/ulauncher-keepassxc) | ≈ Built-in features | Ulauncher extension to quickly search a KeePassXC password manager database |
+| 831 | [ulauncher-kill](https://github.com/Ulauncher/ulauncher-kill) | ≈ Built-in features | This Ulauncher extension can kill user processes |
+| 832 | [ulauncher-linguee](https://github.com/tcelestino/ulauncher-linguee) | ≈ Built-in features | Simple ULauncher ( extension allows you find defintions of words using Linguee.com. |
+| 833 | [ulauncher-movie-extension](https://github.com/Gwilym-Rutherford/ulauncher-movie-extension) | ≈ Built-in features | watch movies through uluancher |
+| 834 | [ulauncher-nordvpn](https://github.com/plibither8/ulauncher-nordvpn) | ≈ Built-in features | 🔑 Connect to and disconnect from NordVPN from Ulauncher |
+| 835 | [ulauncher-notes-nv](https://github.com/pbkhrv/ulauncher-notes-nv) | ≈ Built-in features | Ulauncher extension to search, store and retrieve plain text notes, inspired by NotationalVelocity |
+| 836 | [ulauncher-numconverter](https://github.com/Troublor/ulauncher-numconverter) | ≈ Built-in features | A ulauncher extension to convert numbers between decimal, hexadecimal and binary formats. |
+| 837 | [ulauncher-obsidian](https://github.com/mikebarkmin/ulauncher-obsidian) | ≈ Built-in features | An ulauncher extension for obsidian.md |
+| 838 | [ulauncher-password-generator](https://github.com/itsOmidKarami/ulauncher-password-generator) | ≈ Built-in features | Password Generator Extention for Ulauncher |
+| 839 | [ulauncher-playerctl](https://github.com/abhishekmj303/ulauncher-playerctl) | ≈ Built-in features | Ulauncher extension for controlling any media player using playerctl |
+| 840 | [ulauncher-pomodoro](https://github.com/yyoel/ulauncher-pomodoro) | ≈ Built-in features | A full-featured Pomodoro timer extension for Ulauncher with focus and break cycles, desktop |
+| 841 | [ulauncher-pons](https://github.com/alibaghernejad/ulauncher-pons) | ≈ Built-in features | A Ulauncher extension to look up words in the Pons dictionary. |
+| 842 | [ulauncher-protondb-search](https://github.com/NoXPhasma/ulauncher-protondb-search) | ≈ Built-in features | Ulauncher extension to search on ProtonDB |
+| 843 | [ulauncher-protonvpn](https://github.com/claudiosanches/ulauncher-protonvpn) | ≈ Built-in features | Ulauncher extension to control Proton VPN from your launcher. |
+| 844 | [ulauncher-pydoc](https://github.com/pbkhrv/ulauncher-pydoc) | ≈ Built-in features | Ulauncher extension to search and view installed Python 3 modules' and packages' built-in |
+| 845 | [ulauncher-remmina](https://github.com/noam09/ulauncher-remmina) | ≈ Built-in features | 🖥 A Ulauncher extension for quick access to Remmina profiles |
+| 846 | [ulauncher-rubygems](https://github.com/JuanVqz/ulauncher-rubygems) | ≈ Built-in features | Quickly search for Ruby Gems on RubyGems.org |
+| 847 | [ulauncher-shortit](https://github.com/sergius02/ulauncher-shortit) | ≈ Built-in features | This is an extension for ULauncher, it helps you to short your URLs with multiple services |
+| 848 | [ulauncher-snippets](https://github.com/mikebarkmin/ulauncher-snippets) | ≈ Built-in features | A Snippets extensions for Ulauncher |
+| 849 | [ulauncher-spotify-api](https://github.com/the-lay/ulauncher-spotify-api) | ≈ Built-in features | Control Spotify clients on any device with ulauncher |
+| 850 | [ulauncher-stream-anime](https://github.com/soumiknandi/ulauncher-stream-anime) | ≈ Built-in features | A simple ulauncher extension for anime lovers to stream anime directly from Ulauncher, keeping |
+| 851 | [ulauncher-subl-projects](https://github.com/molnarmark/ulauncher-subl-projects) | ≈ Built-in features | 💡 Sublime Text Project Manager for Ulauncher |
+| 852 | [ulauncher-timer](https://github.com/Ulauncher/ulauncher-timer) | ≈ Built-in features | Timer Extension |
+| 853 | [ulauncher-toggl-extension](https://github.com/ddkasa/ulauncher-toggl-extension) | ≈ Built-in features | Toggl time tracker extension for Ulauncher on Linux. |
+| 854 | [ulauncher-translate](https://github.com/manahter/ulauncher-translate) | ≈ Built-in features | Ulauncher Google Translate |
+| 855 | [ulauncher-translator](https://github.com/YogurtTheHorse/ulauncher-translator) | ≈ Built-in features | Simple translator for using translate-shell |
+| 856 | [ulauncher-two-factor-authenticator](https://github.com/endorama/ulauncher-two-factor-authenticator) | ≈ Built-in features | Ulauncher extension to generate 2FA tokens securely |
+| 857 | [ulauncher-unicode](https://github.com/zensoup/ulauncher-unicode) | ≈ Built-in features | A Ulauncher extension for searching unicode characters and copying them to the clipboard. |
+| 858 | [ulauncher-units](https://github.com/noam09/ulauncher-units) | ≈ Built-in features | 🔁 Ulauncher extension for quick unit conversion |
+| 859 | [ulauncher-vim](https://github.com/ubuntupunk/ulauncher-vim) | ≈ Built-in features | ulauncher vim command prompter |
+| 860 | [ulauncher-vivaldi-profiles](https://github.com/kamiazya/ulauncher-vivaldi-profiles) | ≈ Built-in features | Ulauncher extension for launching Vivaldi using a chosen user profile. |
+| 861 | [ulauncher-vscode-recent](https://github.com/plibither8/ulauncher-vscode-recent) | ≈ Built-in features | 💻 Open recent VS Code folders and files using Ulauncher |
+| 862 | [ulauncher-whereby-meeting](https://github.com/dammyammy/ulauncher-whereby-meeting) | ≈ Built-in features | Ulauncher Whereby Extension |
+| 863 | [ulauncher-wiki-search](https://github.com/zakuciael/ulauncher-wiki-search) | ≈ Built-in features | Ulauncher extension that lets you search and open MediaWiki pages |
+| 864 | [ulauncher-window-manager](https://github.com/gnikolaos/ulauncher-window-manager) | ≈ Built-in features | Ulauncher extension for managing and controlling windows on gnome. |
+| 865 | [ulauncher-xfwm-workspace-switcher](https://github.com/dflock/ulauncher-xfwm-workspace-switcher) | ≈ Built-in features | Linux/X11 Workspace Switcher plugin for Ulauncher |
+| 866 | [ulauncher-z-search](https://github.com/dcervenkov/ulauncher-z-search) | ≈ Built-in features | Fast z-style directory search extension for Ulauncher |
+| 867 | [ulauncher-zeal](https://github.com/pbkhrv/ulauncher-zeal) | ≈ Built-in features | Ulauncher extension to query Zeal offline documentation browser |
+| 868 | [ulauncher-zoom](https://github.com/plibither8/ulauncher-zoom) | ≈ Built-in features | 📹 Join a Zoom meeting quickly from Ulauncher |
+| 869 | [Unicode Finder](https://github.com/z1nc0r3/Unicode-Finder-Plugin) | Flow Launcher | Find Unicode characters by name. |
+| 870 | [unicode-symbols-search](https://github.com/bevesce/unicode-symbols-search) | ≈ Built-in features | find unicode symbols using alfred workflow |
+| 871 | [Uninstaller+](https://github.com/Jack251970/Flow.Launcher.Plugin.UninstallerPlus) | Flow Launcher | Easily uninstall desktop and Microsoft store programs based on Bulk-Crap-Uninstaller |
+| 872 | [Unit converter](https://github.com/gissehel/BarLauncher-UnitConverter) | Flow Launcher | Convert between physical units |
+| 873 | [Unity 3D Helper](https://github.com/falldeaf/unity-flowlauncher) | Flow Launcher | Unity3D project list/launcher |
+| 874 | [Unity Engine](https://github.com/LeLocTai/Flow.Launcher.Plugin.UnityEngine) | Flow Launcher | Launch Unity Projects |
+| 875 | [Unity Projects Launcher](https://github.com/Ghost-Miner/Unity-project-launcher-plugin) | Flow Launcher | adds an option to launch Unity projects from Flow Launcher |
+| 876 | [UnityExtensions.MeshIntersection](https://github.com/garettbass/UnityExtensions.MeshIntersection) | ≈ Built-in features | Perform a raycast against one or more meshes. |
+| 877 | [universal-selection](https://www.npmjs.com/package/universal-selection) | ≈ Built-in features | Universal file selection getter for Raycast extensions |
+| 878 | [update-clash-subscription](https://github.com/JakeLaoyu/update-clash-subscription) | ≈ Built-in features | raycast extension to update clash subscription & insert custom rules |
+| 879 | [UpsetGalgame](https://github.com/iuohua/FlowLauncherPlugin-upsetGalgame) | Flow Launcher | Search galgame on shinnku.com |
+| 880 | [UrbanDictionary](https://github.com/jewdev/Flow.Launcher.Plugin.UrbanDictionary) | Flow Launcher | Get the definition of any word using Urban Dictionary |
+| 881 | [URL Shortener](https://github.com/z1nc0r3/URL-Shortener-Plugin) | Flow Launcher | Plugin to shorten URLs |
+| 882 | [useful-raycast-extensions](https://github.com/fonimus/useful-raycast-extensions) | ≈ Built-in features | Some useful raycast extensions |
+| 883 | [utils](https://github.com/raycast/utils) | ≈ Built-in features | Set of utilities to streamline building Raycast extensions |
+| 884 | [UUID Generator](https://github.com/vladislav-atakhanov/Flow.Plugin.UUID) | Flow Launcher | Generate uuid4 and add to your clipboard. |
+| 885 | [UvxPy](https://github.com/cibere/Flow.Launcher.Plugin.uvxpy) | Flow Launcher | a thin wrapper over uv's tooling management |
+| 886 | [vanguard-Comercio-inc](https://github.com/Vanguard-Comercio-inc/vanguard-Comercio-inc) | ≈ Built-in features | Vanguard Comercio īnC is a trusted authority in the digital currency investment domain. Our |
+| 887 | [vector-embedded-finder](https://github.com/hughminhphan/vector-embedded-finder) | ≈ Built-in features | Local multimodal memory with semantic search. Gemini Embedding 2 + ChromaDB + Raycast extension. |
+| 888 | [vibe-editing](https://github.com/davidcervinka/vibe-editing) | ≈ Built-in features | Vibe coding, but for video. Launch films, aftermovies & reels — cut, scored and shipped by talking |
+| 889 | [VimCheatSheet](https://github.com/MoAlSeifi) | Flow Launcher | Search Vim commands with Flow Launcher. |
+| 890 | [Visual Studio Launcher](https://github.com/Odotocodot/VisualStudio4Flow) | Flow Launcher | Open your recent solutions, projects and files in Visual Studio |
+| 891 | [Volcano Translation](https://github.com/wangzmg/Flow.Launcher.VolcanoTranslation) | Flow Launcher | A translation plugin using VolcEngine Translation API |
+| 892 | [VolumeFlow](https://github.com/asmpro7/VolumeFlow) | Flow Launcher | Plugin for control your Sound Volume |
+| 893 | [voxel-traversal](https://crates.io/crates/voxel-traversal) | ≈ Built-in features | Traverse through all voxels in a 3d space from a start position to an end position. |
+| 894 | [VS Code Workspaces](https://github.com/taooceros/Flow.Plugin.VSCodeWorkspace) | Flow Launcher | Opens workspaces, remote machines (SSH or Codespaces) and containers, previously opened in VS Code. |
+| 895 | [vsw-extension](https://github.com/barathbheeman/vsw-extension) | ≈ Built-in features | Ulauncher Extension to list and open vs code workspaces |
+| 896 | [wa](https://github.com/mihaicrisan04/wa) | ≈ Built-in features | Local WhatsApp engine: SQLite history, HTTP API, scoped MCP server, CLI and Raycast extension |
+| 897 | [Wallpaper Changer](https://github.com/ImNotVarun/Flow.Launcher.Plugin.WallpaperChanger) | Flow Launcher | Change wallpaper using Pexels API |
+| 898 | [Wallpaper Engine Profile Selector](https://github.com/Garulf/wallpaper-engine-profile-selector) | Flow Launcher | Change your Wallpaper Engine Profile |
+| 899 | [Wallpaper Searcher](https://github.com/zkwokleung/Flow.Launcher.Plugin.WallpaperSearcher) | Flow Launcher | A plugin for quickly searching for wallpapers |
+| 900 | [watertight-ray-triangle-intersection](https://www.npmjs.com/package/watertight-ray-triangle-intersection) | ≈ Built-in features | An implementation of the Watertight Ray/Triangle Intersection algorithm |
+| 901 | [Weather](https://github.com/adielBm/Flow.Launcher.Plugin.Weather) | Flow Launcher | Get weather information for a location |
+| 902 | [WebApp launcher](https://github.com/gissehel/BarLauncher-WebApp) | Flow Launcher | Start a URL in a webapp mode |
+| 903 | [WebsiteOpener](https://github.com/Zephyr-Wach/WebsiteOpener) | Flow Launcher | Quickly open and manage frequently visited websites. |
+| 904 | [wechat](https://github.com/RaffeYang/wechat) | ≈ Built-in features | A Raycast extension for Wechat to quickly search your contacts and chat.Raycast |
+| 905 | [wechat-alfred-workflow](https://github.com/TKkk-iOSer/wechat-alfred-workflow) | ≈ Built-in features | wechat workflow for Alfred：微信快速发送消息 & 打开聊天窗口 & 查看聊天记录 & more… |
+| 906 | [WeChatTweak](https://github.com/sunnyyoung/WeChatTweak) | ≈ Built-in features | A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦截与多开 🔨 |
+| 907 | [When to Expect](https://github.com/jonasw234/FlowLauncher.Plugin.WhenToExpect) | Flow Launcher | Calculates how many tries are needed to expect an event (by default with ≥ 50 % probability). |
+| 908 | [whisper-raycast-extension](https://github.com/Spuddy10345/whisper-raycast-extension) | ≈ Built-in features | Effortlessly convert your speech to text directly within Raycast using the power of whisper.cpp. |
+| 909 | [whyliam.workflows.youdao](https://github.com/whyliam/whyliam.workflows.youdao) | ≈ Built-in features | 使用有道翻译你想知道的单词和语句 |
+| 910 | [Win Hotkey](https://github.com/AminSallah/Flow.Launcher.Plugin.WinHotkey) | Flow Launcher | Trigger Flow Launcher by Win Key |
+| 911 | [Window Manager](https://github.com/Jack251970/Flow.Launcher.Plugin.WindowManager) | Flow Launcher | Easily move and resize application windows |
+| 912 | [Window Services](https://github.com/Garulf/window-services) | Flow Launcher | Start and stop Windows services. |
+| 913 | [Window Walker](https://github.com/taooceros/Flow.Plugin.WindowWalker) | Flow Launcher | Alt-Tab alternative enabling searching through your windows. |
+| 914 | [Windows Dark Mode Toggle](https://github.com/Garulf/windows-dark-mode-toggle) | Flow Launcher | Toggle Window's Dark & Light modes |
+| 915 | [Windows Startup](https://github.com/garulf/windows_startup) | Flow Launcher | Control Windows start-up programs. |
+| 916 | [Windows Terminal Profile Launcher](https://github.com/SamuelJanas/Flow.Launcher.Plugin.WTPL) | Flow Launcher | Launch Windows Terminal with predefined configurations |
+| 917 | [Windows Terminal profiles](https://github.com/paradox00/Flow.Launcher.Plugin.WindowsTerminal) | Flow Launcher | Windows Terminal profiles launcher |
+| 918 | [Windows-11-Productive-Rice-Configs](https://github.com/Somrat10369/Windows-11-Productive-Rice-Configs) | ≈ Built-in features | Windows 11 productivity setup with GlazeWM, YASB, Flow Launcher, Yazi, Windhawk, Oh My Posh, |
+| 919 | [WinSCP](https://github.com/kosz78/Flow.Launcher.Plugin.WinSCP) | Flow Launcher | Launch WinSCP Sessions |
+| 920 | [WinsFlow](https://github.com/asmpro7/WinsFlow) | Flow Launcher | Plugin to control your windows |
+| 921 | [WireGuard](https://github.com/flooxo/Flow.Plugin.WireGuard) | Flow Launcher | Connect to VPN via WireGuard interfaces |
+| 922 | [Wordle](https://github.com/cibere/Flow.Launcher.Plugin.Wordle) | Flow Launcher | An implimentation of the popular nytimes game called wordle for flow launcher |
+| 923 | [Wordnik Dictionary](https://github.com/cibere/Flow.Launcher.Plugin.WordNikDictionary/tree/v2.1.0) | Flow Launcher | A feature-packed that lets you see stuff like definitions for words using wordnik. |
+| 924 | [WordReference](https://github.com/LeoDupont/Flow.Launcher.Plugin.WordReference) | Flow Launcher | WordReference translations (es, en, fr, it) |
+| 925 | [Workflowy](https://github.com/brunolm/workflowy-wf) | Flow Launcher | Quick save items to Workflowy |
+| 926 | [Workspacer](https://github.com/gissehel/BarLauncher-Workspacer) | Flow Launcher | Create and manage workspaces |
+| 927 | [WSL File Search](https://github.com/sajxx/WSL-File-Search) | Flow Launcher | Search files inside WSL using fd with seamless Windows integration |
+| 928 | [WSLScriptRunner](https://github.com/renzocastillo/WSLScriptRunner) | ≈ Built-in features | 🚀 WSL Script Runner - A Flow Launcher plugin that lets you instantly find and execute WSL shell |
+| 929 | [xlaude-raycast](https://github.com/sarth6/xlaude-raycast) | ≈ Built-in features | Raycast extension for xlaude — manage AI coding sessions in isolated git worktrees. Launch, switch, |
+| 930 | [yapnotes](https://www.npmjs.com/package/yapnotes) | ≈ Built-in features | Just yap — your meeting notes write themselves. Record, transcribe, and summarize with Claude. |
+| 931 | [YMU](https://github.com/NiiV3AU/YMU) | ≈ Built-in features | The all-in-one launcher for YimMenu (GTA V: Legacy & Enhanced). Features a seamless DLL update |
+| 932 | [YoudaoTranslator](https://github.com/wensonsmith/YoudaoTranslator) | ≈ Built-in features | Alfred Youdao Translate Workflow |
+| 933 | [YOURLS](https://github.com/bennett-sh/Flow.Launcher.Plugin.YOURLS) | Flow Launcher | This plugin allows you to quickly shorten URLs using your own YOURLS instance. |
+| 934 | [Youtube Downloader](https://github.com/DeepVoyager253/FlowLauncherYTDownload) | Flow Launcher | Download videos on youtube! usage: {-yt} {youtube link} |
+| 935 | [Yu-Gi-Oh! card search](https://github.com/pivotiiii/flow_launcher_ygo) | Flow Launcher | Searches for Yu-Gi-Oh! cards on ygoprodeck.com |
+| 936 | [zealdoc](https://github.com/Kwaadpepper/zealdoc) | ≈ Built-in features | A ULauncher extension providing quick search in Zeal docs |
+| 937 | [ZoxidePy](https://github.com/WantChane/Flow.Launcher.Plugin.ZoxidePy) | Flow Launcher | Zoxide integration for Flow Launcher, written in Python. |

@@ -41,8 +41,8 @@ Search by the name of the program you want to replace, browse by category, and p
 | 🎹 | [Music creation and audio tools](categories/music-creation.md) | 2141 |
 | 🎨 | [Learn: Design, drawing, photo and video](categories/learn-design.md) | 5195 |
 | 🧰 | [Best developer tools](categories/dev-essentials.md) | 53 |
-| 🔌 | [Learn: Electronics and 3D printing](categories/learn-hardware.md) | 2386 |
-| 🗣️ | [Learn: Human languages](categories/learn-languages.md) | 2822 |
+| 🔌 | [Learn: Electronics and 3D printing](categories/learn-hardware.md) | 2385 |
+| 🗣️ | [Learn: Human languages](categories/learn-languages.md) | 2821 |
 
 ## Alternatives
 
@@ -54,7 +54,7 @@ Search by the name of the program you want to replace, browse by category, and p
 | 🛠️ | [Programming and DevOps](categories/development.md) | 39114 |
 | 🎮 | [Entertainment and games](categories/entertainment.md) | 9391 |
 | 📋 | [Productivity](categories/productivity.md) | 4585 |
-| 🔒 | [Privacy and security](categories/privacy.md) | 5012 |
+| 🔒 | [Privacy and security](categories/privacy.md) | 5010 |
 | 🎬 | [Multimedia](categories/media.md) | 5027 |
 | ⚙️ | [Automation](categories/automation.md) | 3305 |
 | 🩺 | [Health and fitness](categories/health.md) | 3553 |
@@ -70,14 +70,14 @@ Search by the name of the program you want to replace, browse by category, and p
 
 | | Category | Entries |
 |---|---|---:|
-| 💜 | [Discord mods, plugins and themes](categories/mods-discord.md) | 1257 |
-| 🎧 | [Spotify and Spicetify add-ons](categories/mods-spotify.md) | 560 |
+| 💜 | [Discord mods, plugins and themes](categories/mods-discord.md) | 1256 |
+| 🎧 | [Spotify and Spicetify add-ons](categories/mods-spotify.md) | 556 |
 | 🕹️ | [Steam and Steam Deck add-ons](categories/mods-steam.md) | 644 |
-| 🧭 | [Browser userscripts and themes](categories/mods-browser.md) | 2166 |
+| 🧭 | [Browser userscripts and themes](categories/mods-browser.md) | 2160 |
 | ⌨️ | [Code editor plugins and themes](categories/mods-editors.md) | 11713 |
 | 🗒️ | [Note app plugins and themes](categories/mods-notes.md) | 17194 |
 | 🏠 | [Home Assistant add-ons](categories/mods-home-assistant.md) | 9047 |
-| 🚀 | [Launcher plugins](categories/mods-launchers.md) | 938 |
+| 🚀 | [Launcher plugins](categories/mods-launchers.md) | 937 |
 | 🧩 | [Other app mods and plugins](categories/mods-apps.md) | 1363 |
 
 ## How to use

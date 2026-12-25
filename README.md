@@ -5,9 +5,13 @@
 <p align="center">Find an alternative to almost anything. Awesome Selfhosted Alternatives is a searchable catalog of 210,000+ entries: open-source and self-hosted alternatives to popular apps and SaaS, mods, plugins and themes for the tools you already use, and resources for learning to code.
 Search by the name of the program you want to replace, browse by category, and pick what fits you. Not every entry is open source or self-hostable, and many were imported automatically, so check the licence and project activity before you rely on one.</p>
 
+<div align="center">
+
 📍 **New here? See [START-HERE.md](START-HERE.md) for learning paths.**
 
-**🔎 [Search all programs](https://7nullbyte.github.io/awesome-selfhosted-alternatives/)** 
+🔎 **[Search all programs](https://7nullbyte.github.io/awesome-selfhosted-alternatives/)**
+
+</div>
 
 
 ## Learn and build

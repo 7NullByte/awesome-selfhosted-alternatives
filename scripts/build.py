@@ -9,7 +9,8 @@ for path in sorted((ROOT / "categories").glob("*.md")):
     counts[path.name] = sum(1 for line in lines if ROW.match(line))
     
 (ROOT / "docs" / "files.js").write_text(
-    f"window.FILES={json.dumps(files, ensure_ascii=False, indent=1)};\n", encoding="utf-8")
+    f"window.FILES={json.dumps(files, ensure_ascii=False, indent=1)};\n"
+    f"window.COUNTS={json.dumps(counts, indent=1)};\n", encoding="utf-8")
 
 total = sum(counts.values())
 readme = ROOT / "README.md"

@@ -86,57 +86,52 @@
     return projects;
   }
 
-  async function fetchCategory(filename, category) {
+  async function fetchCategory(filename) {
     const response = await fetch(BASE_URL + filename);
-
-    if (!response.ok) {
-      throw new Error(`${filename}: HTTP ${response.status}`);
-    }
-
-    return parseRows(await response.text(), category);
-  }
-
-  async function refreshData() {
-    const results = await Promise.allSettled(
-      Object.entries(FILES).map(([file, category]) =>
-        fetchCategory(file, category)
-      )
-    );
-
-    const rows = results
-      .filter(result => result.status === "fulfilled")
-      .flatMap(result => result.value);
-
-    console.log("Category results:", results);
-    console.log("Projects found:", rows.length);
-
-    if (!rows.length) {
-      throw new Error("No projects were found.");
-    }
-
-    window.DATA.rows = rows;
-    window.DATA.cats = [
-      ...new Set(rows.map(project => project.category))
-    ].sort();
-
-    window.DATA.loading = false;
-    window.DATA.error = null;
-
-    window.dispatchEvent(new Event("catalog:ready"));
+    if (!response.ok) throw new Error(`${filename}: HTTP ${response.status}`);
+    return parseRows(await response.text(), FILES[filename]);
   }
 
   async function start() {
-    try {
-      await refreshData();
-    } catch (error) {
-      console.error("Catalog loading failed:", error);
+    const counts = window.COUNTS || {};
+    const wanted = new URLSearchParams(location.search).get("c");
+    // wybrana kategoria i dev-essentials najpierw, potem od najmniejszych
+    const rank = file =>
+      FILES[file] === wanted ? -2 :
+      file === "dev-essentials.md" ? -1 : counts[file] || 0;
+    const queue = Object.keys(FILES).sort((a, b) => rank(a) - rank(b));
+    const total = queue.length;
+    let done = 0;
+    let failed = 0;
 
-      window.DATA.loading = false;
-      window.DATA.error = error.message;
+    // kliknięta kategoria idzie na początek kolejki
+    window.addEventListener("catalog:prioritize", event => {
+      const i = queue.findIndex(file => FILES[file] === event.detail);
+      if (i > 0) queue.unshift(...queue.splice(i, 1));
+    });
 
-      window.dispatchEvent(new Event("catalog:error"));
+    async function worker() {
+      while (queue.length) {
+        const file = queue.shift();
+        let rows = [];
+        try {
+          rows = await fetchCategory(file);
+        } catch (error) {
+          failed++;
+          console.error("Catalog loading failed:", error);
+        }
+        done++;
+        window.DATA.loading = done < total;
+        if (failed === total) window.DATA.error = "No projects were found.";
+        window.dispatchEvent(new CustomEvent("catalog:chunk", {
+          detail: { rows, done, total, failed }
+        }));
+      }
     }
+
+    await Promise.all(Array.from({ length: 6 }, worker));
   }
 
-  start();
+  // po wczytaniu script.js, żeby nie zgubić żadnej paczki
+  window.addEventListener("DOMContentLoaded", start);
 })();

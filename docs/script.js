@@ -30,7 +30,8 @@
     category: "",
     sort: "relevance",
     limit: PAGE_SIZE,
-    index: null,
+    index: [],
+    progress: { done: 0, total: 1, failed: 0 },
     cache: { key: "", results: [], total: 0 },
   };
 
@@ -91,7 +92,7 @@
     if (state.sort === "relevance" && hasWords) {
       scored.sort((a, b) => b.score - a.score);
     } else if (state.sort === "name") {
-      scored.sort((a, b) => a.entry.nameLc.localeCompare(b.entry.nameLc));
+      scored.sort((a, b) => (a.entry.nameLc < b.entry.nameLc ? -1 : a.entry.nameLc > b.entry.nameLc ? 1 : 0));
     } else if (state.sort === "category") {
       scored.sort((a, b) => a.entry.categoryLc.localeCompare(b.entry.categoryLc));
     }
@@ -142,8 +143,17 @@
     } catch { return null; }
   }
 
+  function countText(total) {
+    const { done, total: all, failed } = state.progress;
+    let text = total.toLocaleString() + (total === 1 ? " result" : " results");
+    if (done < all) text += ` · loading ${done}/${all}…`;
+    else if (total === 0) text = "No results";
+    if (failed) text += ` · ${failed} categories failed`;
+    return text;
+  }
+
   function render() {
-    const key = state.query + "|" + state.category + "|" + state.sort;
+    const key = state.query + "|" + state.category + "|" + state.sort + "|" + state.index.length;
     if (state.cache.key !== key) {
       state.cache = { key, ...runSearch() };
     }
@@ -152,12 +162,7 @@
     const words = state.query.toLowerCase().trim().split(/\s+/).filter(Boolean);
 
     const countEl = $("n");
-    if (total === 0) {
-      countEl.textContent = "No results";
-    } else {
-      countEl.textContent =
-        total.toLocaleString() + (total === 1 ? " result" : " results");
-    }
+    countEl.textContent = countText(total);
 
     const more = $("m");
     if (total <= state.limit) {
@@ -171,7 +176,7 @@
     }
 
     const empty = $("empty");
-    if (total === 0) {
+    if (total === 0 && !DATA.loading) {
       empty.classList.add("visible");
       renderSuggestions();
     } else {
@@ -258,18 +263,20 @@
 
   function renderCategories() {
     const container = $("cats");
-    if (!container || !state.index) return;
+    if (!container) return;
 
     const counts = new Map();
-    for (const entry of state.index) {
-      const c = entry.item.category;
-      if (c) counts.set(c, (counts.get(c) || 0) + 1);
+    let sum = 0;
+    for (const [file, title] of Object.entries(window.FILES || {})) {
+      const n = (window.COUNTS || {})[file] || 0;
+      counts.set(title, (counts.get(title) || 0) + n);
+      sum += n;
     }
 
     container.replaceChildren();
 
     container.appendChild(
-      buildCatItem("", state.index.length, "All categories")
+      buildCatItem("", sum, "All categories")
     );
 
     const divider = document.createElement("div");
@@ -314,6 +321,7 @@
   function setCategory(cat) {
     if (state.category === cat) return;
     state.category = cat;
+    window.dispatchEvent(new CustomEvent("catalog:prioritize", { detail: cat }));
     state.limit = PAGE_SIZE;
     updateCatStates();
     syncUrl();
@@ -369,7 +377,7 @@
     $("q").value = q;
 
     const c = params.get("c") || "";
-    const validCats = new Set(state.index.map(e => e.item.category));
+    const validCats = new Set(Object.values(window.FILES || {}));
     state.category = c && validCats.has(c) ? c : "";
 
     const s = params.get("s") || "relevance";
@@ -377,24 +385,35 @@
     $("sort").value = state.sort;
   }
 
-  function init() {
-    if (!window.DATA || DATA.loading) {
-      $("n").textContent = "Loading...";
+  let timer = null;
+
+  function onChunk(event) {
+    const { rows, done, total, failed } = event.detail;
+    for (const entry of buildIndex(rows)) state.index.push(entry);
+    state.progress = { done, total, failed };
+
+    if (done === total) {
+      clearTimeout(timer);
+      timer = null;
+      if (failed === total) {
+        $("n").textContent = "Failed to load";
+        $("empty").classList.add("visible");
+        $("empty").querySelector("strong").textContent = "Data could not be loaded";
+        $("empty").querySelector("span").textContent = DATA.error;
+      } else {
+        render();
+      }
       return;
     }
 
-    if (DATA.error) {
-      $("n").textContent = "Failed to load";
-      $("empty").classList.add("visible");
-      $("empty").querySelector("strong").textContent = "Data could not be loaded";
-      $("empty").querySelector("span").textContent = DATA.error;
+    // pełna pierwsza strona: odświeżaj tylko licznik, żeby lista nie migała
+    if (!state.query && $("l").children.length >= PAGE_SIZE) {
+      $("n").textContent =
+        countText(state.category ? state.cache.total : state.index.length);
       return;
     }
-
-    state.index = buildIndex(DATA.rows || []);
-    readUrl();
-    renderCategories();
-    render();
+    if (done === 1) render();
+    else if (!timer) timer = setTimeout(() => { timer = null; render(); }, 700);
   }
 
   function debounce(fn, ms) {
@@ -451,11 +470,8 @@
     }
   });
 
-  window.addEventListener("catalog:ready", init);
-  window.addEventListener("catalog:error", init);
-
-  if (window.DATA && !DATA.loading) {
-    init();
-  }
+  readUrl();
+  renderCategories();
+  window.addEventListener("catalog:chunk", onChunk);
 })();
 

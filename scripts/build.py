@@ -15,7 +15,7 @@ for path in sorted((ROOT / "categories").glob("*.md")):
 total = sum(counts.values())
 readme = ROOT / "README.md"
 text = readme.read_text(encoding="utf-8")
-text = re.sub(r"\d+ open and self-hosted", f"{total} open and self-hosted", text)
+text = re.sub(r"badge/entries-\d+", f"badge/entries-{total}", text)
 for name, n in counts.items():
     if f"(categories/{name})" not in text:
         print(f"warning: {name} is missing from README.md")

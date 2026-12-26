@@ -31,7 +31,10 @@
     compare: "Porównaj", report: "Zgłoś", platform: "Każda platforma", self: "Self-hosted",
     featured: "Polecane", all: "Szukaj wszystkich", top: "Najwięcej gwiazdek", stars: "Gwiazdki", updated: "Aktualizacja",
     results: "wyników", loading: "ładowanie", none: "Brak wyników", more: "Pokaż więcej",
-    note: "platforma wg opisu", empty: "Nic tu jeszcze nie ma"
+    note: "platforma wg opisu", empty: "Nic tu jeszcze nie ma",
+    popular: "Popularne zamienniki", best: "Sprawdzone zamienniki dla", cat: "Kategoria", alt: "Zamiennik dla", desc: "Opis",
+    relevance: "Trafność", name: "Nazwa A–Z", category: "Kategoria", categories: "Kategorie", findcat: "Szukaj kategorii…",
+    alternatives: "Zamienniki", learn: "Nauka", mods: "Mody i wtyczki", pc: "Na PC"
   };
   const EN = {
     title: "Search alternatives", sub: "Discover better alternatives", search: "Notion, Spotify, photo…",
@@ -39,10 +42,13 @@
     compare: "Compare", report: "Report", platform: "Any platform", self: "Self-hosted",
     featured: "Featured", all: "Search everything", top: "Most stars", stars: "Stars", updated: "Updated",
     results: "results", loading: "loading", none: "No results", more: "Show more",
-    note: "platform guessed from description", empty: "Nothing here yet"
+    note: "platform guessed from description", empty: "Nothing here yet",
+    popular: "Popular replacements", best: "Hand-picked alternatives to", cat: "Category", alt: "Alternative to", desc: "Description",
+    relevance: "Relevance", name: "Name A–Z", category: "Category", categories: "Categories", findcat: "Find a category…",
+    alternatives: "Alternatives", learn: "Learning", mods: "Mods and plugins", pc: "On your PC"
   };
   let lang = "en";
-  try { lang = localStorage.getItem("lang") || (navigator.language.startsWith("pl") ? "pl" : "en"); } catch {}
+  try { lang = localStorage.getItem("ui-lang") || "en"; } catch {}
   const t = k => (lang === "pl" ? PL : EN)[k];
   C.t = t;
 
@@ -93,7 +99,7 @@
       share,
       btn(lang === "pl" ? "EN" : "PL", () => {
         lang = lang === "pl" ? "en" : "pl";
-        try { localStorage.setItem("lang", lang); } catch {}
+        try { localStorage.setItem("ui-lang", lang); } catch {}
         translate(); C.refresh();
       })
     );
@@ -131,9 +137,9 @@
         table.append(tr);
       };
       row("", i => i.name);
-      row("Kategoria / Category", i => i.category);
-      row("Alternative to", i => i.alternativeTo);
-      row("Opis / Description", i => i.description);
+      row(t("cat"), i => i.category);
+      row(t("alt"), i => i.alternativeTo);
+      row(t("desc"), i => i.description);
       row(t("stars"), i => C.stars(i.url) < 0 ? "–" : C.stars(i.url).toLocaleString());
       row(t("updated"), i => stars[repo(i.url)]?.[1] || "–");
       const open = el("div", "x-row");
@@ -153,7 +159,29 @@
   // Polecane w kategorii: wg gwiazdek, gdy stars.json istnieje
   function drawFeatured() {
     featured.replaceChildren();
-    if (!C.state.category || C.state.query) return;
+    const q = C.state.query.trim().toLowerCase();
+    if (q.length >= 3) {
+      const app = Object.keys(window.PICKS).find(a => a.toLowerCase().split(" / ").some(n => n.startsWith(q) || n.endsWith(" " + q)));
+      if (app) {
+        const row = el("div", "x-row");
+        row.append(el("strong", "", `★ ${t("best")} ${app}:`));
+        for (const [n, u] of window.PICKS[app]) row.append(link(n + " ↗", u));
+        featured.append(row);
+      }
+      return;
+    }
+    if (q) return;
+    if (!C.state.category) {
+      const grid = el("div", "x-grid");
+      for (const [app, list] of Object.entries(window.PICKS).slice(0, 12)) {
+        const card = btn("", () => { view = "instead"; picked = app; drawBar(); drawPanel(); panel.scrollIntoView({ behavior: "smooth", block: "nearest" }); });
+        card.className = "x-card";
+        card.append(el("strong", "", app), el("span", "x-meta", list.slice(0, 3).map(p => p[0].split(" (")[0]).join(" · ")));
+        grid.append(card);
+      }
+      featured.append(el("strong", "", t("popular")), grid);
+      return;
+    }
     let list = C.state.index
       .filter(e => e.item.category === C.state.category && C.stars(e.item.url) >= 0)
       .sort((a, b) => C.stars(b.item.url) - C.stars(a.item.url))
@@ -206,6 +234,8 @@
       const o = el("option"); o.value = "stars"; $("sort").append(o);
     }
     $("sort").querySelector('[value="stars"]').textContent = t("top");
+    for (const k of ["relevance", "name", "category"]) $("sort").querySelector(`[value="${k}"]`).textContent = t(k);
+    C.drawCategories();
     drawBar(); drawPanel();
   }
 

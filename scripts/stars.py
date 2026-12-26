@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+"""Pobiera gwiazdki i miesiąc ostatniego pusha do docs/stars.json (wymaga GITHUB_TOKEN)."""
 import json, os, re, time, pathlib, urllib.request
 
 root = pathlib.Path(__file__).resolve().parent.parent

@@ -8,3 +8,10 @@
 .x-panel td,.x-panel th{border:1px solid var(--border);padding:6px;text-align:left;vertical-align:top}
 .x-meta{color:var(--muted);font-size:12px}
 .x-row .x-b{font-size:12px;padding:2px 9px}
+.x-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin-top:8px}
+.x-card{display:flex;flex-direction:column;gap:4px;text-align:left;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:10px 12px;cursor:pointer}
+.x-card:hover{background:var(--card-hover);border-color:var(--border-strong)}
+.cat-find{width:100%;box-sizing:border-box;font:inherit;font-size:13px;color:var(--fg);background:var(--card);border:1px solid var(--border);border-radius:8px;padding:6px 10px;margin:6px 0}
+.cat-list details>summary{cursor:pointer}
+.cat-list details>.cat-item{width:100%}
+.cat-list details>.cat-item[hidden]{display:none}

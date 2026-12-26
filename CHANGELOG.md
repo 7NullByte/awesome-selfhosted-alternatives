@@ -1,5 +1,9 @@
 # Changelog
 
+## 7.2.0 (2026-12-25)
+
+- English by default, popular replacements on the home view, grouped and searchable categories, cleaner results.
+
 ## 7.1.0 (2026-12-25)
 
 - Search page: program picker, featured entries, platform filter, stars, share, favorites, compare, report button, Polish interface.

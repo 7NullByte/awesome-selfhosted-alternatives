@@ -91,7 +91,8 @@
     }
 
     if (state.sort === "relevance" && hasWords) {
-      scored.sort((a, b) => b.score - a.score);
+      scored.sort((a, b) => b.score - a.score ||
+        window.CATALOG.stars?.(b.entry.item.url) - window.CATALOG.stars?.(a.entry.item.url) || 0);
     } else if (state.sort === "name") {
       scored.sort((a, b) => (a.entry.nameLc < b.entry.nameLc ? -1 : a.entry.nameLc > b.entry.nameLc ? 1 : 0));
     } else if (state.sort === "category") {
@@ -214,7 +215,7 @@
       ));
 
       li.append(title, catLabel);
-      if (item.alternativeTo) {
+      if (item.alternativeTo && !/^(≈|Paid )/.test(item.alternativeTo)) {
         const alt = document.createElement("small");
         alt.className = "alternative";
         alt.style.display = "block";
@@ -292,33 +293,47 @@
     divider.className = "cat-divider";
     container.appendChild(divider);
 
-    const groups = new Map();
-    for (const [cat, count] of counts) {
-      const first = cat.trim().charAt(0).toUpperCase();
-      const letter = /[A-Z]/.test(first) ? first : "#";
-      if (!groups.has(letter)) groups.set(letter, []);
-      groups.get(letter).push([cat, count]);
+    const t = window.CATALOG.t || (k => k);
+    const find = document.createElement("input");
+    find.type = "search";
+    find.className = "cat-find";
+    find.placeholder = t("findcat");
+    find.setAttribute("aria-label", t("findcat"));
+    container.appendChild(find);
+
+    const groups = { alternatives: [], learn: [], mods: [], pc: [] };
+    for (const [file, title] of Object.entries(window.FILES || {})) {
+      const key = /^(learn|mods|pc)-/.exec(file)?.[1] || "alternatives";
+      groups[key].push([title, counts.get(title)]);
     }
 
-    const letters = [...groups.keys()].sort((a, b) => {
-      if (a === "#") return 1;
-      if (b === "#") return -1;
-      return a.localeCompare(b);
+    for (const [key, list] of Object.entries(groups)) {
+      const box = document.createElement("details");
+      box.open = key === "alternatives" || list.some(([c]) => c === state.category);
+      const head = document.createElement("summary");
+      head.className = "cat-group";
+      head.textContent = `${t(key)} (${list.length})`;
+      box.appendChild(head);
+      list.sort((a, b) => a[0].localeCompare(b[0]));
+      for (const [cat, count] of list) box.appendChild(buildCatItem(cat, count, cat));
+      container.appendChild(box);
+    }
+
+    find.addEventListener("input", () => {
+      const q = find.value.trim().toLowerCase();
+      container.querySelectorAll("details").forEach(box => {
+        let hits = 0;
+        box.querySelectorAll(".cat-item").forEach(b => {
+          b.hidden = !b.dataset.cat.toLowerCase().includes(q);
+          if (!b.hidden) hits++;
+        });
+        box.hidden = !hits;
+        if (q) box.open = true;
+      });
     });
 
-    for (const letter of letters) {
-      const header = document.createElement("div");
-      header.className = "cat-group";
-      header.textContent = letter;
-      container.appendChild(header);
-
-      const list = groups.get(letter);
-      list.sort((a, b) => a[0].localeCompare(b[0]));
-
-      for (const [cat, count] of list) {
-        container.appendChild(buildCatItem(cat, count, cat));
-      }
-    }
+    const side = document.querySelector(".sidebar-title");
+    if (side) side.textContent = t("categories");
   }
 
   function updateCatStates() {
@@ -481,6 +496,7 @@
 
   window.CATALOG = {
     state,
+    drawCategories: renderCategories,
     refresh() {
       state.cache.key = "";
       state.limit = PAGE_SIZE;

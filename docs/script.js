@@ -63,6 +63,7 @@
     for (let i = 0; i < index.length; i++) {
       const entry = index[i];
       if (cat && entry.categoryLc !== cat) continue;
+      if (window.CATALOG.filter && !window.CATALOG.filter(entry.item)) continue;
 
       if (!hasWords) {
         scored.push({ entry, score: 0 });
@@ -95,6 +96,11 @@
       scored.sort((a, b) => (a.entry.nameLc < b.entry.nameLc ? -1 : a.entry.nameLc > b.entry.nameLc ? 1 : 0));
     } else if (state.sort === "category") {
       scored.sort((a, b) => a.entry.categoryLc.localeCompare(b.entry.categoryLc));
+    }
+
+    if (state.sort === "stars") {
+      const s = window.CATALOG.stars;
+      scored.sort((a, b) => s(b.entry.item.url) - s(a.entry.item.url));
     }
 
     const results = new Array(scored.length);
@@ -145,9 +151,10 @@
 
   function countText(total) {
     const { done, total: all, failed } = state.progress;
-    let text = total.toLocaleString() + (total === 1 ? " result" : " results");
-    if (done < all) text += ` · loading ${done}/${all}…`;
-    else if (total === 0) text = "No results";
+    const t = window.CATALOG.t || (k => ({ results: "results", loading: "loading", none: "No results" })[k]);
+    let text = total.toLocaleString() + " " + t("results");
+    if (done < all) text += ` · ${t("loading")} ${done}/${all}…`;
+    else if (total === 0) text = t("none");
     if (failed) text += ` · ${failed} categories failed`;
     return text;
   }
@@ -190,6 +197,7 @@
     for (let i = 0; i < end; i++) {
       const item = results[i];
       const li = document.createElement("li");
+      li.item = item;
       li.style.setProperty("--d", Math.min(i * 10, 200) + "ms");
 
       const title = createLink("", item.url, "project-title");
@@ -239,6 +247,7 @@
     }
 
     list.replaceChildren(frag);
+    window.dispatchEvent(new Event("catalog:rendered"));
   }
 
   function buildCatItem(cat, count, label) {
@@ -381,7 +390,7 @@
     state.category = c && validCats.has(c) ? c : "";
 
     const s = params.get("s") || "relevance";
-    state.sort = ["relevance", "name", "category"].includes(s) ? s : "relevance";
+    state.sort = ["relevance", "name", "category", "stars"].includes(s) ? s : "relevance";
     $("sort").value = state.sort;
   }
 
@@ -469,6 +478,15 @@
       }
     }
   });
+
+  window.CATALOG = {
+    state,
+    refresh() {
+      state.cache.key = "";
+      state.limit = PAGE_SIZE;
+      render();
+    },
+  };
 
   readUrl();
   renderCategories();

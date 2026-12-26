@@ -1,5 +1,9 @@
 # Changelog
 
+## 7.1.0 (2026-12-25)
+
+- Search page: program picker, featured entries, platform filter, stars, share, favorites, compare, report button, Polish interface.
+
 ## 7.0.0 (2026-12-25)
 
 - 16 new PC categories with 10602 entries from GitHub search (not reviewed by hand).

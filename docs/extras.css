@@ -1,0 +1,10 @@
+.x-bar,.x-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}
+.x-b,.x-bar select{font:inherit;font-size:13px;color:var(--fg);background:var(--card);border:1px solid var(--border);border-radius:999px;padding:5px 12px;cursor:pointer;text-decoration:none}
+.x-b:hover,.x-b.on{border-color:var(--border-strong);background:var(--card-hover)}
+.x-bar select{background:var(--solid)}
+.x-panel{border:1px solid var(--border);border-radius:var(--radius);padding:10px 14px;margin:10px 0;background:var(--card);overflow-x:auto}
+.x-panel:empty{display:none}
+.x-panel table{border-collapse:collapse;width:100%;font-size:13px}
+.x-panel td,.x-panel th{border:1px solid var(--border);padding:6px;text-align:left;vertical-align:top}
+.x-meta{color:var(--muted);font-size:12px}
+.x-row .x-b{font-size:12px;padding:2px 9px}

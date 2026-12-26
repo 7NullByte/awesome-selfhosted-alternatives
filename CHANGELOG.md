@@ -1,5 +1,9 @@
 # Changelog
 
+## 7.0.0 (2026-12-25)
+
+- 16 new PC categories with 10602 entries from GitHub search (not reviewed by hand).
+
 ## 6.0.1 (2026-12-25)
 
 - Removed 16 entries for game cheats, paywall or ad bypassing and attack tools.

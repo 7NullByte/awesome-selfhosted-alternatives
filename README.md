@@ -80,6 +80,27 @@ Search by the name of the program you want to replace, browse by category, and p
 | 🚀 | [Launcher plugins](categories/mods-launchers.md) | 937 |
 | 🧩 | [Other app mods and plugins](categories/mods-apps.md) | 1363 |
 
+## On your PC
+
+| | Category | Entries |
+|---|---|---:|
+| 🖥️ | [Video editing](categories/pc-video-editing.md) | 701 |
+| 🖥️ | [Streaming and recording](categories/pc-streaming.md) | 769 |
+| 🖥️ | [Photos and screenshots](categories/pc-photo.md) | 755 |
+| 🖥️ | [Office and documents](categories/pc-office.md) | 605 |
+| 🖥️ | [File managers and archives](categories/pc-files.md) | 692 |
+| 🖥️ | [System tools and optimization](categories/pc-system.md) | 664 |
+| 🖥️ | [Desktop customization](categories/pc-customization.md) | 656 |
+| 🖥️ | [Virtual machines and emulation](categories/pc-virtualization.md) | 669 |
+| 🖥️ | [Web browsers and extensions](categories/pc-browsers.md) | 587 |
+| 🖥️ | [Remote desktop and phone link](categories/pc-remote.md) | 553 |
+| 🖥️ | [Backup and recovery](categories/pc-backup.md) | 633 |
+| 🖥️ | [Peripherals, RGB and overclocking](categories/pc-hardware.md) | 506 |
+| 🖥️ | [Automation, hotkeys and accessibility](categories/pc-input.md) | 737 |
+| 🖥️ | [PC gaming tools](categories/pc-gaming.md) | 596 |
+| 🖥️ | [Windows apps](categories/pc-windows.md) | 751 |
+| 🖥️ | [Linux desktop apps](categories/pc-linux.md) | 728 |
+
 ## How to use
 
 Open a category and search (`Ctrl+F`) for the name of the program you want to replace, e.g. `Notion`, `Spotify` or `Zapier`.

@@ -32,7 +32,7 @@
     featured: "Polecane", all: "Szukaj wszystkich", top: "Najwięcej gwiazdek", stars: "Gwiazdki", updated: "Aktualizacja",
     results: "wyników", loading: "ładowanie", none: "Brak wyników", more: "Pokaż więcej",
     note: "platforma wg opisu", empty: "Nic tu jeszcze nie ma",
-    popular: "Popularne zamienniki", best: "Sprawdzone zamienniki dla", cat: "Kategoria", alt: "Zamiennik dla", desc: "Opis",
+    popular: "Popularne zamienniki", license: "Licencja", onlygood: "Tylko sprawdzone", showall: "Pokaż wszystko", best: "Sprawdzone zamienniki dla", cat: "Kategoria", alt: "Zamiennik dla", desc: "Opis",
     relevance: "Trafność", name: "Nazwa A–Z", category: "Kategoria", categories: "Kategorie", findcat: "Szukaj kategorii…",
     alternatives: "Zamienniki", learn: "Nauka", mods: "Mody i wtyczki", pc: "Na PC"
   };
@@ -43,7 +43,7 @@
     featured: "Featured", all: "Search everything", top: "Most stars", stars: "Stars", updated: "Updated",
     results: "results", loading: "loading", none: "No results", more: "Show more",
     note: "platform guessed from description", empty: "Nothing here yet",
-    popular: "Popular replacements", best: "Hand-picked alternatives to", cat: "Category", alt: "Alternative to", desc: "Description",
+    popular: "Popular replacements", license: "License", onlygood: "Quality filter", showall: "Show all", best: "Hand-picked alternatives to", cat: "Category", alt: "Alternative to", desc: "Description",
     relevance: "Relevance", name: "Name A–Z", category: "Category", categories: "Categories", findcat: "Find a category…",
     alternatives: "Alternatives", learn: "Learning", mods: "Mods and plugins", pc: "On your PC"
   };
@@ -64,7 +64,18 @@
     self: /self[- ]?host|docker|homelab/i
   };
   let platform = "", selfHosted = false;
+  // filtr jakości: licencja, 50+ gwiazdek, push w ostatnich 12 miesiącach
+  let showAll = false, ready = false, trusted = new Set();
+  const cutoff = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 7);
+  const passes = item => {
+    if (item.category === "Best developer tools" || trusted.has(item.url.toLowerCase())) return true;
+    // strony spoza GitHuba zostają; paczek npm i crates nie da się sprawdzić, więc są pod "Show all"
+    if (!repo(item.url)) return !/npmjs\.com|crates\.io/.test(item.url);
+    const m = stars[repo(item.url)];
+    return !!m && m[0] >= 50 && m[1] >= cutoff && !!m[2];
+  };
   C.filter = item => {
+    if (ready && !showAll && !passes(item)) return false;
     const s = item.name + " " + item.description + " " + item.category;
     return (!platform || RE[platform].test(s)) && (!selfHosted || RE.self.test(s));
   };
@@ -95,6 +106,7 @@
       btn(`${t("fav")} (${favs().length})`, () => toggle("fav"), view === "fav"),
       btn(`${t("compare")} (${compare.size})`, () => toggle("compare"), view === "compare"),
       select,
+      ...(ready ? [btn(showAll ? t("onlygood") : t("showall"), () => { showAll = !showAll; drawBar(); C.refresh(); }, !showAll)] : []),
       btn(t("self"), () => { selfHosted = !selfHosted; drawBar(); C.refresh(); }, selfHosted),
       share,
       btn(lang === "pl" ? "EN" : "PL", () => {
@@ -142,6 +154,7 @@
       row(t("desc"), i => i.description);
       row(t("stars"), i => C.stars(i.url) < 0 ? "–" : C.stars(i.url).toLocaleString());
       row(t("updated"), i => stars[repo(i.url)]?.[1] || "–");
+      row(t("license"), i => stars[repo(i.url)]?.[2] || "–");
       const open = el("div", "x-row");
       for (const it of items) open.append(link(it.name + " ↗", it.url), btn("✕", () => { compare.delete(it.url); drawBar(); drawPanel(); }));
       panel.append(table, open);
@@ -206,7 +219,7 @@
       if (!item) continue;
       const row = el("div", "x-row");
       const meta = stars[repo(item.url)];
-      if (meta) row.append(el("span", "x-meta", `★ ${meta[0].toLocaleString()} · ${meta[1]}`));
+      if (meta) row.append(el("span", "x-meta", `★ ${meta[0].toLocaleString()} · ${meta[1]}${meta[2] ? " · " + meta[2] : ""}`));
       row.append(
         btn(saved.has(item.url) ? "♥" : "♡", () => toggleFav(item), saved.has(item.url)),
         btn((compare.has(item.url) ? "✓ " : "+ ") + t("compare"), e => {
@@ -240,5 +253,12 @@
   }
 
   translate();
-  fetch("stars.json").then(r => r.ok ? r.json() : {}).then(data => { stars = data; C.refresh(); }).catch(() => {});
+  fetch("stars.json").then(r => r.ok ? r.json() : {}).then(data => {
+    stars = data;
+    trusted = new Set(Object.values(window.PICKS).flat().map(p => p[1].toLowerCase()));
+    // filtruj dopiero, gdy są dane z licencjami dla sporej części katalogu
+    ready = Object.values(data).filter(m => m.length > 2).length >= 1000;
+    drawBar();
+    C.refresh();
+  }).catch(() => {});
 })();

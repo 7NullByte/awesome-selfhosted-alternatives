@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+"""Pobiera gwiazdki i miesiąc ostatniego pusha do docs/stars.json (wymaga GITHUB_TOKEN)."""
 import json, os, re, time, pathlib, urllib.request
 
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -11,13 +13,15 @@ files = sorted((root / "categories").glob("*.md"), key=lambda p: p.stem != "dev-
 for f in files:
     for m in re.finditer(r"\]\(https://github\.com/([\w.-]+)/([\w.-]+)", f.read_text(encoding="utf-8")):
         repos.append(f"{m[1]}/{m[2].removesuffix('.git')}".lower())
-repos = sorted(dict.fromkeys(repos), key=lambda r: checked.get(r, 0))
+# wpisy bez pola licencji (stary format) idą na początek
+repos = sorted(dict.fromkeys(repos),
+               key=lambda r: 0 if r in data and len(data[r]) < 3 else checked.get(r, 0))
 
 token = os.environ["GITHUB_TOKEN"]
 for start in range(0, min(len(repos), 90000), 100):
     batch = repos[start:start + 100]
     query = "query{" + " ".join(
-        'r%d:repository(owner:%s,name:%s){stargazerCount pushedAt}' % (i, *map(json.dumps, r.split("/")))
+        'r%d:repository(owner:%s,name:%s){stargazerCount pushedAt isArchived licenseInfo{spdxId}}' % (i, *map(json.dumps, r.split("/")))
         for i, r in enumerate(batch)) + "}"
     req = urllib.request.Request("https://api.github.com/graphql", json.dumps({"query": query}).encode(),
                                  {"Authorization": f"Bearer {token}"})
@@ -31,7 +35,10 @@ for start in range(0, min(len(repos), 90000), 100):
         info = result.get(f"r{i}")
         checked[repo] = int(time.time())
         if info:
-            data[repo] = [info["stargazerCount"], (info["pushedAt"] or "")[:7]]
+            license_id = (info["licenseInfo"] or {}).get("spdxId") or ""
+            if license_id == "NOASSERTION" or info["isArchived"]:
+                license_id = ""
+            data[repo] = [info["stargazerCount"], (info["pushedAt"] or "")[:7], license_id]
     time.sleep(1)
 
 out.write_text(json.dumps(data, separators=(",", ":")))

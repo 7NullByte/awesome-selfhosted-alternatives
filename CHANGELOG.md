@@ -1,5 +1,9 @@
 # Changelog
 
+## 7.3.0 (2026-12-26)
+
+- Quality filter (license, stars, recent activity) with a "Show all" switch; license shown on entries.
+
 ## 7.2.0 (2026-12-25)
 
 - English by default, popular replacements on the home view, grouped and searchable categories, cleaner results.

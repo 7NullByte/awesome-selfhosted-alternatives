@@ -34,6 +34,7 @@ Open-source and self-hosted software, mods and plugins, and resources for learni
 
 ## What the search page does
 
+- Quality filter on by default once repository data is collected: a detected license, 50+ stars and a push in the last year (hand-picked entries and websites outside GitHub stay visible; npm and crates.io packages do not), with a "Show all" switch
 - Instant search by program name, with hand-picked replacements for popular apps
 - Category and platform filters (platform is guessed from the description)
 - Favorites and side-by-side comparison, saved in your browser

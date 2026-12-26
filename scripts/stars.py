@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""Pobiera gwiazdki i miesiąc ostatniego pusha do docs/stars.json (wymaga GITHUB_TOKEN)."""
 import json, os, re, time, pathlib, urllib.request
 
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -13,7 +11,6 @@ files = sorted((root / "categories").glob("*.md"), key=lambda p: p.stem != "dev-
 for f in files:
     for m in re.finditer(r"\]\(https://github\.com/([\w.-]+)/([\w.-]+)", f.read_text(encoding="utf-8")):
         repos.append(f"{m[1]}/{m[2].removesuffix('.git')}".lower())
-# wpisy bez pola licencji (stary format) idą na początek
 repos = sorted(dict.fromkeys(repos),
                key=lambda r: 0 if r in data and len(data[r]) < 3 else checked.get(r, 0))
 
